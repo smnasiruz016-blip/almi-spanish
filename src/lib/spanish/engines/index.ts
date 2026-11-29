@@ -16,7 +16,8 @@ export const ENGINE_FOR_FAMILY: Record<ExamFamily, EngineId> = {
 };
 
 export const ENGINE_SUMMARY: Record<EngineId, string> = {
-  A: "DELE — each skill /25 → /100 in two level-dependent groups; APTO needs ≥60% total (60/100), ≥60% per group (30/50) AND ≥25% in every skill. Lifetime diploma.",
-  B: "SIELE — each skill 0–250 → 0–1000, NO pass/fail; maps to CEFR A1–C1. Certificate valid 5 years.",
-  C: "CCSE — civic-knowledge test: 25 questions from the official 300-pool, pass 15/25. Not a CEFR test; paired with DELE A2 for nationality.",
+  // RR-425 G6: the rules of the Instituto Cervantes guides and siele.org (AlmiSpanish Source of Truth, 30 Nov 2026)
+  A: "DELE — A1–C1: two groups, APTO needs at least 30 points in each (60% of each group). C2: three papers, at least 20 points in each. Lifetime diploma.",
+  B: "SIELE — 6 exam types; SIELE Global gives a score per paper and a global 0–1000. Certificate valid 5 years. (AlmiSpanish has no SIELE practice in v1.)",
+  C: "CCSE — civic-knowledge test: 25 questions from the official question bank, 45 minutes, pass 15/25. Not a CEFR test; paired with DELE A2 for nationality.",
 };

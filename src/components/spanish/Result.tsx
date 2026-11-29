@@ -15,7 +15,6 @@ export type SkillEstimate = {
   // DELE
   outOf25?: number;
   group?: "I" | "II";
-  belowSkillFloor?: boolean;
   // CCSE
   correct?: number;
   total?: number;
@@ -39,14 +38,10 @@ export function Result({ estimate, feedback }: { estimate: SkillEstimate; feedba
 
       {estimate.family === "DELE" ? (
         <p className="mt-2 text-2xl font-bold text-almi-ink">
-          ~{estimate.outOf25}/25
+          {/* RR-425 G6: no per-skill floor exists in DELE (the old "below 25% skill floor" badge is removed); C2 has no /25 scale */}
+          {estimate.outOf25 !== undefined ? `~${estimate.outOf25}/25` : `~${pct}%`}
           {estimate.group && (
-            <span className="ml-2 align-middle text-sm font-medium text-almi-text-muted">Group {estimate.group}</span>
-          )}
-          {estimate.belowSkillFloor && (
-            <span className="ml-2 align-middle text-sm font-semibold text-almi-coral-text">
-              below 25% skill floor
-            </span>
+            <span className="ml-2 align-middle text-sm font-medium text-almi-text-muted">Group {estimate.group === "I" ? 1 : 2}</span>
           )}
         </p>
       ) : estimate.family === "CCSE" ? (

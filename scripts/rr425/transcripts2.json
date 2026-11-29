@@ -1,0 +1,8 @@
+{
+ "model": "faster-whisper medium (condition_on_previous_text=False)",
+ "clips": {
+  "0f6ce9b37ff004ca5c8bd490": "¿Qué tal el nuevo jefe? Ni funiza. No es peor que el anterior, pero tampoco mejor.",
+  "78b6979c07d7c296d5976223": "Estudiante de matemáticas da clases a alumnos de secundaria. Precio económico. Llamar al 622-401-776.",
+  "ed1af6612faa9cc50f850f42": "Atención, el barco a Mallorca sale a las 8 desde el muelle 2."
+ }
+}

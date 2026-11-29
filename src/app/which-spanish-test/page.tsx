@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Which Spanish test do you need? DELE vs SIELE vs CCSE",
   description:
-    "An honest guide to choosing the right Spanish exam for your goal — Spanish nationality (DELE A2 + CCSE), study in Spain or Latin America (DELE / SIELE), a fast pan-Hispanic level certificate (SIELE), or a lifetime diploma (DELE). Mapped to CEFR.",
+    "An honest guide to choosing the right Spanish exam for your goal — Spanish nationality (DELE A2 + CCSE), study in Spain or Latin America, a level certificate valid 5 years (SIELE), or a lifetime diploma (DELE). Mapped to CEFR.",
   alternates: { canonical: `${SITE_URL}/which-spanish-test` },
 };
 
@@ -20,27 +20,27 @@ const ROWS: Row[] = [
   {
     goal: "A lifetime credential",
     exam: "DELE A1–C2",
-    fact: "DELE diplomas never expire. Scored APTO/NO APTO — you need ≥60% overall, ≥60% in each of the two groups, AND ≥25% in every single skill.",
+    fact: "DELE diplomas never expire. Scored APTO/NO APTO — at A1–C1 you need at least 30 points in each of the two groups (60% of each group); at C2, at least 20 points in each of its three papers.",
   },
   {
-    goal: "A fast, flexible level certificate",
+    goal: "A level certificate valid 5 years",
     exam: "SIELE Global",
-    fact: "One sitting, results in weeks, 0–1000 (CEFR A1–C1), no pass or fail. Valid 5 years. Pan-Hispanic — accepted across Spain and Latin America.",
+    fact: "SIELE Global has 4 papers: a score for each paper and a global score from 0 to 1000. Results within 3 weeks; the certificate is valid 5 years. AlmiSpanish has no SIELE practice tests.",
   },
   {
     goal: "Study in Spain",
-    exam: "DELE B1/B2/C1 or SIELE",
-    fact: "Many universities accept DELE or SIELE for admission; the required level varies. Confirm the exact requirement with the university.",
+    exam: "DELE B1/B2/C1",
+    fact: "The test and the level a university asks for vary. Confirm the exact requirement with the university.",
   },
   {
     goal: "Study or work in Latin America",
-    exam: "SIELE (or DELE)",
-    fact: "SIELE is co-issued by UNAM (Mexico), Salamanca and Buenos Aires, so its audio and usage are pan-Hispanic — a natural fit across the region.",
+    exam: "DELE or SIELE",
+    fact: "Requirements vary by country, university and employer. Confirm which certificate they accept before you book.",
   },
   {
     goal: "Prove only one or two skills",
-    exam: "SIELE S1–S5 modalities",
-    fact: "Independent modalities certify single or partial skills on their own sub-scales — choose by which skills your goal requires.",
+    exam: "SIELE modalities",
+    fact: "Besides SIELE Global, SIELE has 5 independent modalities that test one or two skills; each gives an Informe SIELE. Choose by which skills your goal requires.",
   },
 ];
 
@@ -89,9 +89,9 @@ export default function WhichSpanishTestPage() {
         <div className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-bg-peach/40 p-6 text-sm text-almi-text">
           <p className="font-semibold text-almi-ink">How the scoring differs</p>
           <ul className="mt-2 list-disc space-y-1 pl-5">
-            <li><strong>DELE</strong> — each skill /25 → /100 in two groups (the pairing depends on the level: A1/A2 group written vs oral skills; B1–C1 group comprehension vs expression). APTO needs ≥60% total (60/100), ≥60% per group (30/50) <em>and</em> ≥25% in every skill. Lifetime diploma.</li>
-            <li><strong>SIELE</strong> — each skill 0–250 → 0–1000, no pass/fail; maps to CEFR A1–C1. Certificate valid 5 years.</li>
-            <li><strong>CCSE</strong> — 25 civic-knowledge questions from the official 300-pool; pass 15/25. Not a CEFR test — paired with DELE A2 for nationality.</li>
+            <li><strong>DELE</strong> — A1–C1: two groups (reading + writing, and listening + speaking); APTO needs at least 30 points in each group (60% of each group). C2: no groups — three papers, at least 20 points in each. Lifetime diploma.</li>
+            <li><strong>SIELE</strong> — SIELE Global: a score for each of its 4 papers and a global score from 0 to 1000. Certificate valid 5 years; results within 3 weeks. AlmiSpanish has no SIELE practice.</li>
+            <li><strong>CCSE</strong> — 25 civic-knowledge questions from the official question bank, 45 minutes; pass 15/25. Not a CEFR test — paired with DELE A2 for nationality.</li>
           </ul>
         </div>
 

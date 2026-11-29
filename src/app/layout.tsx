@@ -16,19 +16,19 @@ export const metadata: Metadata = {
     template: "%s · AlmiSpanish",
   },
   description:
-    "Stop guessing your Spanish level. Practise real DELE, SIELE and CCSE task formats across all CEFR levels (A1–C2) with honest score scales mapped to CEFR.",
+    "Stop guessing your Spanish level. Practise DELE and CCSE task formats across all CEFR levels (A1–C2) with honest score scales mapped to CEFR.",
   applicationName: "AlmiSpanish",
   authors: [{ name: "AlmiWorld" }],
-  keywords: ["DELE A2", "DELE B2", "DELE C1", "SIELE Global", "CCSE", "Spanish nationality DELE A2 CCSE", "Spanish test for citizenship", "examen DELE", "study in Spain Spanish test", "SIELE 0-1000", "CEFR", "Spanish exam practice", "AlmiSpanish", "AlmiWorld"],
+  keywords: ["DELE A2", "DELE B2", "DELE C1", "CCSE", "Spanish nationality DELE A2 CCSE", "Spanish test for citizenship", "examen DELE", "study in Spain Spanish test", "CEFR", "Spanish exam practice", "AlmiSpanish", "AlmiWorld"],
   openGraph: {
-    title: "AlmiSpanish — honest DELE · SIELE · CCSE practice",
+    title: "AlmiSpanish — honest DELE · CCSE practice",
     description: "Real Spanish-exam task formats with honest AI estimates on each exam's own scale, mapped to CEFR. Choose the test your goal needs.",
     url: SITE_URL,
     siteName: "AlmiSpanish",
     type: "website",
     locale: "en_US",
   },
-  twitter: { card: "summary_large_image", title: "AlmiSpanish — DELE · SIELE · CCSE practice", description: "Honest Spanish-exam estimates on each exam's real scale, mapped to CEFR — not inflated numbers." },
+  twitter: { card: "summary_large_image", title: "AlmiSpanish — DELE · CCSE practice", description: "Honest Spanish-exam estimates on each exam's real scale, mapped to CEFR — not inflated numbers." },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
 };
 

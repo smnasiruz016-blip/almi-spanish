@@ -56,7 +56,7 @@ export function entryLine(u: University, o: Origin): { short: string; line: stri
 export function languageLine(u: University): string {
   return (
     `${u.name} teaches primarily in Spanish. For a Spanish-taught degree, universities in ` +
-    `${u.country.name} commonly ask for around DELE B2 (or an equivalent level on SIELE), but the ` +
+    `${u.country.name} commonly ask for around DELE B2 (or another certificate the university accepts), but the ` +
     `exact requirement is set per programme — confirm it directly with ${u.name}. English-taught ` +
     `programmes may set their own, separate requirement.`
   );

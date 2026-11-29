@@ -80,7 +80,7 @@ export function visaRoute(o: Origin): {
 }
 
 // Honest nationality line. DELE A2 + CCSE are REQUIREMENTS for naturalisation by
-// residence, never a guarantee, and SIELE is NOT accepted for nationality.
+// residence, never a guarantee. (RR-425 G6(d): no SIELE claim that the Source of Truth does not verify.)
 export function nationalityLine(o: Origin): {
   short: string;
   line: string;
@@ -92,8 +92,7 @@ export function nationalityLine(o: Origin): {
         `Nationals of ${o.name} can generally apply for Spanish nationality after 2 years of legal ` +
         `residence (Código Civil art. 22.1 — Ibero-American and related countries), instead of the general 10. ` +
         `Either way, adults from non-Spanish-speaking backgrounds must pass DELE A2 (or higher) and the CCSE ` +
-        `civic test. These are requirements, not a guarantee — the decision rests with the authorities, and ` +
-        `SIELE is not accepted for nationality.`,
+        `civic test. These are requirements, not a guarantee — the decision rests with the authorities.`,
     };
   }
   return {
@@ -101,8 +100,7 @@ export function nationalityLine(o: Origin): {
     line:
       `Nationals of ${o.name} generally need 10 years of legal residence before applying for Spanish ` +
       `nationality. Adults must also pass DELE A2 (or higher) and the CCSE civic test. These are ` +
-      `requirements, not a guarantee — the decision rests with the authorities, and SIELE is not accepted ` +
-      `for nationality.`,
+      `requirements, not a guarantee — the decision rests with the authorities.`,
   };
 }
 

@@ -1,56 +1,40 @@
-// On-demand pan-Hispanic TTS for the Comprensión auditiva (Listening) skill.
-// Generates the audio server-side from the item's `audioScript` so the script
-// (which would give away the answers) never reaches the client. Any signed-in
-// user may fetch practice audio. Two-or-more-speaker scripts alternate voices.
-// RR-397: free part kept — Listening was free for every signed-in account before RR-397 and stays so; this route reads audio aloud
-// and scores nothing, so it has no free-48-hours AI door.
+// Comprensión-auditiva audio. RR-425 (G5): every clip is PRE-RENDERED with free Edge voices (European Spanish by default; the live
+// items in the variety their authors tagged) and listen-checked offline; this route makes NO paid call and generates nothing. It
+// finds the clip for the item's own script (for a whole test: ?teil=N&text=I) and redirects to the static file only when that clip
+// passed its listen check; otherwise "Audio unavailable". The script itself (which would give the answers away) never reaches the
+// client. (Before RR-425 this route called paid OpenAI TTS on every play.)
+//
+// RR-397: free part kept — Listening is free for every signed-in account; this route reads audio aloud and scores nothing.
 
 import { NextResponse } from "next/server";
-import { z } from "zod";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { synthesizeSpeech, synthesizeDialogue } from "@/lib/ai/openai";
+import { clipFor, servedUrl } from "@/lib/rr425/clip-for-item";
+import { TEST_TOPIC } from "@/lib/rr425/format";
 
 export const runtime = "nodejs";
 
-const audioPayloadSchema = z.object({
-  audioScript: z.string().min(1),
-  speakers: z.array(z.object({ role: z.string(), voice: z.string() })).optional(),
-});
-
-export async function GET(
-  _req: Request,
-  ctx: { params: Promise<{ itemId: string }> },
-): Promise<Response> {
+export async function GET(req: Request, ctx: { params: Promise<{ itemId: string }> }): Promise<Response> {
   const user = await getCurrentUser();
   if (!user) {
     return NextResponse.json({ ok: false, error: "Not authenticated" }, { status: 401 });
   }
   const { itemId } = await ctx.params;
 
+  // a live listening item, or an RR-425 whole test (DELE C2 Prueba 1 carries reading AND listening under one skill)
   const item = await prisma.spanishItem.findFirst({
-    where: { id: itemId, active: true, skill: "COMPRENSION_AUDITIVA" },
+    where: { id: itemId, active: true, OR: [{ skill: "COMPRENSION_AUDITIVA" }, { topicTag: TEST_TOPIC }] },
   });
   if (!item) {
     return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
   }
 
-  const parsed = audioPayloadSchema.safeParse(item.payload);
-  if (!parsed.success) {
-    return NextResponse.json({ ok: false, error: "Bad item" }, { status: 500 });
+  const q = new URL(req.url).searchParams;
+  const teil = q.has("teil") ? Number(q.get("teil")) : undefined;
+  const text = q.has("text") ? Number(q.get("text")) : undefined;
+  const url = servedUrl(clipFor(item, teil, text));
+  if (!url) {
+    return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 404 });
   }
-
-  try {
-    const speakers = parsed.data.speakers ?? [];
-    const audio =
-      speakers.length >= 2
-        ? await synthesizeDialogue(parsed.data.audioScript, speakers, user.id)
-        : await synthesizeSpeech(parsed.data.audioScript, user.id, speakers[0]?.voice ?? "alloy");
-    return new Response(audio, {
-      headers: { "Content-Type": "audio/mpeg", "Cache-Control": "private, no-store" },
-    });
-  } catch (err) {
-    console.error("[spanish.audio] tts failed:", err);
-    return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 500 });
-  }
+  return NextResponse.redirect(new URL(url, req.url), { status: 302, headers: { "Cache-Control": "private, no-store" } });
 }

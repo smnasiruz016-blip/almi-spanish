@@ -4,15 +4,14 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   // Homepage self-brands; absolute opts out of the layout's "%s · AlmiSpanish" template.
-  title: { absolute: "Spanish Exam Practice — DELE, SIELE, CCSE | AlmiSpanish" },
+  title: { absolute: "Spanish Exam Practice — DELE and CCSE | AlmiSpanish" },
   description:
-    "DELE, SIELE and CCSE practice on their own real scales, never mixed. DELE A2 + CCSE for Spanish nationality. Honest per-skill readiness, not a fake score.",
+    "DELE and CCSE practice on their own real scales, never mixed. DELE A2 + CCSE for Spanish nationality. Honest per-skill readiness, not a fake score.",
   alternates: { canonical: SITE_URL },
 };
 
 const EXAM_FAMILIES = [
   { tag: "DELE", line: "DELE A1–C2 — APTO/NO APTO · lifetime diplomas (Instituto Cervantes / Salamanca)" },
-  { tag: "SIELE", line: "SIELE Global · S1–S5 modalities — 0–1000, CEFR A1–C1 · valid 5 years" },
   { tag: "CCSE", line: "CCSE — 25 civic questions, pass 15/25 · with DELE A2 for Spanish nationality" },
 ];
 
@@ -55,15 +54,15 @@ const LEVELS = [
 const VALUE_PROPS = [
   {
     title: "Built around the real formats",
-    body: "Practise the same task types as DELE, SIELE and CCSE — built to mirror the real exams, written from scratch, never copied from the test-makers.",
+    body: "Practise the same task types as DELE and CCSE — built to mirror the real exams, written from scratch, never copied from the test-makers.",
   },
   {
     title: "Honest scores on the real scale",
-    body: "Each exam is scored differently, so we estimate on its own scale and map it to CEFR. DELE shows APTO/NO APTO with its group floors; SIELE shows your 0–1000 placement; CCSE shows your 25-question result. Ranges, not an invented precise overall.",
+    body: "Each exam is scored differently, so we estimate on its own scale and map it to CEFR. DELE shows APTO/NO APTO with its group floors; CCSE shows your 25-question result. Ranges, not an invented precise overall.",
   },
   {
     title: "The right test for your goal",
-    body: "Use the \"which Spanish test do you need?\" guide: DELE for a lifetime diploma and Spanish university admission, SIELE for a fast 5-year placement, CCSE (with DELE A2) for Spanish nationality.",
+    body: "Use the \"which Spanish test do you need?\" guide: DELE for a lifetime diploma and Spanish university admission, SIELE for a level certificate valid 5 years, CCSE (with DELE A2) for Spanish nationality.",
   },
   {
     title: "Giving back with every attempt",
@@ -163,13 +162,13 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-almi-coral-text">
-              ALMISPANISH · DELE · SIELE · CCSE PRACTICE
+              ALMISPANISH · DELE · CCSE PRACTICE
             </p>
             <h1 className="mt-4 font-display text-4xl font-bold text-almi-ink sm:text-5xl">
               Practise the Spanish exams with honest AI feedback.
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-almi-text">
-              Real task formats for DELE, SIELE and CCSE — all four skills, every CEFR level
+              Real task formats for DELE and CCSE — all four skills, every CEFR level
               (A1–C2) — with an honest estimate on each exam&apos;s real scale, mapped to CEFR, so you
               know which test you need and where you stand.
             </p>
@@ -216,7 +215,7 @@ export default function HomePage() {
           </h2>
           <p className="mt-5 text-base text-almi-text">
             Spanish isn&apos;t one exam. DELE is a lifetime diploma scored APTO/NO APTO with a
-            per-group floor. SIELE is a 0–1000 placement with no pass or fail, valid five years. CCSE
+            per-group floor. SIELE gives a global score from 0 to 1000, valid five years (AlmiSpanish has no SIELE practice). CCSE
             is a 25-question civic test (pass 15/25) paired with DELE A2 for Spanish nationality. Each
             is scored differently — so AlmiSpanish gives you an honest estimate on the real scale for
             your exam, mapped to CEFR, and points you to the test your goal actually needs. Then
@@ -277,7 +276,7 @@ export default function HomePage() {
             ))}
           </ul>
           <p className="mx-auto mt-6 max-w-2xl text-center text-sm text-almi-text-muted">
-            DELE covers A1–C2; SIELE covers A1–C1 only; CCSE is a civic pass/fail test, not a CEFR level.
+            DELE covers A1–C2; CCSE is a civic pass/fail test, not a CEFR level.
           </p>
         </div>
       </section>
@@ -314,7 +313,7 @@ export default function HomePage() {
             {[
               "Full access to the Expresión escrita & Expresión oral AI feedback engines",
               "Unlimited auto-marked Comprensión auditiva & Comprensión de lectura, free",
-              "Full practice for DELE, SIELE and CCSE",
+              "Full practice for DELE and CCSE",
               "100% original pan-Hispanic material across all six CEFR levels",
               "$12/month, one-click cancel from your dashboard",
             ].map((f) => (
@@ -357,11 +356,11 @@ export default function HomePage() {
               },
               {
                 q: "Which Spanish exams do you cover?",
-                a: "DELE, SIELE and CCSE, across all six CEFR levels.",
+                a: "DELE, across all six CEFR levels, and the CCSE. AlmiSpanish has no SIELE practice.",
               },
               {
                 q: "Are the Writing and Speaking scores official?",
-                a: "No. They are AI criteria-based estimates to guide your preparation — only the Instituto Cervantes and SIELE award real results.",
+                a: "No. They are AI criteria-based estimates to guide your preparation — only the official exam gives a real result.",
               },
               {
                 q: "Do I need an account?",

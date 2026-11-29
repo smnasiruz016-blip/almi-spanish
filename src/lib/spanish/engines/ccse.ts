@@ -4,7 +4,7 @@
 // with DELE A2 as the language+civics route to Spanish nationality.
 //
 // Format (VERIFIED): 25 multiple-choice / true-false questions, drawn from the
-// official public pool of 300 questions ("manual" / tarea pool) published by the
+// official question bank ("manual" / tarea pool; the 2026 manual holds about 279 — RR-425: no number is shown) published by the
 // Instituto Cervantes. PASS = 15/25 correct (60%). The pool is updated annually
 // (a new "convocatoria" manual each year) — practice content must track the
 // CURRENT official pool, and civic answers must match the official curriculum

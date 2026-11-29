@@ -8,14 +8,14 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiSpanish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on Expresión escrita and Expresión oral, full-length practice, and honest estimates on each exam's real scale (DELE APTO/NO APTO, SIELE 0–1000, CCSE 15/25).",
+    "AlmiSpanish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on Expresión escrita and Expresión oral, full-length practice, and honest estimates on each exam's real scale (DELE APTO/NO APTO, CCSE 15/25).",
 };
 
 const FEATURES = [
   "Honest AI feedback on Expresión escrita (Writing) and Expresión oral (Speaking)",
   "Full-length practice across all four skills, every CEFR level (A1–C2)",
-  "Honest estimates on each exam's real scale — DELE APTO/NO APTO, SIELE 0–1000, CCSE 15/25 — never a fabricated overall",
-  "DELE, SIELE and CCSE — choose the exam your goal needs",
+  "Honest estimates on each exam's real scale — DELE APTO/NO APTO, CCSE 15/25 — never a fabricated overall",
+  "DELE and CCSE — choose the exam your goal needs",
   "Original, pan-Hispanic material — never copied from the test-makers",
   "Cancel anytime from your account",
 ];
