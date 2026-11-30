@@ -83,7 +83,7 @@ export default async function SignupPage({
       <h1 className="text-2xl font-semibold text-almi-ink">Create your account</h1>
       <p className="mt-2 text-sm text-almi-text-muted">Then $12/month. Cancel anytime.</p>
       <p className="mt-2 text-sm text-almi-text-muted">
-        Practise DELE, SIELE and CCSE with honest AI feedback across every CEFR level.
+        Practise DELE and CCSE with honest AI feedback across every CEFR level.
       </p>
 
       {error === "taken" && (

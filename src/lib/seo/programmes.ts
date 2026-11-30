@@ -45,7 +45,7 @@ export function programmesByUniversity(): Map<string, Programme[]> {
 export function programmeLanguageLine(p: Programme): string {
   return (
     `${p.name} is taught in Spanish at ${p.university}. Universities in ${p.country.name} commonly ask for ` +
-    `around DELE B2 (or an equivalent SIELE level) for a Spanish-taught ${p.level.toLowerCase()}, but the ` +
+    `around DELE B2 (or another certificate the university accepts) for a Spanish-taught ${p.level.toLowerCase()}, but the ` +
     `exact requirement is set by the programme — confirm it with ${p.university}.`
   );
 }

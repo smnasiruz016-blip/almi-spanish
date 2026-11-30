@@ -9,6 +9,7 @@ import { NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { scoreCcse } from "@/lib/spanish/engines/ccse";
+import { TEST_TOPIC } from "@/lib/rr425/format";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -28,7 +29,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
 
   const items = await prisma.spanishItem.findMany({
-    where: { id: { in: ids }, examFamily: "CCSE", active: true, skill: "COMPRENSION_LECTORA" },
+    where: { id: { in: ids }, examFamily: "CCSE", active: true, skill: "COMPRENSION_LECTORA", topicTag: { not: TEST_TOPIC } },
   });
   if (items.length === 0) {
     return NextResponse.json({ error: "No CCSE items found for this mock" }, { status: 404 });

@@ -8,6 +8,7 @@ import { prisma } from "@/lib/prisma";
 import type { CefrLevel, ExamFamily, SpanishItem, SpanishSkill } from "@prisma/client";
 import type { Exam } from "./exams";
 import { CCSE_QUESTIONS, CCSE_MOCK_COMPOSITION } from "./engines/ccse";
+import { TEST_TOPIC } from "@/lib/rr425/format";
 
 // exams.ts family ("DELE"|"SIELE"|"CCSE") already equals the prisma ExamFamily enum.
 export function toExamFamilyEnum(family: Exam["family"]): ExamFamily {
@@ -26,6 +27,8 @@ export async function pickItems(args: {
       level: args.level,
       skill: args.skill,
       active: true,
+      // RR-425: a whole test (topicTag rr425-test) is played on /practice/tests, never drawn as a single practice item
+      topicTag: { not: TEST_TOPIC },
       OR: [{ examFamily: null }, { examFamily: fam }],
     },
     orderBy: { createdAt: "asc" },
@@ -40,7 +43,8 @@ export async function pickItems(args: {
 // shuffle. Returns real DB items — answer keys are stripped by the caller.
 export async function pickCcseMock(count: number = CCSE_QUESTIONS): Promise<SpanishItem[]> {
   const pool = await prisma.spanishItem.findMany({
-    where: { examFamily: "CCSE", active: true, skill: "COMPRENSION_LECTORA" },
+    // RR-425: the whole CCSE practice tests (topicTag rr425-test) are not mock questions
+    where: { examFamily: "CCSE", active: true, skill: "COMPRENSION_LECTORA", topicTag: { not: TEST_TOPIC } },
   });
 
   const byTarea = new Map<number, SpanishItem[]>();

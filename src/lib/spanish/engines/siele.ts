@@ -70,7 +70,8 @@ export function scoreSiele(scores: SieleSkillScores): SieleResult {
     noPassFail: true,
     validYears: SIELE_VALID_YEARS,
     bridgeVerified: SIELE_BRIDGE_VERIFIED,
-    note: `SIELE has no pass or fail — it places you on a 0–1000 scale (0–250 per skill) and maps to CEFR A1–C1. This certificate is valid ${SIELE_VALID_YEARS} years. The points→CEFR bands shown here are an estimate pending the official SIELE score-levels table (siele.org/examen).`,
+    // RR-425 G6(d): only what the Source of Truth verifies. No page reaches this engine: AlmiSpanish has no SIELE practice in v1.
+    note: `SIELE Global gives a score for each paper and a global score from 0 to 1000; the certificate is valid ${SIELE_VALID_YEARS} years. AlmiSpanish has no SIELE practice in v1 and shows no SIELE estimate.`,
     confirm: CONFIRM_LINE,
   };
 }

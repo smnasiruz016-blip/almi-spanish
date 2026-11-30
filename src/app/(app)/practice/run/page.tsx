@@ -2,7 +2,7 @@
 // server-side and strips answer keys before handing it to the client composer.
 
 import Link from "next/link";
-import { findExam } from "@/lib/spanish/exams";
+import { practiceExam } from "@/lib/spanish/exams";
 import { LEVELS, SKILL_SLUG, SKILL_LABEL, isObjective } from "@/lib/spanish/types";
 import { requireUser } from "@/lib/auth";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
@@ -23,7 +23,8 @@ export default async function RunPage({
 }) {
   const user = await requireUser();
   const sp = await searchParams;
-  const exam = findExam(sp.exam ?? "");
+  // RR-425 G6(d): no SIELE practice in v1
+  const exam = practiceExam(sp.exam ?? "");
   const level = sp.level as CefrLevel | undefined;
   const skill = SLUG_TO_SKILL[sp.skill ?? ""];
 

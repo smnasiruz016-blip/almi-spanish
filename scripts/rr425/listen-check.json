@@ -1,0 +1,3947 @@
+{
+ "ears": [
+  "faster-whisper small",
+  "faster-whisper medium (condition_on_previous_text=False)",
+  "faster-whisper large-v3 (condition_on_previous_text=False)"
+ ],
+ "minRecall": 0.85,
+ "maxGap": 6,
+ "passed": 562,
+ "failed": 0,
+ "clips": {
+  "00306e4b4317d4120a51ed26": {
+   "key": "dele-a2-t3-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0056f86495b6eac142b44dda": {
+   "key": "dele-a1-t3-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "00e0c7de3a3e9c14cac096aa": {
+   "key": "dele-b1-t1-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "01264bf17e74e8756da01863": {
+   "key": "live:C2:Discusión sobre la autenticidad en las redes",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "0162a98dffafd1b2fce06f56": {
+   "key": "dele-c2-t5-tarea7-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "01a1b163003bb9650f548870": {
+   "key": "dele-a2-t3-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "02873ac50a1dcfb19cdc3716": {
+   "key": "live:B2:Aviso en la estación",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "028f810cf2e3f48cd9b2d4ed": {
+   "key": "dele-a1-t1-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0318be1c1121fd80192f86c2": {
+   "key": "dele-c1-t1-tarea3-text1",
+   "ok": true,
+   "recall": 0.991,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "03cae0da0ced23c7d382292e": {
+   "key": "dele-a2-t3-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "03f400e887b1b874af21f382": {
+   "key": "dele-b2-t5-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "052d98ba539a5c913bd6aa6f": {
+   "key": "live:B2:Debate sobre la tecnología en las aulas",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "055fbf3a6387141839578a87": {
+   "key": "dele-a2-t4-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "056db64cd075004219994a22": {
+   "key": "live:C1:Conferencia sobre el sesgo de supervivencia",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "05b03d3b2de88a30c2a4df3d": {
+   "key": "dele-c2-t1-tarea4-text1",
+   "ok": true,
+   "recall": 0.998,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "05bc039b3dbc880baf4e4c88": {
+   "key": "dele-a1-t2-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "067edae05317a4f7c9a8b184": {
+   "key": "dele-a2-t4-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "06fce1b4d76a16a5e0cc8502": {
+   "key": "dele-a2-t3-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0722fe1b5edd913160829ed7": {
+   "key": "live:C1:Discusión sobre el turismo masivo",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "078957af4a79b68a577f5414": {
+   "key": "dele-c2-t2-tarea7-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "07f8c936cb87fa05f061e7e4": {
+   "key": "dele-a2-t4-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0817c5f7a97e119d8bfcf2e3": {
+   "key": "dele-c1-t1-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "082b74a590c177596b9ffdcf": {
+   "key": "dele-a2-t5-tarea2-text3",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "084c0e6004285757af604d58": {
+   "key": "dele-a1-t4-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0852c0ed7a4b47ebbac1de64": {
+   "key": "dele-a2-t2-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "08ca96e23f828d0877dc18f4": {
+   "key": "dele-b2-t2-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0a4732fcb90c584acfd85548": {
+   "key": "dele-c1-t5-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0ab968831addbeb6b2d778b3": {
+   "key": "dele-b1-t5-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0b7ab4f7e4a28521d78562aa": {
+   "key": "dele-a1-t5-tarea3-text1",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0b9c2feadfceab9ad6d87e78": {
+   "key": "dele-b2-t4-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0d059c3875167d4b68c2052b": {
+   "key": "dele-b2-t4-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0d15517fb7b6e451b9610adf": {
+   "key": "dele-b1-t1-tarea2-text1",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "0e2cc3f1b9f32fcad25959fa": {
+   "key": "dele-c2-t5-tarea7-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0e60b327f672fb3799cb523a": {
+   "key": "dele-c1-t2-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0f2557a3e90859c8f6529349": {
+   "key": "dele-a1-t5-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0f665e70ff0e064d5a312f98": {
+   "key": "dele-c1-t3-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0f6ce9b37ff004ca5c8bd490": {
+   "key": "dele-c1-t4-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "large-v3"
+  },
+  "0f92f8b5a10496a76f182454": {
+   "key": "dele-a1-t5-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0fe7f78d1a365400f37474d4": {
+   "key": "dele-a2-t5-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "10021c343696ea828a784098": {
+   "key": "dele-a2-t2-tarea2-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1119cd3642a1fa07d16b1987": {
+   "key": "live:A2:Una llamada al restaurante",
+   "ok": true,
+   "recall": 0.882,
+   "longestGap": 5,
+   "ear": "small"
+  },
+  "1248cdb132c5ab4910389ca5": {
+   "key": "dele-b1-t2-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1265ce2165437517d8181454": {
+   "key": "dele-b1-t3-tarea1-text3",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "12d1796f9aaaf03c7f9c23f5": {
+   "key": "dele-c2-t3-tarea7-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "13ef933be11273cdcf518ec6": {
+   "key": "dele-b1-t5-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "145f9df8b98cff445cf3ba87": {
+   "key": "dele-c1-t1-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "14d7dfa502143abebc427b29": {
+   "key": "dele-b2-t1-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "14f58222aaed22fdeac0e8d2": {
+   "key": "dele-c1-t2-tarea2-text2",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "151117c237cbdea43544cd1e": {
+   "key": "dele-a2-t1-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "15135c50767c91ec15589e78": {
+   "key": "live:A2:En la parada de autobús",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "15ca9df51d2871395856d1a4": {
+   "key": "live:B2:Presentación de un proyecto vecinal",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "16f755c0a30095a868b8664e": {
+   "key": "live:A1:Anuncio en la estación",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "173c039db3cbbbeb530f32ba": {
+   "key": "dele-b2-t2-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1782461717f2344fd5c7e5a9": {
+   "key": "dele-c2-t4-tarea7-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "18c1f326c71407294717be1f": {
+   "key": "dele-c2-t4-tarea7-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "196b5d1e55dbd55481c05b1b": {
+   "key": "live:B1:Un mensaje de voz",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1a2b3ae96530ec7921b31ee3": {
+   "key": "dele-c1-t2-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1af81455677aa1ec9fab13f4": {
+   "key": "dele-a2-t3-tarea4-text2",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1b2cea4432ee4ff6d191c396": {
+   "key": "dele-b2-t5-tarea4-text4",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1b93e8f2817ef66a9c62ecec": {
+   "key": "dele-c1-t3-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1bf1d01cde13ec6a46f7678c": {
+   "key": "dele-b1-t5-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1bf2eda7bf98c319ca23a160": {
+   "key": "dele-b1-t3-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1c514837be4a7de6fe85633f": {
+   "key": "dele-c1-t2-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1ce03ba5288898377ac092c0": {
+   "key": "dele-a1-t4-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1ced19c91365b699a074346d": {
+   "key": "dele-b2-t1-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1d6c4db491703c64f699db6a": {
+   "key": "live:B1:El reciclaje en la oficina",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1de25e3c7f01d5647d2bf093": {
+   "key": "live:A2:Cómo llegar al museo",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1e8f1c07b1503d812b4d0b49": {
+   "key": "live:A2:Cambio de planes",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1fb589e18b65b2930e313a74": {
+   "key": "dele-b2-t3-tarea4-text6",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1fce0e36b1950dc46c381b0e": {
+   "key": "dele-c2-t3-tarea7-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1fdb9233ae651e3efe1937e7": {
+   "key": "dele-b1-t1-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1fe17041f5e0119ebab247e3": {
+   "key": "dele-c1-t1-tarea4-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1ff4c9d69bc7c7c454e29f5e": {
+   "key": "dele-a2-t4-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "203dc6cd04b8296cb9544c9a": {
+   "key": "dele-a1-t4-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "209980b552c753b10c8c38e5": {
+   "key": "dele-c1-t5-tarea4-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "21e7fdabd0405c9a2377a6e7": {
+   "key": "dele-a2-t1-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "22266b75c8062a4799d3b1e9": {
+   "key": "live:B1:Una entrevista de trabajo",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2309f8201933bf15e33d25c7": {
+   "key": "dele-a2-t2-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "239534b73227b23f017836ae": {
+   "key": "dele-c1-t1-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "255681529087c4514c8765f7": {
+   "key": "live:A2:Retraso en el aeropuerto",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "25b22ff72fe15efbfecaa497": {
+   "key": "live:C2:Una discrepancia entre colegas editores",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2688d653a1df76e986d3acdc": {
+   "key": "dele-a1-t1-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "268bd3952aa474b5c4576d4a": {
+   "key": "live:A2:En la farmacia",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "27284c20f7fe5044dbfcc3e1": {
+   "key": "live:C2:Sobre la falsa neutralidad de las encuestas",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "274cff107e689bdf543afd0e": {
+   "key": "dele-b2-t1-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "27a9cd5fd611d1bd708cd088": {
+   "key": "dele-a1-t4-tarea1-text1",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "281b6cc1b4bf8790ef5cf218": {
+   "key": "dele-a1-t1-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2a1e5ad0c227e08a6598a751": {
+   "key": "dele-a1-t3-tarea2-text2",
+   "ok": true,
+   "recall": 0.917,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2a7c98101f1c5526bc3b08b1": {
+   "key": "live:B1:Noticia en la radio",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2ba6aeb61051029d264a5985": {
+   "key": "dele-a2-t5-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2c137e258746f2b0d31f5f95": {
+   "key": "live:A2:Hablando del fin de semana",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2ce32d797a93ff343690fd41": {
+   "key": "dele-b2-t1-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2d1457801ba382d7b388ed81": {
+   "key": "dele-b1-t5-tarea2-text1",
+   "ok": true,
+   "recall": 0.995,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2d4b1ce4f4292523410953b6": {
+   "key": "live:C2:Reflexión de un divulgador científico",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2d63a18600a663b05b5468d9": {
+   "key": "dele-b1-t4-tarea1-text1",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2e1b875fb14f789bc5ceaabd": {
+   "key": "dele-c1-t3-tarea4-text9",
+   "ok": true,
+   "recall": 0.895,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2e87cc6c8ff1372a5e623fcd": {
+   "key": "dele-b2-t4-tarea5-text1",
+   "ok": true,
+   "recall": 0.996,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2e8d0262ce2ea5ff80199ab3": {
+   "key": "live:C1:Charla sobre la economía de la atención",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2ef2f6efa82dd3aa7a6a9e10": {
+   "key": "dele-a2-t5-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2f32386e6af7887d67a82197": {
+   "key": "dele-c1-t5-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2f7cbc4b7d7d3ebebc3ecd9d": {
+   "key": "dele-a2-t4-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2fc4fa9873bd9c00fdfa6af0": {
+   "key": "dele-b1-t2-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "30741c5c15361fd0f832f39c": {
+   "key": "dele-b2-t5-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "30d0e7d4042f1d3b5e44760e": {
+   "key": "dele-c1-t4-tarea4-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "30f0891baa50b430274031ee": {
+   "key": "dele-b2-t4-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3122128e62b805e0aff55029": {
+   "key": "dele-b2-t5-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "31c60bcc3a241fb969ff7fe4": {
+   "key": "dele-c2-t1-tarea7-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "31df55a51eb916c7c2a54d3f": {
+   "key": "dele-b2-t1-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "320b4fa887f3956082387685": {
+   "key": "dele-b1-t1-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "320c19395b402a341f06f2a9": {
+   "key": "dele-b2-t1-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "32fb32206073a1930b981bc7": {
+   "key": "dele-a2-t4-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3347cd5c458901cdce36a429": {
+   "key": "dele-a2-t3-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3353247bbedf0709d254c51e": {
+   "key": "dele-a2-t1-tarea2-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "33b754704b96e1d153719585": {
+   "key": "dele-a2-t4-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3553d05fc633aaeacaa77425": {
+   "key": "live:A1:El cumpleaños de mamá",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "35646c76bab219c2e4d71599": {
+   "key": "dele-b1-t1-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "35b3a8a4b56edb7f6693b20b": {
+   "key": "dele-c1-t5-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "35cffe2f7e1eb131ede43f2e": {
+   "key": "dele-a2-t2-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "35e074e3e5f987fb3eddc8a6": {
+   "key": "dele-a1-t5-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "364b468a0c2793fe18ace565": {
+   "key": "live:B2:Charla sobre el reciclaje",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "3668078119c6d45523a80a5c": {
+   "key": "dele-b2-pack-skript1",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "37de88c95b78265a112fcaac": {
+   "key": "dele-a2-t4-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "37f4c876da292be1cd8d8f74": {
+   "key": "dele-c1-t2-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3a0a0f76970e834180aa1ef6": {
+   "key": "live:C2:Un arquitecto contra el gigantismo urbano",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3acc9c03a7d15328ec3560f2": {
+   "key": "live:B1:El festival del pueblo",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3b465e7b9ea358d840e5f5f6": {
+   "key": "live:A2:Reservando un hotel",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "3de6f09f929f4a6daf81a2f0": {
+   "key": "dele-c1-t3-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3e1dbc69e7b098b8a9183eae": {
+   "key": "dele-a2-t5-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3e414d6b502aabac59ada099": {
+   "key": "dele-b1-t5-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3e462eb119bcb0709021d0ef": {
+   "key": "dele-b2-pack-skript4",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "3eb1ed6f85a7c60f85be6ee3": {
+   "key": "dele-b1-t1-tarea1-text6",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3ec6ba302ea711f30a30c35f": {
+   "key": "dele-b1-t3-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3f05c5ceb72312e02ded87f1": {
+   "key": "dele-a2-t2-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3fb8b55e60abdcb105c65220": {
+   "key": "dele-b1-t1-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3fcd2b009923659c37bafe5d": {
+   "key": "live:A1:Presentación de Javier",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4062888c4a84f4d643f34322": {
+   "key": "dele-c1-t2-tarea2-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "411b11ffe1a3149f346bb0cf": {
+   "key": "dele-b2-t4-tarea1-text4",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "42dc5c0cedc3d15389914384": {
+   "key": "dele-a1-t1-tarea1-text4",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4323f5603f45bc8cb66298bd": {
+   "key": "live:B1:Un problema con el pedido",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "43288f7eab998ed2db297ca7": {
+   "key": "dele-b2-t1-tarea5-text1",
+   "ok": true,
+   "recall": 0.996,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "43b614fb42d4696d6e9de038": {
+   "key": "dele-c1-t3-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "43f7ccb97b787a3031933c33": {
+   "key": "dele-a2-t2-tarea1-text5",
+   "ok": true,
+   "recall": 0.895,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4430e05674a3155ec07bf8d4": {
+   "key": "dele-b2-t1-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "44d8f775927d01e5b419b235": {
+   "key": "dele-c1-t5-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "450f57e441fb6fede919fca1": {
+   "key": "dele-b1-t3-tarea1-text4",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "45198784f73574be84bf3edd": {
+   "key": "dele-b1-t4-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "45a8badcb9443b8846eeafdd": {
+   "key": "dele-c1-t1-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "45d61f8171d3297d54eaa79d": {
+   "key": "dele-a1-t3-tarea4-text1",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "461eb2ad3ff803ef7750f243": {
+   "key": "dele-b2-t1-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "461f7463b75fcbad3d0fe143": {
+   "key": "dele-a1-t2-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "46672b611a818362eaad1c67": {
+   "key": "dele-b2-t2-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "47284be5c86655e0fe6aad74": {
+   "key": "dele-c1-t1-tarea4-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "48996d506a2677023967ed9c": {
+   "key": "live:A2:Una invitación a cenar",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "49da1d00a2280bd84718b5fa": {
+   "key": "dele-a2-t3-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4a00f08012f31edcb10e8a0d": {
+   "key": "dele-a2-t3-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4a70794b495e4e5c4fc036a4": {
+   "key": "dele-b2-t5-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4ae9ac7ff6f5ca397cab75e6": {
+   "key": "dele-c2-t5-tarea7-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4bc21033775a2999b64f88ab": {
+   "key": "dele-a1-t4-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4c38b2e2987c0089795e3062": {
+   "key": "live:B1:Planes para el fin de semana",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4cdefd20fcebb1f90c32db17": {
+   "key": "dele-c2-t5-tarea6-text1",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4e125a5379ef9708dee26136": {
+   "key": "dele-b2-t5-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4f998dd339726757eeb38b76": {
+   "key": "dele-b1-t4-tarea3-text1",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4fd29f3ee2b57fe92135cc8c": {
+   "key": "dele-a1-t4-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "502591b1f3d560079574306e": {
+   "key": "live:B1:Vacaciones en la montaña",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "50890d3269f0c169ca4503f0": {
+   "key": "dele-a2-t5-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "50c5e348788bc2c250e796c3": {
+   "key": "live:C2:Contra la obsesión por la juventud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "515d7b787cba72d50c5040f4": {
+   "key": "dele-a2-t5-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "518b759235f8382d1b8d759b": {
+   "key": "dele-c2-t1-tarea7-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "51fb700bb895680f17c342b9": {
+   "key": "dele-b2-t3-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "51fcfa2a85a7567027f5d2b5": {
+   "key": "dele-b2-t4-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "521f49a89cbb39c589a48664": {
+   "key": "dele-c2-t4-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "532dcc3f921bd15147e424b3": {
+   "key": "dele-c1-t1-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "54aabb72a87d16ee9f498eff": {
+   "key": "live:B2:Monólogo sobre el insomnio",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "54ebc80464a86de82ef1f69f": {
+   "key": "dele-c1-t2-tarea4-text10",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "550ed3fff73d989fc06f8d08": {
+   "key": "live:A1:En la cafetería",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "552b14c01e95f9c7749c9a1a": {
+   "key": "live:B1:Consejos para el examen",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "55632b543c7c12d9a09ded23": {
+   "key": "dele-a2-t2-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "55b3e4d043ff2c490c0b5998": {
+   "key": "dele-a2-t3-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "55bd8db30a89b00febcf23c5": {
+   "key": "dele-c1-t3-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "56d02c9da51bdbd7eb8753cc": {
+   "key": "dele-a2-t2-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "577efd92a2a467deeb28b9ad": {
+   "key": "dele-a2-t5-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "578a1990ac58c4f0f48d1696": {
+   "key": "dele-a1-t1-tarea1-text5",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "58584a32b57f1501113a3963": {
+   "key": "live:C1:Tertulia sobre el lenguaje",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "59abf1172113678fe05a57c2": {
+   "key": "dele-b2-t5-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5a18324004a8152c354a70a8": {
+   "key": "dele-a2-t4-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5a3e29e4c2be381353fbc81a": {
+   "key": "dele-c1-t2-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5bb351c62f915f595051645e": {
+   "key": "dele-b2-t2-tarea4-text2",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5beafb0a3f5334aab38c69b7": {
+   "key": "dele-b2-t2-tarea5-text1",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5c9c488e143719c8ad14de82": {
+   "key": "dele-c1-t2-tarea4-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5cdbe05a4ffb43dc3b9490a0": {
+   "key": "dele-c1-t5-tarea4-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5cea25490a4fa10d4f7be3a6": {
+   "key": "dele-a1-t5-tarea4-text1",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5d33c560ecc843e5d3d62c28": {
+   "key": "live:B1:El gimnasio nuevo",
+   "ok": true,
+   "recall": 0.959,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5d3a781ac7a6f9f8c9372d46": {
+   "key": "dele-a2-t3-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5de12fc579a283a09a85742e": {
+   "key": "live:C1:Conferencia sobre el efecto placebo",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5dfc6e79c11423c8ae354d68": {
+   "key": "live:C2:Un cocinero contra la tiranía de las estrellas",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5e3466e17939abc1eb04bd26": {
+   "key": "dele-a2-t1-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5eaf65ae83f7c21afc5f31f1": {
+   "key": "dele-c1-t4-tarea4-text10",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5fcc79c055c1e4f95582d3de": {
+   "key": "dele-b2-t3-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5fe7f64964ab7b8d0bd07a13": {
+   "key": "dele-c2-t2-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "600b37673b98527700c30032": {
+   "key": "dele-a1-t2-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "609f6f46e6d35a90f375b0a0": {
+   "key": "dele-c1-t5-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "61767e5ac4686c748802c2a1": {
+   "key": "dele-a2-t4-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6236d743281d888871b595ad": {
+   "key": "dele-b2-t2-tarea2-text1",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "624a7bf6153bbee1c2b5c592": {
+   "key": "dele-a2-t5-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "63110dba11e4028c920b495d": {
+   "key": "dele-b1-t5-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "633ed3f1384f545abdee5dce": {
+   "key": "dele-c1-t4-tarea1-text1",
+   "ok": true,
+   "recall": 0.998,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "636df018afb6345f84998566": {
+   "key": "dele-c1-t1-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "63ac71965b8d0a6c33ef3d67": {
+   "key": "live:A2:En la estación de tren",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "63efc24886e47266ef30f9ad": {
+   "key": "dele-b2-t5-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6407a673b817bd7f5ccab60d": {
+   "key": "live:C2:Confidencia sobre un premio literario",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "65434c01f333af93eafbbd50": {
+   "key": "dele-a2-t4-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "659db2b28e66b6ee52e64d3e": {
+   "key": "dele-a1-t4-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "661a6ac7471c4cf602d1655b": {
+   "key": "live:C2:Sobre el elogio de la improductividad",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6706387057fb360a113ba79c": {
+   "key": "live:B1:La compra de segunda mano",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6776b7bcf651a765d6bd4f1a": {
+   "key": "dele-b2-t4-tarea1-text2",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "678d04d6e12cf6878bb82ca6": {
+   "key": "dele-c2-t2-tarea6-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "67900fc86f636de8436e01b7": {
+   "key": "live:A2:Preguntando por una calle",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "67b470ec0fcebb77bdfba5bf": {
+   "key": "dele-a2-t1-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "67c373d6bf1c4104f737babf": {
+   "key": "dele-c1-t3-tarea1-text1",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "684922e5af08ce8581274b76": {
+   "key": "dele-b2-t3-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "68be4202dc1897f90c167c58": {
+   "key": "live:C2:Una jueza jubilada reflexiona sobre la duda",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "68c4e0ea398eb392261bb3e8": {
+   "key": "dele-c1-t2-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "68cd0a6b72faa3f7694b01b5": {
+   "key": "dele-a1-t5-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "68fa28066f1da3bc604da373": {
+   "key": "dele-a1-t5-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "69016f5c36e4f6966f4c7c3a": {
+   "key": "dele-a1-t1-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "690c3bd32771a9dcbaf24462": {
+   "key": "dele-b2-t2-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "690e34342167cd14e1056bcf": {
+   "key": "dele-c1-t2-tarea3-text1",
+   "ok": true,
+   "recall": 0.997,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6952c673ab8e065719dc2a81": {
+   "key": "dele-a1-t5-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "69933334876d1a769824728b": {
+   "key": "live:C1:Monólogo sobre la caligrafía perdida",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "69c8febe9c023893cc32e131": {
+   "key": "dele-c1-t1-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "69d7a8708df02724360f0751": {
+   "key": "dele-c2-t4-tarea6-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6a4ec3b47d3503bdc6bb4873": {
+   "key": "dele-b1-t1-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6a5bdec14c2e6e9f47d59134": {
+   "key": "dele-a1-t2-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6a8321336c11c946e3f28801": {
+   "key": "dele-c2-t3-tarea7-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6aa4155ac481c55a2153f134": {
+   "key": "dele-c2-t5-tarea7-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6ab464f6972cd895bc1caba9": {
+   "key": "dele-c2-t5-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6bfa2a83a661c00fee172baa": {
+   "key": "dele-c2-t1-tarea7-text4",
+   "ok": true,
+   "recall": 0.909,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6c576c7d25c3174809016832": {
+   "key": "dele-a2-t5-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6c8acb7d446a1493ea2726d0": {
+   "key": "dele-b2-t2-tarea4-text3",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6c92272ede547d4c39f475a5": {
+   "key": "dele-a2-t2-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6cc3e8e3e66e9cf389e0d5ba": {
+   "key": "dele-b1-t2-tarea1-text4",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6d0b565086c3fab6b3952173": {
+   "key": "dele-b2-t3-tarea2-text1",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6d6bcf2936dc8908f52a6086": {
+   "key": "live:C2:Dos amigas ante la impostura profesional",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6efe249d10163f9ea59813f6": {
+   "key": "dele-c2-t1-tarea7-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6fae3724b266a7369225e382": {
+   "key": "dele-a2-t4-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "701e846f23b445a534f34263": {
+   "key": "live:A2:En la consulta del médico",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "70e6c95e03430845e40159f8": {
+   "key": "dele-c1-t4-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7107ec244132478710421cee": {
+   "key": "dele-a1-t1-tarea2-text2",
+   "ok": true,
+   "recall": 0.875,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "712ddbc88a932b658e35e304": {
+   "key": "dele-b1-t2-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "727b46bb05e6b96e45df5345": {
+   "key": "dele-b2-t5-tarea1-text1",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "72913d0be0213d63c5398041": {
+   "key": "dele-a2-t4-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7313f79df613059bdbdfc35b": {
+   "key": "live:C2:Debate sobre el teletrabajo y sus espejismos",
+   "ok": true,
+   "recall": 0.995,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "746f4ace88fb5e4645f70253": {
+   "key": "dele-c1-t1-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "74c735683b5b3b6af4a5048f": {
+   "key": "dele-c2-t4-tarea7-text6",
+   "ok": true,
+   "recall": 0.871,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "762598a6610b91eae6674b2f": {
+   "key": "dele-b2-t1-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "76cbdc131f78e016622b594f": {
+   "key": "dele-b1-t3-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "776953b932f524e411203b52": {
+   "key": "dele-a2-t4-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7775acef466324945e78eced": {
+   "key": "live:B2:Conversación sobre mudarse al campo",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "77ab537c8743bce103d1612d": {
+   "key": "dele-a1-t2-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "78012ac41da23f1d014aa403": {
+   "key": "dele-b1-t2-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "785fdf8346b69df746cf5cd2": {
+   "key": "dele-b2-t2-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "78b6979c07d7c296d5976223": {
+   "key": "dele-a2-t2-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "medium"
+  },
+  "792fa28db0758fdd36e934c8": {
+   "key": "dele-b1-t2-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7983cee29c2b58bdc6d0f98c": {
+   "key": "dele-b1-t2-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7ab4a4e859129afab2b9dd4f": {
+   "key": "dele-c2-t2-tarea7-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7b44cd0d993725033656ec2b": {
+   "key": "live:B2:Consejos de una economista",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7b5fd721641f5c7d49510f20": {
+   "key": "dele-a2-t5-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7be77cab88f64ecdfad77b24": {
+   "key": "dele-b1-t3-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7bfec3c042c31115047d8dfb": {
+   "key": "dele-b1-t3-tarea2-text1",
+   "ok": true,
+   "recall": 0.996,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7c0f49e1faff8a350e3fadcd": {
+   "key": "dele-a1-t1-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7c6579becf4da6d537387fac": {
+   "key": "live:B2:Opinión sobre los exámenes",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7c7f11011691368b150c6fb3": {
+   "key": "dele-b1-t1-tarea3-text1",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "7d0e451252afc9cffd8e568c": {
+   "key": "dele-a2-t1-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7d29bfb93f3a5e5be6e9b093": {
+   "key": "dele-b2-t4-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7d61fce44df1ac665e2d9ba9": {
+   "key": "dele-b1-t2-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7d7bc1b487d5b6d8a14079ba": {
+   "key": "live:A1:La familia de Rosa",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7e3ac4696cba0df4d5074323": {
+   "key": "dele-c2-t2-tarea4-text1",
+   "ok": true,
+   "recall": 0.997,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "7eee85645487ac4f32d6dfa2": {
+   "key": "dele-a1-t2-tarea4-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7ef5dac1ef32622bf9c607a8": {
+   "key": "dele-c1-t3-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8029f9e7f6682bbbfeafc510": {
+   "key": "live:C1:Debate sobre el teletrabajo permanente",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "8116960792a659c35c0856b0": {
+   "key": "live:B2:Cambio de carrera profesional",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "819c85207235547e07be394e": {
+   "key": "dele-c2-t2-tarea7-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "819cb80e46a10ed323c0be6f": {
+   "key": "dele-a2-t5-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "81aee229edf299b4e62a55aa": {
+   "key": "live:C2:El actor que teme al aplauso fácil",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "81f6c3c16fd7345d02bdc4b3": {
+   "key": "dele-a1-t2-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "822bd2651c289b467a05a65f": {
+   "key": "dele-c2-t5-tarea7-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "828833540f310b7085972891": {
+   "key": "dele-b2-t5-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "82ae77b72eb4c0e6a4e45a63": {
+   "key": "dele-a2-t3-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "82b019fb5805121f6ffbcd34": {
+   "key": "live:C1:Reflexión sobre el bilingüismo",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "82e55fcb1580785418fe0e49": {
+   "key": "live:A1:La rutina de Miguel",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "83ac23d6725e394839b07ff0": {
+   "key": "dele-a2-t2-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "83ff9a1c3695161c3511b6f9": {
+   "key": "dele-a1-t3-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "845b7d4cadff048f2870bb01": {
+   "key": "dele-a1-t3-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8485f071d641b31ef0e96a13": {
+   "key": "dele-c1-t5-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8545acbcba16590cffb7f5e7": {
+   "key": "live:A1:Planes para el sábado",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "85c3cc0ece1467d5d5d01285": {
+   "key": "dele-a2-t1-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "85ea381c4b6eed5200ba3289": {
+   "key": "dele-c1-t4-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "861183236ba5e180258fe9ff": {
+   "key": "dele-a1-t2-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "862e7749719e51f91d075aad": {
+   "key": "dele-b2-t3-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8673d0ac4d0522c9aac0a630": {
+   "key": "dele-c2-t4-tarea7-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "86d6274249ba5d3f92837e5f": {
+   "key": "dele-b1-t3-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "880c7ce24182c4eeea622fe4": {
+   "key": "dele-c2-t5-tarea7-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8829b3283d3d0c5a86e9aaa9": {
+   "key": "dele-c1-t5-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "88f0c0b98650570cb054a233": {
+   "key": "dele-b2-t1-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8920c82c0c7ae44088347697": {
+   "key": "dele-a2-t2-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "89b87d228365c4182403edb6": {
+   "key": "dele-b1-t5-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "89e1cb0693ceb432d1289c5d": {
+   "key": "dele-b1-t4-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8a42dff8ad45d6f8a59c2854": {
+   "key": "dele-a1-t3-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8b130410beda7f72615860f7": {
+   "key": "dele-b2-t4-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8b35672e291b33ec20f93fa2": {
+   "key": "dele-a2-t5-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8b6588427d7b453bd1c93cac": {
+   "key": "dele-a2-t3-tarea1-text4",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8c746b50ec7501003bca1ddb": {
+   "key": "dele-c2-t5-tarea7-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8de3dd8cf8e7b2b1ddea3cfc": {
+   "key": "dele-b1-t5-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8df5d5392370b9e13b902268": {
+   "key": "dele-b1-t3-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8e61480b6968b22ab7d69ba1": {
+   "key": "dele-b2-t4-tarea4-text2",
+   "ok": true,
+   "recall": 0.893,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8ea73fb08d9dfc81a564bc47": {
+   "key": "dele-a1-t1-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8f058268e77a8fdcbc8a5256": {
+   "key": "dele-c1-t3-tarea2-text3",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8fbd415cc5e27dea111f15c0": {
+   "key": "dele-b2-t4-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "908e1fbb8146a8269cbc1788": {
+   "key": "dele-a1-t1-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "90c6274ed1897650b4ebe839": {
+   "key": "dele-b2-pack-skript2",
+   "ok": true,
+   "recall": 0.995,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "92008fb37f2c1d0cbdf85108": {
+   "key": "dele-b1-t1-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9275002329758cc6a1fa002b": {
+   "key": "dele-c1-t2-tarea2-text4",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "92f64e7a94b8812117a5b285": {
+   "key": "live:A1:El nuevo compañero",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "935de7cf3a9a561f6f4eb71a": {
+   "key": "dele-b2-t3-tarea1-text1",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "93a6ff69b8e26470a1e61f66": {
+   "key": "dele-c1-t3-tarea4-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "93f306af5bb8a486b6a71595": {
+   "key": "dele-a2-t3-tarea1-text1",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9525f716376a089599c77db9": {
+   "key": "dele-b1-t2-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "95655e67e67f362126d3e76b": {
+   "key": "dele-a2-t5-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "95923887922b86e422e81129": {
+   "key": "dele-c1-t3-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "95e568cec068653decfc055b": {
+   "key": "dele-b2-t4-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "96087077db0679fc8a9564b9": {
+   "key": "dele-b1-t4-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "965626e1368db530c3fd76a2": {
+   "key": "dele-b1-t4-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "97618438faa3c1a4fa3c6268": {
+   "key": "live:B1:Alquilar un piso",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "97744751aab97553629fc6d9": {
+   "key": "dele-b2-t1-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "97b944bb184a7d8b7a65aca2": {
+   "key": "live:C2:El traductor y la tentación de mejorar el original",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "98ed95f7f9c7dd6b4d391b42": {
+   "key": "live:A1:Ana se presenta",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "99cfc9e46f1f032666aba0c7": {
+   "key": "live:B2:Una reseña de teatro",
+   "ok": true,
+   "recall": 0.942,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9a2df5bcf2b6a02b0adb866e": {
+   "key": "live:C1:Entrevista a una restauradora de obras de arte",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9adf013e6a693c96768c1fc2": {
+   "key": "dele-a1-t4-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9b4e5ce05926e5f86ad05442": {
+   "key": "dele-c1-t1-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9b5942a970d322eae6be3357": {
+   "key": "dele-c1-t5-tarea2-text4",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9ba347e0a653f746365127f3": {
+   "key": "dele-b2-t2-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9c1c936884de339abcc2e309": {
+   "key": "live:B2:Planes para un festival",
+   "ok": true,
+   "recall": 0.991,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9cc4f773d0c5bf5663d5fa2d": {
+   "key": "dele-c1-t3-tarea4-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9cdb3f743410433d0ea2f2e3": {
+   "key": "dele-a1-t4-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9d1b6a8fad3bf1c68c9e54a2": {
+   "key": "dele-a2-t3-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9d62056c00c22929d79fabf4": {
+   "key": "dele-c2-t3-tarea7-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9da49a197679ef1d67c6212f": {
+   "key": "live:A1:En el médico",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9dcba88b67e9484dd42a565b": {
+   "key": "dele-b1-t1-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9e418805c5f035bf3c17fed7": {
+   "key": "dele-c2-t1-tarea6-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9e9d861943574c5f64971530": {
+   "key": "dele-b2-t4-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9f542c709586fb6e08ca9098": {
+   "key": "live:A1:El tiempo de hoy",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a0364e7c26ce23fd81069f1c": {
+   "key": "dele-a1-t5-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a09eadf11da693c0856deed6": {
+   "key": "dele-c2-t4-tarea4-text1",
+   "ok": true,
+   "recall": 0.995,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a0b7589aec3eb74d4d571823": {
+   "key": "dele-a1-t3-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a1e51a5db79847a93e9176a3": {
+   "key": "dele-c2-t3-tarea5-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a2b87078270aaf0645f0fb95": {
+   "key": "dele-b1-t4-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a310884760efea0a6cfe03ab": {
+   "key": "dele-b2-t5-tarea3-text1",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a44fcf4ef7fd967bfd966c2c": {
+   "key": "dele-a1-t1-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a4a124c1b201afcc9331605e": {
+   "key": "live:B1:Recuerdos de la infancia",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a7653f55dbe5c5ca14a3a564": {
+   "key": "dele-a2-t4-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a7a05962d0bd0c602f301a3e": {
+   "key": "dele-b2-t3-tarea3-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 5,
+   "ear": "small"
+  },
+  "a8090f2f2d27c37ca7cd10a7": {
+   "key": "dele-b1-t2-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a82e7d20735cc04a1a1a351d": {
+   "key": "dele-a2-t2-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a88ea2d375c355c1f53c9d74": {
+   "key": "dele-c2-t3-tarea6-text1",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a8c3dc56ba513f1091ea2c6a": {
+   "key": "dele-a1-t3-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a910945a97c00c81d6e803bf": {
+   "key": "dele-a2-t3-tarea2-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "aa2c90ccb033f92dc553ea91": {
+   "key": "dele-c2-t2-tarea7-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ac6e10841dde156c093bb878": {
+   "key": "dele-a2-t2-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ad4aa76c7327da23dad8ccb7": {
+   "key": "dele-a2-t2-tarea4-text5",
+   "ok": true,
+   "recall": 0.938,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ad8242d2332422209933cec7": {
+   "key": "live:B1:El anuncio del aeropuerto",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ae41d3bd3b855c8fdde90622": {
+   "key": "live:B2:Dudas sobre un máster",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ae989788842ba7fce21b1a41": {
+   "key": "dele-a2-t5-tarea2-text5",
+   "ok": true,
+   "recall": 0.913,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "aebb70d5b8fab7dd06d419ea": {
+   "key": "dele-b2-t1-tarea2-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "af27979e4a52bcc2f84f9ff6": {
+   "key": "live:A1:Anuncio en el aeropuerto",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b01ec3e1670614a94ff717c8": {
+   "key": "live:C1:Conversación sobre un ascenso rechazado",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b0246d496622991794ae1d3f": {
+   "key": "dele-a2-t1-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b0391e7933b78491646df9aa": {
+   "key": "live:A1:Un café con leche y un croissant",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b0ca98c6aef3fdd53c6cbd2c": {
+   "key": "dele-b1-t5-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b0cff7b6b09b474b4daec247": {
+   "key": "dele-a2-t5-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b0db4f354bdf9d28dc77a49d": {
+   "key": "dele-b1-t2-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b142a77657e430bb2e6a05e7": {
+   "key": "live:A2:Mensaje de voz",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b155e91d0df806817c6eed84": {
+   "key": "live:A1:Direcciones a la farmacia",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b30bf099036ea9b6553df5f4": {
+   "key": "dele-b1-t5-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b373888729283c6834ddda37": {
+   "key": "dele-a2-t2-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b4a4a9dd050bbb2ad3e04393": {
+   "key": "dele-b2-t2-tarea3-text1",
+   "ok": true,
+   "recall": 0.996,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b4aff215834a28cc4dfe29ce": {
+   "key": "dele-a2-t2-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b5a582760f5b8fde0d9a0b49": {
+   "key": "dele-b2-pack-skript7",
+   "ok": true,
+   "recall": 0.995,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b612f99e53e50984dfa1f38d": {
+   "key": "live:A2:Anuncio en el supermercado",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b650a81c33a4fc03e44e977d": {
+   "key": "dele-b2-pack-skript3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b695538c2e94b19560456f81": {
+   "key": "dele-a2-t4-tarea2-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b72864b897c75ec4b9c0a0d7": {
+   "key": "dele-c2-t4-tarea7-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b87f096b030b86af21ebdef6": {
+   "key": "dele-c1-t3-tarea4-text6",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b8af608b6a6484eceeb0dddb": {
+   "key": "dele-a2-t1-tarea4-text6",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b905b4e89c0bd35b66d3db44": {
+   "key": "dele-b2-t4-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b9082d3bc3c9e5a3d460d6e2": {
+   "key": "dele-b2-t5-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b93333f0675d481629d91796": {
+   "key": "dele-c1-t4-tarea2-text4",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b990c0273b4b3316ea1b4908": {
+   "key": "dele-a1-t5-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ba994ca05fa95f2e4369d495": {
+   "key": "live:C1:Fragmento de un pódcast de economía",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ba9b358584fe4117d7a28a33": {
+   "key": "dele-a2-t3-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "badcea8203e1095695bb95d3": {
+   "key": "dele-a1-t1-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bb13a63934f93f7ad3cb0ea3": {
+   "key": "dele-b2-t5-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bc85f5d29544d7d41f05322a": {
+   "key": "live:B2:Programa de radio sobre lectura",
+   "ok": true,
+   "recall": 0.991,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bd361a98b8d9c21772b75d3c": {
+   "key": "dele-a1-t3-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bdeab38b5328b758ccbe1f29": {
+   "key": "dele-c1-t4-tarea4-text4",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "be326d57b26bd7e39d7074a3": {
+   "key": "dele-a1-t4-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "be7019cf2713ca595924827b": {
+   "key": "dele-a2-t4-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "beb31c3b15bfed33bb7c3696": {
+   "key": "dele-a2-t1-tarea3-text1",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "becfa40fda01384bd27ee2d6": {
+   "key": "dele-c1-t3-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bf29652ff9c5cc38d3b1f685": {
+   "key": "dele-b2-t2-tarea1-text6",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bfe0a297504bbefdabad8b4e": {
+   "key": "live:C1:Entrevista a un economista sobre el decrecimiento",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bff941a1753612120558173c": {
+   "key": "dele-b2-t3-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c02e21cb8769fb3dabeaca45": {
+   "key": "dele-c2-t4-tarea7-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c1adca8a0ec6df8e1fc2ea3d": {
+   "key": "dele-b1-t4-tarea4-text2",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c28c874a717fdd14004ef60b": {
+   "key": "live:A2:Recado en el contestador",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c2fca26b1c79e13efccf46cd": {
+   "key": "live:B2:Entrevista a un cocinero",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c3b2643e3eb725a9cb5ff944": {
+   "key": "dele-c2-t1-tarea7-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c3c20c97a115b1ccae3f045e": {
+   "key": "dele-c2-t1-tarea7-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c472855efd6f190013411d2f": {
+   "key": "live:A2:El mensaje de una amiga",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c57a1791e72ffc927cd7f79f": {
+   "key": "dele-b1-t2-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c5f343e25266371922a8bad3": {
+   "key": "dele-a2-t2-tarea4-text2",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c624db04d675f7e0621baeb9": {
+   "key": "dele-c2-t5-tarea7-text7",
+   "ok": true,
+   "recall": 0.931,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c778a4ecc1a66de93bb13756": {
+   "key": "dele-a1-t2-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c7a8be3b86e0ca2d4dada70d": {
+   "key": "dele-c1-t5-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c7ec6de950b75e35d61d9f62": {
+   "key": "dele-b1-t5-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c8144d0c986fa4abc8937615": {
+   "key": "dele-a2-t5-tarea2-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c8f2cd5c472c93c6cc9c70c5": {
+   "key": "dele-a2-t3-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c925e3d827513f63b77368f6": {
+   "key": "dele-b1-t4-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c9654c818fd472b7c3f894e5": {
+   "key": "dele-b2-t3-tarea4-text4",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c9799f9b1203c4afb50c4a5d": {
+   "key": "dele-a2-t1-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c9ca1c634fc3d32612a51852": {
+   "key": "dele-b1-t2-tarea2-text1",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ca42c717f72c6f9c3116b791": {
+   "key": "dele-c1-t5-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ca482b5a45bb0b7689db09c8": {
+   "key": "dele-a2-t5-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cb00e92f995aa066e0e40308": {
+   "key": "live:B2:Reflexión sobre las redes sociales",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "cb4a84d74d96cfd9559f827b": {
+   "key": "dele-a2-t1-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cb4dcc1fc5791abc36653180": {
+   "key": "dele-b2-t4-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cbbe30ac7eccba7cfd15fb9e": {
+   "key": "dele-a2-t1-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cbbefce66042d313e426ad33": {
+   "key": "dele-c1-t4-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cc1b67fcc16a6f20c81f9e6e": {
+   "key": "dele-b2-t2-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cd655ee5e8c029b32c346960": {
+   "key": "dele-a2-t1-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cf0d5b0ae52097244532280c": {
+   "key": "live:C2:Negociación tensa sobre un traslado laboral",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "cfcde874c2e2bcf90bbcf2b7": {
+   "key": "dele-b1-t4-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d065c885d70aa49c5ec87b9d": {
+   "key": "live:A1:Reservar una mesa",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d1b0cb7ab3c09d5d677ffec3": {
+   "key": "dele-a2-t3-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d23aa1f874c38575d4217caa": {
+   "key": "live:A1:En la tienda de ropa",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d25ae0538c044a431e66a5a9": {
+   "key": "dele-c1-t4-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d2c6719ccb1c73aaab9ceb32": {
+   "key": "dele-a2-t1-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d2cc2c019499a55a6d788704": {
+   "key": "dele-c2-t5-tarea4-text1",
+   "ok": true,
+   "recall": 0.995,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d3183cd6baf7653f791783ae": {
+   "key": "dele-b1-t4-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d35073f81346786229c6dc28": {
+   "key": "live:C1:Monólogo sobre la procrastinación",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d444d49de5e537f8bc61406d": {
+   "key": "live:B1:Entrevista a una deportista",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d49dc39147c0389d06aaa63b": {
+   "key": "dele-c1-t5-tarea4-text9",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d4a70f2eaf80d95209d73cbc": {
+   "key": "live:A2:El primer día de trabajo",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d4bbc3cbd92c3bc7e8f79fa5": {
+   "key": "dele-a2-t1-tarea2-text3",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d4c2d5434fe3008e17882510": {
+   "key": "dele-b2-t2-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d524af1d9cc461e9436d4ee2": {
+   "key": "dele-b1-t3-tarea5-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d5310533cdcc03189f2145c5": {
+   "key": "dele-b2-t2-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d564e5d99c6de402fcbdb4f8": {
+   "key": "dele-b1-t3-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d5fe5a9b00e327e53f041c42": {
+   "key": "dele-a2-t5-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d6685365b397d6d42c5f48c6": {
+   "key": "dele-b1-t4-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d69909067f379eba03e94963": {
+   "key": "dele-b1-t3-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d6a7b660e07aaf25959b0ad8": {
+   "key": "dele-b1-t3-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d6c294073bbaa6db23c1c39b": {
+   "key": "live:C1:Tertulia sobre premios literarios",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d7588cddcce60a79de03be95": {
+   "key": "dele-c2-t4-tarea7-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d8700864020648bd7ffacc5c": {
+   "key": "dele-a2-t5-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "da51f8c130042937fa8894a5": {
+   "key": "dele-c2-t2-tarea7-text6",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "daa4b99c00e53ef226285c29": {
+   "key": "live:B1:En la biblioteca universitaria",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dab4a4e6a944284d577ca17e": {
+   "key": "dele-c2-t2-tarea7-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "db043c9bf1dd4b0feccab690": {
+   "key": "live:A1:Compras en el mercado",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "db1a65a879fa9faae48c0a74": {
+   "key": "dele-c1-t1-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "db23ad7846cb401e0421aab5": {
+   "key": "dele-c1-t5-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "db2ddad44b2c9522d5bfe694": {
+   "key": "dele-a2-t2-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "db4d7f9d555eb013c4f3deb6": {
+   "key": "dele-a2-t1-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dbf47adec97de269a3b6b279": {
+   "key": "live:B1:Dolor de garganta y tos",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dc05d1d1d5858405a6f942d1": {
+   "key": "dele-a1-t3-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dc12d11561c243e98a25396c": {
+   "key": "dele-a2-t4-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dcab306831ed5aa4b8c5c1d2": {
+   "key": "dele-a2-t1-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dcbff859b1d2d9684820ab7b": {
+   "key": "dele-c2-t1-tarea5-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "dce449c9e68ca10197a37779": {
+   "key": "dele-c1-t2-tarea1-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "dd304dea7e125a7d7989ca4a": {
+   "key": "dele-b1-t3-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "dd71eb36fff1d9e6f81cb53b": {
+   "key": "dele-b1-t4-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "de57ea63987f168ed23cf4dd": {
+   "key": "dele-a2-t4-tarea4-text7",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "dea424e6f234595f3d652b6e": {
+   "key": "dele-b1-t2-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "deb790530a3ccc96bb6e1d59": {
+   "key": "dele-c2-t3-tarea7-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "df9aa047eed43a8839f2e8d4": {
+   "key": "dele-c1-t4-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e01e6e3754dbc13578913ec3": {
+   "key": "live:C1:Debate sobre la inteligencia artificial en el aula",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e0986d87b7224da675eaf341": {
+   "key": "live:B1:La radio del tiempo",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e103be34720dce2aa8319b00": {
+   "key": "dele-c2-t4-tarea7-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e123116694d54cf91dc4ba65": {
+   "key": "dele-b1-t5-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e140866bf2b29e77a43a6929": {
+   "key": "live:C2:Conferencia sobre la traducción",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e22a8ec855a58279fecdcda0": {
+   "key": "dele-a2-t3-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e2d0c0925302cb2b2bf74be2": {
+   "key": "live:C1:Programa de radio sobre el insomnio",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e2ed8254fb272fce25b87aae": {
+   "key": "live:A2:En la clase de español",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e32dc2cb68a2505df3107f56": {
+   "key": "dele-c1-t4-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e35d9bb9c6be973f0bc7ca60": {
+   "key": "dele-c1-t1-tarea4-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e587410205d1fa12505a8b26": {
+   "key": "dele-a1-t2-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e644ffcda32b3df1c03db2d3": {
+   "key": "dele-b2-pack-skript6",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e6c1e3eb8544a3dc943778c7": {
+   "key": "dele-b2-pack-skript5",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e6d8d4dfa1ee1d3e33b28820": {
+   "key": "dele-b2-t3-tarea4-text1",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e6f1afb25e18d00bbc2db714": {
+   "key": "dele-c1-t1-tarea1-text1",
+   "ok": true,
+   "recall": 0.991,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e79a6eb60e82c31cb28cd82a": {
+   "key": "dele-c1-t2-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e81e34cd558437833b2a8115": {
+   "key": "dele-c1-t4-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e8ba6aaad25b0ba480564f5d": {
+   "key": "dele-b1-t2-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e9093bb8bf8fe966ec752bed": {
+   "key": "live:C2:Monólogo sobre la nostalgia gastronómica",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e95afa1bd5a30e20741a4e64": {
+   "key": "dele-c1-t2-tarea4-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e996f6ceb96f011080d1e9ac": {
+   "key": "dele-b1-t1-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e9ba59c14a3e9fffd33c00d9": {
+   "key": "dele-c2-t1-tarea7-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e9e233dc80bfbd5a792fc3f1": {
+   "key": "dele-a1-t2-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ea0832d7369b4a72f46ef435": {
+   "key": "dele-a2-t1-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ea1bfacfe4633c83a1bcceb8": {
+   "key": "dele-b1-t1-tarea5-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "eab35feb1a887b2adf94845e": {
+   "key": "dele-b1-t3-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ead4810cffb1467e8933fc6b": {
+   "key": "dele-a1-t4-tarea1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "eb0cbce8f88a971e7110750d": {
+   "key": "dele-c2-t3-tarea4-text1",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "eb89627eb5c2d614c34f9795": {
+   "key": "dele-c2-t3-tarea7-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "eba35835639b5503d9121a5d": {
+   "key": "live:A1:En el hotel",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ebb3cc937f86911e8a25b487": {
+   "key": "dele-b2-t5-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ec735bd9cdadda6c947e6b7f": {
+   "key": "live:B2:Conferencia sobre el sueño",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ecace06d89805c4d33780149": {
+   "key": "dele-b1-t1-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ecbfd6405a0c18de1003e826": {
+   "key": "dele-b1-t4-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ed1296151bfad92c87724f04": {
+   "key": "live:B2:Debate sobre el coche eléctrico",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ed1af6612faa9cc50f850f42": {
+   "key": "dele-a1-t2-tarea2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "medium"
+  },
+  "ede31069ce2c6124d4803bce": {
+   "key": "dele-b2-t3-tarea5-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ee59ec0c0620dba6ae4c5d53": {
+   "key": "dele-a2-t3-tarea3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f02428cbeb27d911739f6ced": {
+   "key": "dele-c1-t4-tarea4-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f03350e3571554cb7b1871b1": {
+   "key": "dele-c1-t5-tarea4-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f052ade111b2d37a7c48cc21": {
+   "key": "live:C1:Relato de un viaje decepcionante",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f063964b3f8d182903f4ea58": {
+   "key": "dele-c2-t2-tarea7-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f08711af612a25a06ed648b7": {
+   "key": "live:B2:Anuncio de un curso de fotografía",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f0d5020c6dd9d59c066b7d89": {
+   "key": "dele-c2-t3-tarea7-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f0f054a460fac390c70deeac": {
+   "key": "live:A1:Invitación a cenar",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f16d31b0555634b075926b3d": {
+   "key": "dele-a1-t3-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f187477e32ed9d950c62b23d": {
+   "key": "live:B2:Reflexión de un deportista",
+   "ok": true,
+   "recall": 0.959,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f2265b8224caf43a99ea5fb4": {
+   "key": "dele-c1-t4-tarea4-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f22a778ca01fb9f5f04981d4": {
+   "key": "dele-b2-t3-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f287059975b6af2f85035e71": {
+   "key": "dele-c1-t3-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f2be5ed187f6e207271aec14": {
+   "key": "dele-c1-t3-tarea2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f3a64db2d0729c494850a5f0": {
+   "key": "dele-b1-t4-tarea4-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f4a3fa09ba9240615e54747e": {
+   "key": "dele-c1-t4-tarea4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f4d2a2dd1f4490605ed44fd7": {
+   "key": "dele-a2-t1-tarea2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f5269ab132967fddf7912893": {
+   "key": "dele-c1-t2-tarea4-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f57801c1baf601f9250fa5d0": {
+   "key": "dele-b1-t5-tarea3-text1",
+   "ok": true,
+   "recall": 0.993,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f64718295a612a964efb9d1c": {
+   "key": "live:A2:En la recepción del gimnasio",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f710d7587e52187e1a2ab684": {
+   "key": "dele-b2-t1-tarea1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f7827e3c41cf0b07875badb5": {
+   "key": "dele-a1-t4-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f7a3d00b2342c22687a6acad": {
+   "key": "dele-a2-t2-tarea1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f8161452c083ba3601f05065": {
+   "key": "dele-b1-t5-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f8a8339cbb95ab26e9781131": {
+   "key": "dele-c2-t3-tarea7-text8",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "fa7d32dd35e725ba0f49d337": {
+   "key": "dele-a1-t3-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "faa8914db5508b94a3476dcf": {
+   "key": "dele-a1-t5-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fb26a380bdf69f14ca232fe5": {
+   "key": "dele-b2-t3-tarea1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fb40fe50e539d136aed27060": {
+   "key": "dele-a1-t5-tarea2-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fb7e02cbef740226a03f453b": {
+   "key": "dele-b1-t1-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fc652e3be60e9966021d7555": {
+   "key": "live:A1:En la estación de tren",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fc8996a1e30d38414d239baa": {
+   "key": "dele-b2-t3-tarea1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fcbd1326f4e3fcb1a0eee35d": {
+   "key": "dele-c2-t1-tarea7-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fcd37fdd148d4ca4dc2e212e": {
+   "key": "dele-b2-t1-tarea1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fe4f9e1481a7546ffbf33bc9": {
+   "key": "dele-a2-t4-tarea1-text2",
+   "ok": true,
+   "recall": 0.875,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "fe9837b32bc77e9886011260": {
+   "key": "dele-c1-t5-tarea1-text1",
+   "ok": true,
+   "recall": 0.992,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "fee919ce045dfc253ea0cc2f": {
+   "key": "dele-c2-t2-tarea7-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ff5799e0d8de669868f80012": {
+   "key": "dele-c1-t1-tarea2-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ffab05315ef14028240b3851": {
+   "key": "dele-b2-t5-tarea4-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fff43c2bd7c7fe4fdd02bc46": {
+   "key": "dele-b1-t5-tarea4-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  }
+ }
+}

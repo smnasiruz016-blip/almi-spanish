@@ -2,7 +2,7 @@
 // Reading/Listening are free (auto-marked); Writing/Speaking are Pro (AI feedback), 1 of each in the free 48 hours (RR-397).
 
 import Link from "next/link";
-import { EXAMS, EXAM_FAMILIES, examsByFamily } from "@/lib/spanish/exams";
+import { PRACTICE_FAMILIES, examsByFamily, practiceExam } from "@/lib/spanish/exams";
 import { LEVELS, LEVEL_LABEL, SKILL_ORDER, SKILL_LABEL, SKILL_SLUG, isObjective } from "@/lib/spanish/types";
 
 export const metadata = { title: "Practice" };
@@ -13,7 +13,8 @@ export default async function PracticePage({
   searchParams: Promise<{ exam?: string; level?: string }>;
 }) {
   const { exam: examId, level } = await searchParams;
-  const exam = EXAMS.find((e) => e.id === examId);
+  // RR-425 G6(d): SIELE has no practice door in v1 (information only, on /which-spanish-test)
+  const exam = practiceExam(examId ?? "");
 
   return (
     <div className="mx-auto max-w-3xl px-6 py-12">
@@ -25,11 +26,23 @@ export default async function PracticePage({
         official body.
       </p>
 
+      {/* RR-425: whole practice tests in the official shape and time */}
+      <section className="mt-8 rounded-2xl border border-almi-coral/40 bg-almi-coral/5 p-5">
+        <h2 className="font-display text-lg font-semibold text-almi-ink">Whole practice tests</h2>
+        <p className="mt-1 text-sm text-almi-text-muted">
+          Five whole tests each for the CCSE and DELE A1–C2 (reading and listening), every tarea in the official shape and time, plus
+          writing and speaking tasks with model answers for every DELE level.
+        </p>
+        <Link href="/practice/tests" className="mt-3 inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep">
+          Open the practice tests →
+        </Link>
+      </section>
+
       {/* Step 1 — exam */}
       <section className="mt-8">
         <h2 className="font-display text-lg font-semibold text-almi-ink">1. Exam</h2>
         <div className="mt-3 space-y-4">
-          {EXAM_FAMILIES.map((fam) => (
+          {PRACTICE_FAMILIES.map((fam) => (
             <div key={fam}>
               <p className="text-xs font-semibold uppercase tracking-wide text-almi-text-muted">{fam}</p>
               <div className="mt-1.5 flex flex-wrap gap-2">

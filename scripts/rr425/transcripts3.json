@@ -1,0 +1,6 @@
+{
+ "model": "faster-whisper large-v3 (condition_on_previous_text=False)",
+ "clips": {
+  "0f6ce9b37ff004ca5c8bd490": "¿Qué tal el nuevo jefe? Ni fu ni fa. No es peor que el anterior, pero tampoco mejor."
+ }
+}

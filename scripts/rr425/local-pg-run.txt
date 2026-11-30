@@ -1,0 +1,123 @@
+seed append: seed:append — 57 created, 0 already present (total 57)
+seed batch1: seed:batch1 — 193 created, 0 already present
+seed batch2: seed:batch2 — 371 created, 0 already present
+seed batch3: seed:batch3 — 306 created, 0 already present; 3 legacy set(s) retired
+### filled from: NO production export on this computer: the seed sources (append.ts bank + batch1–3)
+SpanishItem rows: 927 (active 924)
+### seed run BEFORE the write (append.ts)
+seed:append — 0 created, 57 already present (total 57)
+### A · dry run (--expect-fresh)
+RR-425 plan (a dry run writes nothing)
+migration: none (RR-425 changes no table and no enum)
+whole-test rows: 60 in the content · 60 to create (60 active, 0 inactive) · 0 already there · 0 blocked
+live rows that change: 0 (RR-425 updates, deactivates and deletes nothing)
+active SpanishItem rows per level × skill, before → after:
+  A1 COMPRENSION_AUDITIVA: 20 → 25
+  A1 COMPRENSION_LECTORA: 19 → 24
+  A1 EXPRESION_ESCRITA: 34 → 34
+  A1 EXPRESION_ORAL: 37 → 37
+  A2 COMPRENSION_AUDITIVA: 19 → 24
+  A2 COMPRENSION_LECTORA: 325 → 335
+  A2 EXPRESION_ESCRITA: 34 → 34
+  A2 EXPRESION_ORAL: 39 → 39
+  B1 COMPRENSION_AUDITIVA: 18 → 23
+  B1 COMPRENSION_LECTORA: 19 → 24
+  B1 EXPRESION_ESCRITA: 34 → 34
+  B1 EXPRESION_ORAL: 38 → 38
+  B2 COMPRENSION_AUDITIVA: 19 → 24
+  B2 COMPRENSION_LECTORA: 19 → 24
+  B2 EXPRESION_ESCRITA: 34 → 34
+  B2 EXPRESION_ORAL: 36 → 36
+  C1 COMPRENSION_AUDITIVA: 17 → 22
+  C1 COMPRENSION_LECTORA: 19 → 24
+  C1 EXPRESION_ESCRITA: 34 → 34
+  C1 EXPRESION_ORAL: 37 → 37
+  C2 COMPRENSION_AUDITIVA: 17 → 17
+  C2 COMPRENSION_LECTORA: 18 → 23
+  C2 EXPRESION_ESCRITA: 18 → 18
+  C2 EXPRESION_ORAL: 20 → 20
+  total active: 924 → 984 (rows in the table: 927 → 987)
+FRESH: no RR-425 row is in production yet, and nothing is blocked.
+DRY RUN: nothing written.
+### A · the write (RR425_CONFIRM=YES, --apply)
+RR-425 plan (a dry run writes nothing)
+migration: none (RR-425 changes no table and no enum)
+whole-test rows: 60 in the content · 60 to create (60 active, 0 inactive) · 0 already there · 0 blocked
+live rows that change: 0 (RR-425 updates, deactivates and deletes nothing)
+active SpanishItem rows per level × skill, before → after:
+  A1 COMPRENSION_AUDITIVA: 20 → 25
+  A1 COMPRENSION_LECTORA: 19 → 24
+  A1 EXPRESION_ESCRITA: 34 → 34
+  A1 EXPRESION_ORAL: 37 → 37
+  A2 COMPRENSION_AUDITIVA: 19 → 24
+  A2 COMPRENSION_LECTORA: 325 → 335
+  A2 EXPRESION_ESCRITA: 34 → 34
+  A2 EXPRESION_ORAL: 39 → 39
+  B1 COMPRENSION_AUDITIVA: 18 → 23
+  B1 COMPRENSION_LECTORA: 19 → 24
+  B1 EXPRESION_ESCRITA: 34 → 34
+  B1 EXPRESION_ORAL: 38 → 38
+  B2 COMPRENSION_AUDITIVA: 19 → 24
+  B2 COMPRENSION_LECTORA: 19 → 24
+  B2 EXPRESION_ESCRITA: 34 → 34
+  B2 EXPRESION_ORAL: 36 → 36
+  C1 COMPRENSION_AUDITIVA: 17 → 22
+  C1 COMPRENSION_LECTORA: 19 → 24
+  C1 EXPRESION_ESCRITA: 34 → 34
+  C1 EXPRESION_ORAL: 37 → 37
+  C2 COMPRENSION_AUDITIVA: 17 → 17
+  C2 COMPRENSION_LECTORA: 18 → 23
+  C2 EXPRESION_ESCRITA: 18 → 18
+  C2 EXPRESION_ORAL: 20 → 20
+  total active: 924 → 984 (rows in the table: 927 → 987)
+writing in ONE transaction (REPEATABLE READ, limit 45 min); progress:
+  written 10 of 60 (new whole-test rows) · 0 s
+  written 20 of 60 (new whole-test rows) · 0 s
+  written 30 of 60 (new whole-test rows) · 0 s
+  written 40 of 60 (new whole-test rows) · 0 s
+  written 50 of 60 (new whole-test rows) · 0 s
+  written 60 of 60 (new whole-test rows) · 0 s
+  60 new rows in 6 statements; every other row unchanged; committing…
+committed after 0 s
+untouched data, md5 before → after the write (same transaction):
+  SpanishItem (all but RR-425): SAME · 927 rows · md5 31097a06fd9aa29d34a9bf811b6b3562
+  SpanishAttempt: SAME · 1 rows · md5 b8a5db64f1a75436c2f87c22b5ea44f9
+  SpanishSession: SAME · 1 rows · md5 c13955d9398b3a8f38fc201b44c99565
+  User (subscription, payment, trial, comp): SAME · 1 rows · md5 aeefb850abbb23643718079a8608de05
+  ProcessedWebhook: SAME · 1 rows · md5 6ba9cbf1fd595b87c65e2d7ae1571599
+  FreeAiUse: SAME · 0 rows · md5 (empty)
+WROTE in one transaction. Readback: whole-test rows in place 60 of 60 (60 rows tagged rr425-test), total active 984; blocked 0, left to do 0.
+### A · second dry run
+RR-425 plan (a dry run writes nothing)
+migration: none (RR-425 changes no table and no enum)
+whole-test rows: 60 in the content · 0 to create (0 active, 0 inactive) · 60 already there · 0 blocked
+live rows that change: 0 (RR-425 updates, deactivates and deletes nothing)
+active SpanishItem rows per level × skill, before → after:
+  A1 COMPRENSION_AUDITIVA: 25 → 25
+  A1 COMPRENSION_LECTORA: 24 → 24
+  A1 EXPRESION_ESCRITA: 34 → 34
+  A1 EXPRESION_ORAL: 37 → 37
+  A2 COMPRENSION_AUDITIVA: 24 → 24
+  A2 COMPRENSION_LECTORA: 335 → 335
+  A2 EXPRESION_ESCRITA: 34 → 34
+  A2 EXPRESION_ORAL: 39 → 39
+  B1 COMPRENSION_AUDITIVA: 23 → 23
+  B1 COMPRENSION_LECTORA: 24 → 24
+  B1 EXPRESION_ESCRITA: 34 → 34
+  B1 EXPRESION_ORAL: 38 → 38
+  B2 COMPRENSION_AUDITIVA: 24 → 24
+  B2 COMPRENSION_LECTORA: 24 → 24
+  B2 EXPRESION_ESCRITA: 34 → 34
+  B2 EXPRESION_ORAL: 36 → 36
+  C1 COMPRENSION_AUDITIVA: 22 → 22
+  C1 COMPRENSION_LECTORA: 24 → 24
+  C1 EXPRESION_ESCRITA: 34 → 34
+  C1 EXPRESION_ORAL: 37 → 37
+  C2 COMPRENSION_AUDITIVA: 17 → 17
+  C2 COMPRENSION_LECTORA: 23 → 23
+  C2 EXPRESION_ESCRITA: 18 → 18
+  C2 EXPRESION_ORAL: 20 → 20
+  total active: 984 → 984 (rows in the table: 987 → 987)
+DRY RUN: nothing written.
+### seed run AFTER the write (append.ts)
+seed:append — 0 created, 57 already present (total 57)

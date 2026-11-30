@@ -1,0 +1,222 @@
+PASS  desktop1280-ccse-T1-ccse shape on the page · 10/3/2/3/7 (official 10/3/2/3/7)
+PASS  desktop1280-ccse-T1-ccse timed with the official time · timer 45:00 (official 45 min)
+PASS  desktop1280-ccse-T1-ccse no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-ccse-T1-ccse trademark line
+PASS  desktop1280-ccse-T1-ccse result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  desktop1280-ccse-T1-ccse trademark line on the result
+PASS  desktop1280-dele-a1-T1-ce shape on the page · 5/6/6/8 (official 5/6/6/8)
+PASS  desktop1280-dele-a1-T1-ce timed with the official time · timer 45:00 (official 45 min)
+PASS  desktop1280-dele-a1-T1-ce no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-a1-T1-ce trademark line
+PASS  desktop1280-dele-a1-T1-ce result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  desktop1280-dele-a1-T1-ce trademark line on the result
+PASS  desktop1280-dele-a1-T1-co shape on the page · 5/5/8/7 (official 5/5/8/7)
+PASS  desktop1280-dele-a1-T1-co timed with the official time · timer 25:00 (official 25 min)
+PASS  desktop1280-dele-a1-T1-co no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-a1-T1-co trademark line
+PASS  desktop1280-dele-a1-T1-co audio plays (tarea 1) · audio/mpeg, 77708 bytes, "1 of 2 plays left"
+PASS  desktop1280-dele-a1-T1-co result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  desktop1280-dele-a1-T1-co trademark line on the result
+PASS  desktop1280-dele-a2-T1-ce shape on the page · 5/8/6/6 (official 5/8/6/6)
+PASS  desktop1280-dele-a2-T1-ce timed with the official time · timer 60:00 (official 60 min)
+PASS  desktop1280-dele-a2-T1-ce no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-a2-T1-ce trademark line
+PASS  desktop1280-dele-a2-T1-ce result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  desktop1280-dele-a2-T1-ce trademark line on the result
+PASS  desktop1280-dele-a2-T1-co shape on the page · 6/6/6/7 (official 6/6/6/7)
+PASS  desktop1280-dele-a2-T1-co timed with the official time · timer 40:00 (official 40 min)
+PASS  desktop1280-dele-a2-T1-co no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-a2-T1-co trademark line
+PASS  desktop1280-dele-a2-T1-co audio plays (tarea 1) · audio/mpeg, 101036 bytes, "1 of 2 plays left"
+PASS  desktop1280-dele-a2-T1-co result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  desktop1280-dele-a2-T1-co trademark line on the result
+PASS  desktop1280-dele-b1-T1-ce shape on the page · 6/6/6/6/6 (official 6/6/6/6/6)
+PASS  desktop1280-dele-b1-T1-ce timed with the official time · timer 70:00 (official 70 min)
+PASS  desktop1280-dele-b1-T1-ce no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-b1-T1-ce trademark line
+PASS  desktop1280-dele-b1-T1-ce result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  desktop1280-dele-b1-T1-ce trademark line on the result
+PASS  desktop1280-dele-b1-T1-co shape on the page · 6/6/6/6/6 (official 6/6/6/6/6)
+PASS  desktop1280-dele-b1-T1-co timed with the official time · timer 40:00 (official 40 min)
+PASS  desktop1280-dele-b1-T1-co no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-b1-T1-co trademark line
+PASS  desktop1280-dele-b1-T1-co audio plays (tarea 1) · audio/mpeg, 105212 bytes, "1 of 2 plays left"
+PASS  desktop1280-dele-b1-T1-co result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  desktop1280-dele-b1-T1-co trademark line on the result
+PASS  desktop1280-dele-b2-T1-ce shape on the page · 6/10/6/14 (official 6/10/6/14)
+PASS  desktop1280-dele-b2-T1-ce timed with the official time · timer 70:00 (official 70 min)
+PASS  desktop1280-dele-b2-T1-ce no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-b2-T1-ce trademark line
+PASS  desktop1280-dele-b2-T1-ce result after submit (n−1 / n, every why, the label) · "35 / 36 (97%)", 36 why shown
+PASS  desktop1280-dele-b2-T1-ce trademark line on the result
+PASS  desktop1280-dele-b2-T1-co shape on the page · 6/6/6/6/6 (official 6/6/6/6/6)
+PASS  desktop1280-dele-b2-T1-co timed with the official time · timer 40:00 (official 40 min)
+PASS  desktop1280-dele-b2-T1-co no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-b2-T1-co trademark line
+PASS  desktop1280-dele-b2-T1-co audio plays (tarea 1) · audio/mpeg, 138332 bytes, "1 of 2 plays left"
+PASS  desktop1280-dele-b2-T1-co result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  desktop1280-dele-b2-T1-co trademark line on the result
+PASS  desktop1280-dele-c1-T1-ce shape on the page · 6/6/6/8/14 (official 6/6/6/8/14)
+PASS  desktop1280-dele-c1-T1-ce timed with the official time · timer 90:00 (official 90 min)
+PASS  desktop1280-dele-c1-T1-ce no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-c1-T1-ce trademark line
+PASS  desktop1280-dele-c1-T1-ce result after submit (n−1 / n, every why, the label) · "39 / 40 (98%)", 40 why shown
+PASS  desktop1280-dele-c1-T1-ce trademark line on the result
+PASS  desktop1280-dele-c1-T1-co shape on the page · 6/8/6/10 (official 6/8/6/10)
+PASS  desktop1280-dele-c1-T1-co timed with the official time · timer 50:00 (official 50 min)
+PASS  desktop1280-dele-c1-T1-co no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-c1-T1-co trademark line
+PASS  desktop1280-dele-c1-T1-co audio plays (tarea 1) · audio/mpeg, 1587404 bytes, "1 of 2 plays left"
+PASS  desktop1280-dele-c1-T1-co result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  desktop1280-dele-c1-T1-co trademark line on the result
+PASS  desktop1280-dele-c2-T1-p1 shape on the page · 12/6/8/5/7/6/8 (official 12/6/8/5/7/6/8)
+PASS  desktop1280-dele-c2-T1-p1 timed with the official time · timer 105:00 (official 105 min)
+PASS  desktop1280-dele-c2-T1-p1 no key, why or script before submit · 0 why, script absent
+PASS  desktop1280-dele-c2-T1-p1 trademark line
+PASS  desktop1280-dele-c2-T1-p1 audio plays (tarea 4) · audio/mpeg, 1422380 bytes, "1 of 2 plays left"
+PASS  desktop1280-dele-c2-T1-p1 result after submit (n−1 / n, every why, the label) · "51 / 52 (98%)", 52 why shown
+PASS  desktop1280-dele-c2-T1-p1 trademark line on the result
+PASS  desktop1280-pack-dele-a1-ee-tarea-1-formulario-1-15-25-palabras no model before submit
+PASS  desktop1280-pack-dele-a1-ee-tarea-1-formulario-1-15-25-palabras trademark line
+PASS  desktop1280-pack-dele-a1-ee-tarea-1-formulario-1-15-25-palabras model after submit, labelled · 653 chars
+PASS  desktop1280-pack-dele-b2-ee-tarea-1-carta-1-150-180-palabras no model before submit
+PASS  desktop1280-pack-dele-b2-ee-tarea-1-carta-1-150-180-palabras trademark line
+PASS  desktop1280-pack-dele-b2-ee-tarea-1-carta-1-150-180-palabras its recording plays (pre-rendered) · 3668078119c6d45523a80a5c.mp3
+PASS  desktop1280-pack-dele-b2-ee-tarea-1-carta-1-150-180-palabras model after submit, labelled · 2835 chars
+PASS  desktop1280-pack-dele-c1-eo-serie-1 no model before submit
+PASS  desktop1280-pack-dele-c1-eo-serie-1 trademark line
+PASS  desktop1280-pack-dele-c1-eo-serie-1 model after submit, labelled · 3471 chars
+PASS  desktop1280-pack-dele-c2-ee-tarea-1-integracion-1-400-450-palabra no model before submit
+PASS  desktop1280-pack-dele-c2-ee-tarea-1-integracion-1-400-450-palabra trademark line
+PASS  desktop1280-pack-dele-c2-ee-tarea-1-integracion-1-400-450-palabra its recording plays (pre-rendered) · 05b03d3b2de88a30c2a4df3d.mp3
+PASS  desktop1280-pack-dele-c2-ee-tarea-1-integracion-1-400-450-palabra model after submit, labelled · 4219 chars
+PASS  desktop1280 practice picker has no SIELE door
+PASS  desktop1280 a SIELE practice link does not run
+PASS  desktop1280 DELE B1 rule on the picker (30 points per group, no 25 %)
+PASS  desktop1280 /which-spanish-test: fixed DELE/CCSE/SIELE lines
+PASS  mobile430-ccse-T2-ccse shape on the page · 10/3/2/3/7 (official 10/3/2/3/7)
+PASS  mobile430-ccse-T2-ccse timed with the official time · timer 45:00 (official 45 min)
+PASS  mobile430-ccse-T2-ccse no key, why or script before submit · 0 why, script absent
+PASS  mobile430-ccse-T2-ccse trademark line
+PASS  mobile430-ccse-T2-ccse no horizontal scroll · 430 / 430 px
+PASS  mobile430-ccse-T2-ccse result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  mobile430-ccse-T2-ccse trademark line on the result
+PASS  mobile430-ccse-T2-ccse result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a1-T2-ce shape on the page · 5/6/6/8 (official 5/6/6/8)
+PASS  mobile430-dele-a1-T2-ce timed with the official time · timer 45:00 (official 45 min)
+PASS  mobile430-dele-a1-T2-ce no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-a1-T2-ce trademark line
+PASS  mobile430-dele-a1-T2-ce no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a1-T2-ce result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  mobile430-dele-a1-T2-ce trademark line on the result
+PASS  mobile430-dele-a1-T2-ce result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a1-T2-co shape on the page · 5/5/8/7 (official 5/5/8/7)
+PASS  mobile430-dele-a1-T2-co timed with the official time · timer 25:00 (official 25 min)
+PASS  mobile430-dele-a1-T2-co no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-a1-T2-co trademark line
+PASS  mobile430-dele-a1-T2-co audio plays (tarea 1) · audio/mpeg, 69788 bytes, "1 of 2 plays left"
+PASS  mobile430-dele-a1-T2-co no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a1-T2-co result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  mobile430-dele-a1-T2-co trademark line on the result
+PASS  mobile430-dele-a1-T2-co result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a2-T2-ce shape on the page · 5/8/6/6 (official 5/8/6/6)
+PASS  mobile430-dele-a2-T2-ce timed with the official time · timer 60:00 (official 60 min)
+PASS  mobile430-dele-a2-T2-ce no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-a2-T2-ce trademark line
+PASS  mobile430-dele-a2-T2-ce no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a2-T2-ce result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  mobile430-dele-a2-T2-ce trademark line on the result
+PASS  mobile430-dele-a2-T2-ce result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a2-T2-co shape on the page · 6/6/6/7 (official 6/6/6/7)
+PASS  mobile430-dele-a2-T2-co timed with the official time · timer 40:00 (official 40 min)
+PASS  mobile430-dele-a2-T2-co no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-a2-T2-co trademark line
+PASS  mobile430-dele-a2-T2-co audio plays (tarea 1) · audio/mpeg, 56396 bytes, "1 of 2 plays left"
+PASS  mobile430-dele-a2-T2-co no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-a2-T2-co result after submit (n−1 / n, every why, the label) · "24 / 25 (96%)", 25 why shown
+PASS  mobile430-dele-a2-T2-co trademark line on the result
+PASS  mobile430-dele-a2-T2-co result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b1-T2-ce shape on the page · 6/6/6/6/6 (official 6/6/6/6/6)
+PASS  mobile430-dele-b1-T2-ce timed with the official time · timer 70:00 (official 70 min)
+PASS  mobile430-dele-b1-T2-ce no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-b1-T2-ce trademark line
+PASS  mobile430-dele-b1-T2-ce no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b1-T2-ce result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  mobile430-dele-b1-T2-ce trademark line on the result
+PASS  mobile430-dele-b1-T2-ce result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b1-T2-co shape on the page · 6/6/6/6/6 (official 6/6/6/6/6)
+PASS  mobile430-dele-b1-T2-co timed with the official time · timer 40:00 (official 40 min)
+PASS  mobile430-dele-b1-T2-co no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-b1-T2-co trademark line
+PASS  mobile430-dele-b1-T2-co audio plays (tarea 1) · audio/mpeg, 84476 bytes, "1 of 2 plays left"
+PASS  mobile430-dele-b1-T2-co no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b1-T2-co result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  mobile430-dele-b1-T2-co trademark line on the result
+PASS  mobile430-dele-b1-T2-co result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b2-T2-ce shape on the page · 6/10/6/14 (official 6/10/6/14)
+PASS  mobile430-dele-b2-T2-ce timed with the official time · timer 70:00 (official 70 min)
+PASS  mobile430-dele-b2-T2-ce no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-b2-T2-ce trademark line
+PASS  mobile430-dele-b2-T2-ce no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b2-T2-ce result after submit (n−1 / n, every why, the label) · "35 / 36 (97%)", 36 why shown
+PASS  mobile430-dele-b2-T2-ce trademark line on the result
+PASS  mobile430-dele-b2-T2-ce result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b2-T2-co shape on the page · 6/6/6/6/6 (official 6/6/6/6/6)
+PASS  mobile430-dele-b2-T2-co timed with the official time · timer 40:00 (official 40 min)
+PASS  mobile430-dele-b2-T2-co no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-b2-T2-co trademark line
+PASS  mobile430-dele-b2-T2-co audio plays (tarea 1) · audio/mpeg, 139340 bytes, "1 of 2 plays left"
+PASS  mobile430-dele-b2-T2-co no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-b2-T2-co result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  mobile430-dele-b2-T2-co trademark line on the result
+PASS  mobile430-dele-b2-T2-co result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-c1-T2-ce shape on the page · 6/6/6/8/14 (official 6/6/6/8/14)
+PASS  mobile430-dele-c1-T2-ce timed with the official time · timer 90:00 (official 90 min)
+PASS  mobile430-dele-c1-T2-ce no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-c1-T2-ce trademark line
+PASS  mobile430-dele-c1-T2-ce no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-c1-T2-ce result after submit (n−1 / n, every why, the label) · "39 / 40 (98%)", 40 why shown
+PASS  mobile430-dele-c1-T2-ce trademark line on the result
+PASS  mobile430-dele-c1-T2-ce result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-c1-T2-co shape on the page · 6/8/6/10 (official 6/8/6/10)
+PASS  mobile430-dele-c1-T2-co timed with the official time · timer 50:00 (official 50 min)
+PASS  mobile430-dele-c1-T2-co no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-c1-T2-co trademark line
+PASS  mobile430-dele-c1-T2-co audio plays (tarea 1) · audio/mpeg, 1480268 bytes, "1 of 2 plays left"
+PASS  mobile430-dele-c1-T2-co no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-c1-T2-co result after submit (n−1 / n, every why, the label) · "29 / 30 (97%)", 30 why shown
+PASS  mobile430-dele-c1-T2-co trademark line on the result
+PASS  mobile430-dele-c1-T2-co result no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-c2-T2-p1 shape on the page · 12/6/8/5/7/6/8 (official 12/6/8/5/7/6/8)
+PASS  mobile430-dele-c2-T2-p1 timed with the official time · timer 105:00 (official 105 min)
+PASS  mobile430-dele-c2-T2-p1 no key, why or script before submit · 0 why, script absent
+PASS  mobile430-dele-c2-T2-p1 trademark line
+PASS  mobile430-dele-c2-T2-p1 audio plays (tarea 4) · audio/mpeg, 1438508 bytes, "1 of 2 plays left"
+PASS  mobile430-dele-c2-T2-p1 no horizontal scroll · 430 / 430 px
+PASS  mobile430-dele-c2-T2-p1 result after submit (n−1 / n, every why, the label) · "51 / 52 (98%)", 52 why shown
+PASS  mobile430-dele-c2-T2-p1 trademark line on the result
+PASS  mobile430-dele-c2-T2-p1 result no horizontal scroll · 430 / 430 px
+PASS  mobile430-pack-dele-a2-eo-serie-1 no model before submit
+PASS  mobile430-pack-dele-a2-eo-serie-1 trademark line
+PASS  mobile430-pack-dele-a2-eo-serie-1 no horizontal scroll · 430 / 430 px
+PASS  mobile430-pack-dele-a2-eo-serie-1 model after submit, labelled · 1815 chars
+PASS  mobile430-pack-dele-c1-ee-tarea-1-mediacion-2-220-250-palabras no model before submit
+PASS  mobile430-pack-dele-c1-ee-tarea-1-mediacion-2-220-250-palabras trademark line
+PASS  mobile430-pack-dele-c1-ee-tarea-1-mediacion-2-220-250-palabras its recording plays (pre-rendered) · dce449c9e68ca10197a37779.mp3
+PASS  mobile430-pack-dele-c1-ee-tarea-1-mediacion-2-220-250-palabras no horizontal scroll · 430 / 430 px
+PASS  mobile430-pack-dele-c1-ee-tarea-1-mediacion-2-220-250-palabras model after submit, labelled · 1947 chars
+PASS  mobile430-pack-dele-b2-ee-tarea-1-carta-6-150-180-palabras no model before submit
+PASS  mobile430-pack-dele-b2-ee-tarea-1-carta-6-150-180-palabras trademark line
+PASS  mobile430-pack-dele-b2-ee-tarea-1-carta-6-150-180-palabras its recording plays (pre-rendered) · e644ffcda32b3df1c03db2d3.mp3
+PASS  mobile430-pack-dele-b2-ee-tarea-1-carta-6-150-180-palabras no horizontal scroll · 430 / 430 px
+PASS  mobile430-pack-dele-b2-ee-tarea-1-carta-6-150-180-palabras model after submit, labelled · 2902 chars
+PASS  mobile430-pack-dele-b1-ee-tarea-1-carta-1-100-120-palabras no model before submit
+PASS  mobile430-pack-dele-b1-ee-tarea-1-carta-1-100-120-palabras trademark line
+PASS  mobile430-pack-dele-b1-ee-tarea-1-carta-1-100-120-palabras no horizontal scroll · 430 / 430 px
+PASS  mobile430-pack-dele-b1-ee-tarea-1-carta-1-100-120-palabras model after submit, labelled · 1399 chars
+PASS  mobile430 practice picker has no SIELE door
+PASS  mobile430 a SIELE practice link does not run
+PASS  mobile430 DELE B1 rule on the picker (30 points per group, no 25 %)
+PASS  mobile430 /which-spanish-test: fixed DELE/CCSE/SIELE lines
+PASS  mobile430 which-spanish-test no horizontal scroll · 430 / 430 px
+browser check: 221 pass, 0 fail

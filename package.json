@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && prisma generate && next build",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && prisma generate && next build",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx --env-file-if-exists=.env scripts/seed/a1.ts",
@@ -20,7 +20,12 @@
     "seed:batch2": "tsx --env-file-if-exists=.env scripts/seed/batch2.ts",
     "seed:batch3": "tsx --env-file-if-exists=.env scripts/seed/batch3.ts",
     "seed:append": "tsx --env-file-if-exists=.env scripts/seed/append.ts",
-    "validate:seed": "tsx scripts/validate-seed.ts"
+    "validate:seed": "tsx scripts/validate-seed.ts",
+    "gate:rr425": "tsx scripts/rr425/rr425-gate.mts",
+    "gate:rr425:proof": "tsx scripts/rr425/rr425.test.mts",
+    "rr425:sabotage": "tsx scripts/rr425/sabotage-rr425.mts",
+    "rr425:local-pg": "tsx scripts/rr425/rr425-local-pg.test.ts",
+    "rr425:apply": "tsx scripts/rr425/apply-rr425.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.91.1",
@@ -37,12 +42,16 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@prisma/adapter-neon": "^6.19.3",
     "@tailwindcss/postcss": "^4",
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/ws": "^8.18.2",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "ws": "^8.23.1"
   }
 }

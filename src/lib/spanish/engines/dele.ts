@@ -1,26 +1,14 @@
-// ENGINE A — DELE (Diploma de Español como Lengua Extranjera). VERIFIED.
-// Designed by Universidad de Salamanca, organised by Instituto Cervantes (~1,000
-// centres in 100+ countries). Levels A1–C2. The diploma is LIFETIME valid.
+// ENGINE A — DELE (Diploma de Español como Lengua Extranjera), Instituto Cervantes. Levels A1–C2. The diploma is LIFETIME valid.
 //
-// Scoring: total 100 points, four skills 25 each, split into TWO GROUPS of 50.
-// Result is APTO / NO APTO. To be APTO the candidate needs ALL of:
-//   • ≥ 60/100 overall, AND
-//   • ≥ 30/50 (60%) in EACH group — a strong group cannot rescue a weak one, AND
-//   • ≥ 25% in EVERY single skill (≥ 6.25/25) — the per-skill floor: failing one
-//     skill sinks the whole exam even if the totals pass (DELE's note-éliminatoire
-//     equivalent).
-//
-// CRITICAL, VERIFIED, LEVEL-DEPENDENT: the two groups are NOT the same skills at
-// every level —
-//   • A1 & A2 → Grupo 1 = Reading + Writing (pruebas escritas), Grupo 2 =
-//     Listening + Speaking (pruebas orales).  [grouped by written vs oral channel]
-//   • B1, B2, C1 → Grupo 1 = Reading + Listening (comprensión), Grupo 2 =
-//     Writing + Speaking (expresión e interacción).  [comprehension vs production]
-//   • C2 → an integrated paper structure (per-skill max reported as 33.33, three
-//     tests). We model it with the B1–C1 comprehension/expression pairing as the
-//     closest documented default AND flag it: confirm the exact C2 paper split on
-//     the Instituto Cervantes C2 page before relying on the C2 breakdown.
-// Hardcoding one grouping for all six levels is the bug to avoid.
+// RR-425 G6 · the rules, as the Instituto Cervantes guides give them (DELE A1 v2020, A2 v2020, B1 and B2 2014, C1 2024, C2 2024;
+// AlmiSpanish Source of Truth, 30 Nov 2026):
+//   • A1–C1: 100 points in TWO groups; APTO needs at least 30 points in EACH group (60% of each group). There is NO per-skill
+//     minimum and NO separate overall pass mark (the guides have neither; RR-425 removed the "≥25% per skill" and "≥60 overall"
+//     rules this file used to apply).
+//   • The groups: Grupo 1 = Comprensión de lectura + Expresión e interacción escritas; Grupo 2 = Comprensión auditiva + Expresión e
+//     interacción orales (read in the A1, B1 and C1 guides; A2 and B2 follow the same pairing in the Source of Truth — re-check
+//     noted there). The old file paired B1–C1 as comprehension vs expression: that was wrong.
+//   • C2: NO groups. Three papers (33.33 / 33.33 / 33.34 points); APTO needs at least 20 points in EACH paper.
 
 import type { Skill, CefrLevel } from "../cefr";
 import { SKILLS, CONFIRM_LINE } from "../cefr";
@@ -30,32 +18,20 @@ export const DELE_TOTAL_MAX = 100;
 export const DELE_GROUP_MAX = 50; // each of the two groups
 export const DELE_SKILL_MAX = 25;
 export const DELE_GROUP_FLOOR = 30; // 60% of 50 — required in EACH group
-export const DELE_PASS_TOTAL = 60; // 60% of 100
-export const DELE_SKILL_FLOOR = 6.25; // 25% of 25 — required in EVERY skill
+/** DELE C2: three papers, at least 20 points in each (no groups) */
+export const DELE_C2_PAPER_FLOOR = 20;
 
 export type DeleGroup = "I" | "II";
 
-// Verified level-dependent group pairing.
-export function deleGroupOf(level: CefrLevel, skill: Skill): DeleGroup {
-  if (level === "A1" || level === "A2") {
-    // Grupo 1 = escritas (reading + writing); Grupo 2 = orales (listening + speaking).
-    return skill === "reading" || skill === "writing" ? "I" : "II";
-  }
-  // B1, B2, C1, C2 → Grupo 1 = comprensión (reading + listening); Grupo 2 =
-  // expresión (writing + speaking).
-  return skill === "reading" || skill === "listening" ? "I" : "II";
+// The group pairing (A1–C1; DELE C2 has no groups): Grupo 1 = reading + writing, Grupo 2 = listening + speaking.
+export function deleGroupOf(_level: CefrLevel, skill: Skill): DeleGroup {
+  return skill === "reading" || skill === "writing" ? "I" : "II";
 }
 
-function groupLabels(level: CefrLevel): Record<DeleGroup, string> {
-  if (level === "A1" || level === "A2") {
-    return {
-      I: "Grupo 1 — Pruebas escritas (Reading + Writing)",
-      II: "Grupo 2 — Pruebas orales (Listening + Speaking)",
-    };
-  }
+function groupLabels(_level: CefrLevel): Record<DeleGroup, string> {
   return {
-    I: "Grupo 1 — Comprensión (Reading + Listening)",
-    II: "Grupo 2 — Expresión e interacción (Writing + Speaking)",
+    I: "Grupo 1 — Comprensión de lectura + Expresión e interacción escritas",
+    II: "Grupo 2 — Comprensión auditiva + Expresión e interacción orales",
   };
 }
 
@@ -76,12 +52,10 @@ export type DeleResult = {
   perSkill: Record<Skill, number>; // /25
   groups: Record<DeleGroup, DeleGroupResult>;
   total: number; // /100
-  passTotal: number; // 60
   passed: boolean; // APTO
   apto: "APTO" | "NO APTO";
   failedGroups: DeleGroup[]; // groups below the 60% floor
-  belowSkillFloor: Skill[]; // skills below 25%
-  floorFail: boolean; // a group OR a skill breached its floor
+  floorFail: boolean; // a group breached its floor
   message: string;
   c2Note: string | null;
   confirm: string;
@@ -113,24 +87,15 @@ export function scoreDele(scores: DeleSkillScores, level: CefrLevel): DeleResult
 
   const total = SKILLS.reduce((sum, s) => sum + perSkill[s], 0); // /100
   const failedGroups = (["I", "II"] as DeleGroup[]).filter((g) => !groups[g].meetsFloor);
-  const belowSkillFloor = SKILLS.filter((s) => perSkill[s] < DELE_SKILL_FLOOR);
-  const floorFail = failedGroups.length > 0 || belowSkillFloor.length > 0;
-  const passed = total >= DELE_PASS_TOTAL && !floorFail;
+  const floorFail = failedGroups.length > 0;
+  const passed = !floorFail;
 
   let message: string;
-  if (belowSkillFloor.length > 0) {
-    const names = belowSkillFloor.join(", ");
-    message = `${names} is below the 25% per-skill floor (6.25/25). A single skill under 25% fails DELE even if the totals pass.`;
-  } else if (failedGroups.length > 0) {
+  if (failedGroups.length > 0) {
     const names = failedGroups.map((g) => groups[g].label.split(" — ")[0]).join(" and ");
-    message =
-      total >= DELE_PASS_TOTAL
-        ? `Your total is ${total}/100 (at or above 60) but ${names} is below the 60% group floor (30/50) — DELE fails the whole exam on a single weak group.`
-        : `Below the 60/100 pass mark, and ${names} is also under the 60% group floor (30/50).`;
-  } else if (passed) {
-    message = `Estimated APTO: ${total}/100, both groups at or above 30/50 and every skill above the 25% floor.`;
+    message = `Estimated ${total}/100, but ${names} is below 30 points: DELE needs at least 30 points in each of the two groups.`;
   } else {
-    message = `Estimated ${total}/100 — below the 60/100 pass mark (groups and skills clear their floors).`;
+    message = `Estimated APTO: ${total}/100, both groups at 30 points or more.`;
   }
 
   return {
@@ -139,16 +104,14 @@ export function scoreDele(scores: DeleSkillScores, level: CefrLevel): DeleResult
     perSkill,
     groups,
     total,
-    passTotal: DELE_PASS_TOTAL,
     passed,
     apto: passed ? "APTO" : "NO APTO",
     failedGroups,
-    belowSkillFloor,
     floorFail,
     message,
     c2Note:
       level === "C2"
-        ? "DELE C2 uses an integrated paper structure (per-skill max ~33.33, three tests). This breakdown models it with the comprehension/expression pairing as a documented default — confirm the exact C2 split on the Instituto Cervantes C2 page."
+        ? "DELE C2 has no groups: three papers (33.33 / 33.33 / 33.34 points), and APTO needs at least 20 points in each paper. The group breakdown above does not apply to C2."
         : null,
     confirm: CONFIRM_LINE,
   };

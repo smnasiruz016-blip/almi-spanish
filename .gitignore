@@ -17,3 +17,6 @@ dist/
 .vercel
 .env*.local
 .env*
+
+# RR-425: render / transcription scratch (jobs, partial transcripts, logs)
+scripts/rr425/_work/

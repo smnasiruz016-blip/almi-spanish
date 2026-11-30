@@ -3,9 +3,9 @@ import { SITE_URL } from "@/lib/site";
 import { programmesByUniversity, PROGRAMME_COUNT } from "@/lib/seo/programmes";
 
 export const metadata: Metadata = {
-  title: "Spanish degree programmes — DELE / SIELE level by programme",
+  title: "Spanish degree programmes — the Spanish level by programme",
   description:
-    "Named degree programmes across universities in Spain and Latin America (from public open-data catalogues), with the Spanish level commonly required. Practise DELE and SIELE honestly on the real scale.",
+    "Named degree programmes across universities in Spain and Latin America (from public open-data catalogues), with the Spanish level commonly required. Practise DELE honestly on the real scale.",
   alternates: { canonical: `${SITE_URL}/programs` },
 };
 

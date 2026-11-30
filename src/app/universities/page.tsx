@@ -5,7 +5,7 @@ import { universitiesByCountry, UNIVERSITY_COUNT } from "@/lib/seo/universities"
 export const metadata: Metadata = {
   title: "Spanish-speaking universities — Spain & Latin America",
   description:
-    "Destination universities across the Spanish-speaking world (Spain, Ibero-America and Equatorial Guinea). See the Spanish level each commonly asks for, and practise DELE and SIELE honestly.",
+    "Destination universities across the Spanish-speaking world (Spain, Ibero-America and Equatorial Guinea). See the Spanish level each commonly asks for, and practise DELE honestly.",
   alternates: { canonical: `${SITE_URL}/universities` },
 };
 

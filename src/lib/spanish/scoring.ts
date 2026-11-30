@@ -8,7 +8,7 @@
 import type { Exam } from "./exams";
 import type { Skill, CefrLevel } from "./cefr";
 import { SKILLS } from "./cefr";
-import { scoreDele, DELE_SKILL_MAX, DELE_SKILL_FLOOR, deleGroupOf, type DeleResult } from "./engines/dele";
+import { scoreDele, DELE_SKILL_MAX, deleGroupOf, type DeleResult } from "./engines/dele";
 import { scoreSiele, SIELE_SKILL_MAX, type SieleResult } from "./engines/siele";
 import { scoreCcseFraction, type CcseResult } from "./engines/ccse";
 import type { SpanishSkill } from "@prisma/client";
@@ -98,7 +98,6 @@ export type SkillEstimate = {
   // DELE
   outOf25?: number;
   group?: "I" | "II";
-  belowSkillFloor?: boolean; // below the 25% per-skill floor (6.25/25) → exam fail
   // CCSE
   correct?: number;
   total?: number;
@@ -130,17 +129,17 @@ export function estimateSkill(
     return { ...base, cefr: r.cefr, note: `Estimated ${r.score}/250 (around ${r.cefr}) on this skill.` };
   }
   if (scored.family === "DELE") {
+    // RR-425 G6: no per-skill minimum exists. A1–C1: two groups, at least 30 points in each. C2: no groups, three papers, 20 each.
+    if (level === "C2") {
+      return { ...base, note: `About ${Math.round(fraction * 100)}% on this skill. DELE C2 has no groups: three papers (33.33 / 33.33 / 33.34 points), and APTO needs at least 20 points in each paper.` };
+    }
     const outOf25 = scored.result.perSkill[skill]; // /25
     const group = deleGroupOf(level, skill);
-    const belowSkillFloor = outOf25 < DELE_SKILL_FLOOR;
     return {
       ...base,
       outOf25,
       group,
-      belowSkillFloor,
-      note: belowSkillFloor
-        ? `Estimated ${outOf25}/25 — below the 25% per-skill floor (6.25/25), which alone fails DELE. This skill is in Group ${group}, which also needs 30/50.`
-        : `Estimated ${outOf25}/25 on this skill (Group ${group}, which needs 30/50 — 60%).`,
+      note: `Estimated ${outOf25}/25 on this skill. It counts in Group ${group === "I" ? 1 : 2}; DELE needs at least 30 points in each of the two groups (60%).`,
     };
   }
   // CCSE — civic set, scored on the 25-question scale.
