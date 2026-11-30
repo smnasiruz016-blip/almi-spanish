@@ -63,7 +63,11 @@ plant("a key leaked into the client payload (sanitizeTest keeps `answer`)", P("s
   swap("if (i.options) ci.options = i.options;", "if (i.options) ci.options = i.options;\n          (ci as Record<string, unknown>).answer = i.answer;"), /a key \("answer"\) is in the client payload/);
 plant("a listening script sent to the client (sanitizeTest keeps the body of an audio part)", P("src", "lib", "rr425", "test.ts"),
   swap("          if (t.audio) o.audio = true;\n          else o.body = x.body;", "          if (t.audio) o.audio = true;\n          o.body = x.body;"), /a listening script is in the client payload/);
-plant("an input md5 changed (one byte added to the pack .md copy)", P("src", "content", "rr425", "AlmiSpanish_Pack_v1.md"), (b) => Buffer.concat([b, Buffer.from("\n")]), /AlmiSpanish_Pack_v1\.md: md5 [0-9a-f]{32}, pinned 74f08a46004b1e6ccb3c611a27cbb06b/);
+plant("an input md5 changed (one byte added to the pack .md copy)", P("src", "content", "rr425", "AlmiSpanish_Pack_v1.md"), (b) => Buffer.concat([b, Buffer.from("\n")]), /AlmiSpanish_Pack_v1\.md: md5 [0-9a-f]{32}, pinned ebf7ebdcde35f8b607fa3c24ef4a5ced/);
+// RR-425b: the French word the corrected content removed, planted back into each consumed file (the md5 gate turns RED too; the
+// expected reason is the French-word gate's own line, so a blind French gate fails this fault)
+plant('"Barème" back in a score line (the JSON, first "Puntuación AlmiSpanish")', CONTENT_FILE, swap("Puntuación AlmiSpanish", "Barème AlmiSpanish"), /almispanish_content_v1\.json: French word "Barème" ×1/);
+plant('"Barème" back in a score line (the pack .md the pack pages read)', P("src", "content", "rr425", "AlmiSpanish_Pack_v1.md"), swap("Puntuación AlmiSpanish", "Barème AlmiSpanish"), /AlmiSpanish_Pack_v1\.md: French word "Barème" ×1/);
 {
   const jobs = audioJobs();
   const a = jobs.find((j) => j.key === "dele-a2-t1-tarea1-text1")!, b = jobs.find((j) => j.key === "dele-a2-t1-tarea1-text2")!;

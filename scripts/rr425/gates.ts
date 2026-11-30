@@ -239,6 +239,25 @@ export function gateSeedPath(): string[] {
   return out;
 }
 
+/** G8 / RR-425b: no French word in the content production consumes (the shipped JSON, the pack .md the pack pages read, and the
+ *  payloads the owner block writes). RR-425 found "Barème" in 65 score lines; the corrected content says "Puntuación". Accented
+ *  letters alone are NOT a test: the content names Catalan places (Gràcia, Empordà). Whole words only, so Spanish words are safe. */
+export const FRENCH_WORDS = ["Barème", "Bareme", "Consigne", "Consignes", "Épreuve", "Epreuve", "Exercice", "Exercices", "Réponse", "Réponses", "Compréhension", "écrite", "orale", "Durée", "Grille", "Niveau", "Vrai", "Faux", "Cochez", "Répondez", "Lisez", "Écoutez", "Ecoutez"];
+const FRENCH_RE = new RegExp(`(?<![\\p{L}])(?:${FRENCH_WORDS.join("|")})(?![\\p{L}])`, "giu");
+export function frenchProblems(text: string, where: string): string[] {
+  const hits = new Map<string, number>();
+  for (const m of text.matchAll(FRENCH_RE)) hits.set(m[0], (hits.get(m[0]) ?? 0) + 1);
+  return [...hits].map(([w, c]) => `${where}: French word "${w}" ×${c}`);
+}
+export function gateNoFrench(): string[] {
+  const out = [
+    ...frenchProblems(read("src", "content", "rr425", "almispanish_content_v1.json"), "almispanish_content_v1.json"),
+    ...frenchProblems(read("src", "content", "rr425", "AlmiSpanish_Pack_v1.md"), "AlmiSpanish_Pack_v1.md"),
+  ];
+  for (const r of allTests()) out.push(...frenchProblems(JSON.stringify(buildTest(r.exam, r.module, r.test)), `payload ${r.exam.key} T${r.test.n} ${r.module}`));
+  return out;
+}
+
 export const GATES: Record<string, () => string[]> = {
   "inputs md5": gateMd5,
   "shapes and keys": gateShapes,
@@ -250,4 +269,5 @@ export const GATES: Record<string, () => string[]> = {
   "no SIELE practice": gateSiele,
   "packs": gatePacks,
   "seed path": gateSeedPath,
+  "no French words": gateNoFrench,
 };

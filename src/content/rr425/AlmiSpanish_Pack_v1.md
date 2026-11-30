@@ -1,6 +1,6 @@
 ---
 title: "AlmiSpanish — Complete Content Pack (CCSE, DELE A1–C2)"
-subtitle: "content-v1 · 2026-11-29 · generated from the canonical wip files"
+subtitle: "content-v1 · 2026-11-30 · generated from the canonical wip files"
 ---
 
 This Word pack and `almispanish_content_v1.json` are generated **from the same canonical files in one pass**, so they cannot drift. Answer keys are marked **✔**. All texts, audio scripts, tasks and model answers are original AlmiSpanish content.
@@ -13,7 +13,7 @@ This Word pack and `almispanish_content_v1.json` are generated **from the same c
 
 ### Tarea 1 · 10 preguntas · Gobierno, legislación y participación ciudadana
 
-*Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
+*Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
 
 1. ¿Cómo se aprobó la Constitución española de 1978?
 
@@ -279,7 +279,7 @@ This Word pack and `almispanish_content_v1.json` are generated **from the same c
 
 ### Tarea 1 · 10 preguntas · Gobierno, legislación y participación ciudadana
 
-*Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
+*Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
 
 1. ¿Qué día se celebra el Día de la Constitución?
 
@@ -545,7 +545,7 @@ This Word pack and `almispanish_content_v1.json` are generated **from the same c
 
 ### Tarea 1 · 10 preguntas · Gobierno, legislación y participación ciudadana
 
-*Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
+*Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
 
 1. ¿Cuál es la norma fundamental del ordenamiento jurídico español?
 
@@ -811,7 +811,7 @@ This Word pack and `almispanish_content_v1.json` are generated **from the same c
 
 ### Tarea 1 · 10 preguntas · Gobierno, legislación y participación ciudadana
 
-*Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
+*Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
 
 1. ¿Cuál es, en general, el tiempo de residencia legal necesario para pedir la nacionalidad española por residencia?
 
@@ -1077,7 +1077,7 @@ This Word pack and `almispanish_content_v1.json` are generated **from the same c
 
 ### Tarea 1 · 10 preguntas · Gobierno, legislación y participación ciudadana
 
-*Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
+*Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial.*
 
 1. ¿Qué organización internacional de Estados europeos integra España desde 1986?
 
@@ -1345,7 +1345,7 @@ This Word pack and `almispanish_content_v1.json` are generated **from the same c
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el correo y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el correo y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Correo de Laura**
 
@@ -1593,7 +1593,7 @@ Para todas las actividades es necesario inscribirse en la recepción o en la pá
 
 ### Tarea 1 · 5 preguntas
 
-*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -1861,7 +1861,7 @@ LUCÍA: Muy bien. Vuelvo mañana con los documentos.
 
 ### Tarea 1 · 5 preguntas
 
-*Lea la postal y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea la postal y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Postal de Tomás**
 
@@ -2107,7 +2107,7 @@ Aparcamiento gratuito para usuarios. Cafetería en la planta baja.
 
 ### Tarea 1 · 5 preguntas
 
-*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -2371,7 +2371,7 @@ EMPLEADA: Hoy no; mañana a las once, si quiere.
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el correo y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el correo y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Correo de Ahmed**
 
@@ -2617,7 +2617,7 @@ No hay aparcamiento: le recomendamos venir en metro (línea 3, estación Plaza d
 
 ### Tarea 1 · 5 preguntas
 
-*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -2875,7 +2875,7 @@ NURIA: Perfecto. Mi nombre es Nuria Blanco.
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el correo y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el correo y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Correo de Pilar**
 
@@ -3121,7 +3121,7 @@ Inscripciones: en la secretaría de la asociación, de lunes a viernes, de 17:00
 
 ### Tarea 1 · 5 preguntas
 
-*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -3381,7 +3381,7 @@ DEPENDIENTA: Claro que sí.
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el mensaje y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el mensaje y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Mensaje de Wei**
 
@@ -3625,7 +3625,7 @@ Inscripciones en la secretaría del colegio, de lunes a jueves de 10:00 a 13:00,
 
 ### Tarea 1 · 5 preguntas
 
-*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -4223,7 +4223,7 @@ Hana
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Blog: «Mi primer mes en Sevilla»**
 
@@ -4515,7 +4515,7 @@ Hoy la tienda tiene más de doscientas familias inscritas. Marta y Jorge quieren
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -4842,7 +4842,7 @@ VOZ: Hola a todos: el viernes es mi último día en la empresa. Os espero a part
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Correo: «Un cambio de vida»**
 
@@ -5140,7 +5140,7 @@ El año pasado el servicio prestó más de cuarenta mil libros. Ahora la región
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -5457,7 +5457,7 @@ VOZ: El sábado, a partir de las seis, fiesta en la plaza del barrio con música
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Foro: «¿Qué hacer en Valencia en un fin de semana?»**
 
@@ -5743,7 +5743,7 @@ Ahora una editorial quiere publicar un libro con sus recetas. Pilar ha aceptado 
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -6058,7 +6058,7 @@ VOZ: El centro cultural presenta, del uno al treinta de abril, fotografías de v
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Correo: «Mi nuevo trabajo»**
 
@@ -6356,7 +6356,7 @@ En verano, cuando no hay clases, un grupo de abuelos del barrio cuida el huerto.
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -6671,7 +6671,7 @@ VOZ: Desde el lunes, la biblioteca abre también por las tardes, de cuatro a och
 
 ### Tarea 1 · 5 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Blog: «Mi experiencia como au pair»**
 
@@ -6961,7 +6961,7 @@ Sin embargo, todavía hay problemas: los billetes no siempre son baratos y es ne
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -7594,7 +7594,7 @@ Hace unos años, Javier vivía en Madrid y trabajaba en un banco. Iba todos los 
 
 ### Tarea 1 · 6 preguntas
 
-*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 - **a)** Intercambio de idiomas en el café Babel: los martes por la tarde, conversación en español, inglés y francés. Gratis, solo pagas tu consumición.
 - **b)** Curso intensivo de fotografía digital: aprende a usar tu cámara en cuatro sábados. Grupos reducidos y salidas por el casco antiguo. Material no incluido.
@@ -7872,7 +7872,7 @@ Raquel
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Mensaje 1** *(guion para el audio)*
 
@@ -8270,7 +8270,7 @@ RUBÉN: Botas de montaña y ropa de abrigo. Las raquetas las alquilamos en el pu
 
 ### Tarea 1 · 6 preguntas
 
-*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 - **a)** Profesora nativa da clases de francés a domicilio. Preparación de exámenes oficiales. Primera clase de prueba gratis.
 - **b)** Academia de conducir: curso intensivo de verano para sacar el carné en un mes.
@@ -8548,7 +8548,7 @@ Carlos
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Mensaje 1** *(guion para el audio)*
 
@@ -8946,7 +8946,7 @@ IRENE: Ahora mismo le escribo.
 
 ### Tarea 1 · 6 preguntas
 
-*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 - **a)** Alquiler de autocaravanas por días o semanas. Seguro incluido. Mínimo 25 años y dos años de carné.
 - **b)** Asociación de vecinos busca voluntarios para acompañar a personas mayores al médico.
@@ -9226,7 +9226,7 @@ Javier Molina
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Mensaje 1** *(guion para el audio)*
 
@@ -9624,7 +9624,7 @@ ANA: Ven el sábado por la mañana, que estamos todas.
 
 ### Tarea 1 · 6 preguntas
 
-*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 - **a)** Agencia de traducciones: traducimos documentos oficiales para trámites de nacionalidad y residencia.
 - **b)** Curso online de diseño de páginas web. A tu ritmo. Certificado al terminar.
@@ -9902,7 +9902,7 @@ Ramón Ortega
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Mensaje 1** *(guion para el audio)*
 
@@ -10300,7 +10300,7 @@ EMPLEADA: El DNI y un número de cuenta. Y trae un candado para la taquilla.
 
 ### Tarea 1 · 6 preguntas
 
-*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 - **a)** Agencia matrimonial para mayores de 50 años.
 - **b)** Reparación de ordenadores y móviles a domicilio, también fines de semana.
@@ -10578,7 +10578,7 @@ Espero que (6) guste tanto como a mí. ¡Hasta la próxima!
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Mensaje 1** *(guion para el audio)*
 
@@ -11352,7 +11352,7 @@ Me parece muy buena idea compartir cosas con los vecinos. No necesitamos tener t
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Información: Programa de ayudas para la rehabilitación de viviendas**
 
@@ -11692,7 +11692,7 @@ Murió en Lausana en 1972, sin (12) regresar a su país. Durante muchos años su
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -12098,7 +12098,7 @@ Por último, una buena noticia: la siesta, tan nuestra, es saludable, siempre qu
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Bases del XII Concurso de Fotografía «Paisajes del Agua»**
 
@@ -12440,7 +12440,7 @@ En la actualidad, la mayor parte del cacao del mundo no se produce en América, 
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -12844,7 +12844,7 @@ Tirar comida no es solo un problema ético. También tiene un coste económico, 
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Normas de uso del servicio municipal de bicicletas compartidas**
 
@@ -13196,7 +13196,7 @@ Pilar Gutiérrez Romero
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -13606,7 +13606,7 @@ Por último, no se trata de una carrera. Cada niño tiene su ritmo y lo importan
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Convocatoria de becas de verano para cursos de idiomas en el extranjero**
 
@@ -13950,7 +13950,7 @@ Hacer el Camino no exige una gran preparación física, pero sí conviene entren
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -14354,7 +14354,7 @@ El sueño también es fundamental. Mientras dormimos, el cerebro ordena lo que h
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Condiciones generales de alquiler de vehículos**
 
@@ -14698,7 +14698,7 @@ No sería extraño que la novela se (13) pronto al cine: los derechos ya han sid
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conversación 1** *(guion para el audio)*
 
@@ -15540,7 +15540,7 @@ Propongo un término medio: móviles guardados durante las clases, un teléfono 
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Reglamento interno sobre teletrabajo de la empresa Ondatec, S. L.**
 
@@ -15971,7 +15971,7 @@ En cualquier caso, los expertos coinciden en que la siesta no debe (12) como un 
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: El ruido, la contaminación invisible** *(guion para el audio)*
 
@@ -16458,7 +16458,7 @@ MUJER: ¡Y que lo digas! Tres horas para decidir algo que se podía haber resuel
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Condiciones generales de contratación del servicio de mudanzas Traslados Norte**
 
@@ -16891,7 +16891,7 @@ En definitiva, la desaparición de las abejas no es un asunto que (12) solo a lo
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: El mar, la autopista invisible del comercio** *(guion para el audio)*
 
@@ -17376,7 +17376,7 @@ MUJER: Lo que tú digas, pero que conste que el primero me parecía razonable.
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Bases de la convocatoria de ayudas a proyectos culturales en el medio rural**
 
@@ -17809,7 +17809,7 @@ Quizá el tren nocturno no vuelva a ser nunca el gran medio de transporte que fu
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: Breve historia del vuelo** *(guion para el audio)*
 
@@ -18298,7 +18298,7 @@ HOMBRE: Más que nunca. Pero hasta que no encuentre otra cosa, no me queda más 
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Política de devoluciones y garantías de la tienda en línea Hogar Claro**
 
@@ -18727,7 +18727,7 @@ Quizá nunca lleguemos a comprender del todo el prodigio de la migración. Pero 
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: La ciencia de la risa** *(guion para el audio)*
 
@@ -19206,7 +19206,7 @@ MUJER: Pues como sigan así, me compro una bici y santas pascuas.
 
 ### Tarea 1 · 6 preguntas
 
-*Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Normas de funcionamiento del espacio de trabajo compartido La Colmena**
 
@@ -19633,7 +19633,7 @@ Proteger la posidonia no es solo una cuestión ambiental, sino también económi
 
 ### Tarea 1 · 6 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: El agua que no vemos** *(guion para el audio)*
 
@@ -20511,7 +20511,7 @@ Pilar Cuesta Moreno
 
 ### Tarea 1 · 12 preguntas
 
-*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **El oficio de escuchar**
 
@@ -20744,7 +20744,7 @@ Yo me quedé, por supuesto, con «La isla del tesoro». [6] A veces, cuando abro
 
 ### Tarea 4 · 5 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: La nostalgia, historia de una emoción** *(guion para el audio)*
 
@@ -21043,7 +21043,7 @@ HOMBRE: Le conté a Raúl algo muy personal y, a los dos días, lo sabía toda l
 
 ### Tarea 1 · 12 preguntas
 
-*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **El elogio de la sombra urbana**
 
@@ -21276,7 +21276,7 @@ Hace unos años volví al pueblo y pasé por delante. [6] Me quedé un rato mira
 
 ### Tarea 4 · 5 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: La confianza, el pegamento de la sociedad** *(guion para el audio)*
 
@@ -21577,7 +21577,7 @@ MUJER: Mañana abrimos la librería que llevábamos dos años soñando. Todavía
 
 ### Tarea 1 · 12 preguntas
 
-*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **La memoria de los olores**
 
@@ -21810,7 +21810,7 @@ Cuando le pregunté si se arrepentía de algo, se quedó un rato en silencio. [6
 
 ### Tarea 4 · 5 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: Los mapas no son el territorio** *(guion para el audio)*
 
@@ -22113,7 +22113,7 @@ HOMBRE: Le conté a mi jefe que pensaba buscar otro empleo, solo por desahogarme
 
 ### Tarea 1 · 12 preguntas
 
-*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **El valor de equivocarse**
 
@@ -22346,7 +22346,7 @@ Mateo murió hace unos años, a los noventa y dos, rodeado de varios de los volu
 
 ### Tarea 4 · 5 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: Elogio del aburrimiento** *(guion para el audio)*
 
@@ -22653,7 +22653,7 @@ HOMBRE: He dejado de comer fuera entre semana y ahora me llevo la comida de casa
 
 ### Tarea 1 · 12 preguntas
 
-*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **La conversación, un arte en peligro**
 
@@ -22886,7 +22886,7 @@ Hace poco volví al pueblo y descubrí, con sorpresa, que el antiguo casino se h
 
 ### Tarea 4 · 5 preguntas
 
-*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
+*Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial.*
 
 **Conferencia: El silencio de los insectos** *(guion para el audio)*
 

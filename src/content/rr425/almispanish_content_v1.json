@@ -1,79 +1,79 @@
 {
  "product": "AlmiSpanish",
  "version": "content-v1",
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "scoring_note": "AlmiSpanish practice scoring: 1 point per item. This is not the official DELE or CCSE scoring.",
  "source_files": {
-  "CCSE_T1.md": "0ff145cd327d0260e7ae10497cd5c8ce",
-  "CCSE_T2.md": "095a36c7a2d999a7da44c68467c678d7",
-  "CCSE_T3.md": "543f1d3a20080dacca54726f0384a410",
-  "CCSE_T4.md": "d2c7625fd496faf7b5c1506db8e1b00d",
-  "CCSE_T5.md": "cfd7f6aaeee19bbc70eede69712d8417",
-  "DELE_A1_T1_ce.md": "7e07d026460ba69bf6f2ce61c521c73d",
-  "DELE_A1_T1_co.md": "1e89c74fd150e2a80424649d0ce731df",
-  "DELE_A1_T2_ce.md": "8fa421a83074bff5908297cb7c05cfb2",
-  "DELE_A1_T2_co.md": "ac3e8c957e5e23ba4cb9e096887943eb",
-  "DELE_A1_T3_ce.md": "b79c8a48b9d8d1d14a97153fcac7bc05",
-  "DELE_A1_T3_co.md": "d02b93c7470d23380ed90b578276c77c",
-  "DELE_A1_T4_ce.md": "80be68264d95243e25abb1bfad6dfa68",
-  "DELE_A1_T4_co.md": "b2bf79c32ddd863aac8ab0948cdb218c",
-  "DELE_A1_T5_ce.md": "a0d14633ce1467269f7e8257deb946f9",
-  "DELE_A1_T5_co.md": "2937dba2b4a37507ba56d3e331cbfb83",
+  "CCSE_T1.md": "136ccd5bff905e2fcd00a249dea788d3",
+  "CCSE_T2.md": "b3404c504546845ce8c4925120bdc25a",
+  "CCSE_T3.md": "92facdac57faeb780921976410b84200",
+  "CCSE_T4.md": "cf819947807e9abbaba8a3094fdfc8d6",
+  "CCSE_T5.md": "1281511a31c9ceab582e4dd2033843d9",
+  "DELE_A1_T1_ce.md": "fae74240cc8843b316094711d5cb74fb",
+  "DELE_A1_T1_co.md": "20246c99ba0cd6d462ab4dbff91c2541",
+  "DELE_A1_T2_ce.md": "58b9e5a1c365f5e03eac928b1591141d",
+  "DELE_A1_T2_co.md": "538a20a3f26e06fbf7760e267604b597",
+  "DELE_A1_T3_ce.md": "1b239c73072ed2eb574382096a552e8a",
+  "DELE_A1_T3_co.md": "e6d1ed424523c63014ea98647e76003f",
+  "DELE_A1_T4_ce.md": "80c1ab1a81784d116a74780a1d5ea93c",
+  "DELE_A1_T4_co.md": "7e0e8ff36fca10d3ea9adbe39264b602",
+  "DELE_A1_T5_ce.md": "d7132b9bb9f6526747c260e3d9ac4213",
+  "DELE_A1_T5_co.md": "3df22c53c389be324ca627d374e45017",
   "DELE_A1_Pack_EE_EO.md": "ec90053b740180ebb602aeb17b83eda9",
-  "DELE_A2_T1_ce.md": "64b80822a35a28ece173c2fdf4cfa435",
-  "DELE_A2_T1_co.md": "479c08a2010b188668c6fffa0f5c28a0",
-  "DELE_A2_T2_ce.md": "c63b463d20c85f78750fc34609583593",
-  "DELE_A2_T2_co.md": "973004e41763a67d0246ff55340158c7",
-  "DELE_A2_T3_ce.md": "15e5e57813ff07f038c2dbf2afc34f78",
-  "DELE_A2_T3_co.md": "d85cf6e860ba65c5c308ef2b522afa2d",
-  "DELE_A2_T4_ce.md": "a7684c93fa837059a4f02ccd9c5c2664",
-  "DELE_A2_T4_co.md": "4f0dea34a2b5a08b9079e948fb11413c",
-  "DELE_A2_T5_ce.md": "27dcbdf49de468db2c2cb1bbc5915315",
-  "DELE_A2_T5_co.md": "e912d0593e8235674c3f4233973170ba",
+  "DELE_A2_T1_ce.md": "f36f2275711abeb8500a0da878eb69eb",
+  "DELE_A2_T1_co.md": "7d6fa76074c1cbae10a6a0aa43d1d8b4",
+  "DELE_A2_T2_ce.md": "5155ac2445d9ff207831aa51e9bf01da",
+  "DELE_A2_T2_co.md": "aa84df0d1c1c703db7dd37d9b6b920a3",
+  "DELE_A2_T3_ce.md": "960a124e6926253d9a56430fe1711716",
+  "DELE_A2_T3_co.md": "5c51f664b903a678ab52ebfaeb9a5166",
+  "DELE_A2_T4_ce.md": "1fd33a7a6737b41cfa699da573ade018",
+  "DELE_A2_T4_co.md": "64aafa601b1fadc241e215c363ad5903",
+  "DELE_A2_T5_ce.md": "bcc4cf91fa7f48d8d6db1dc7041bd316",
+  "DELE_A2_T5_co.md": "c2992204e7fc8a50cda4c6d81a826d86",
   "DELE_A2_Pack_EE_EO.md": "a3f3a8e8aab00dc709763624360066fc",
-  "DELE_B1_T1_ce.md": "03ab6a4f4b59215b845c9eb606320855",
-  "DELE_B1_T1_co.md": "3454b02ac834a39b8045f0f8de60e082",
-  "DELE_B1_T2_ce.md": "fee580e8ae24014022b19ee6373134e3",
-  "DELE_B1_T2_co.md": "f394d265349a02315ab25d62a46b1cad",
-  "DELE_B1_T3_ce.md": "5b60a9ef9cda458b60e8a3116a8c0759",
-  "DELE_B1_T3_co.md": "7c577069d196ec0683e999569260531f",
-  "DELE_B1_T4_ce.md": "c5403f12b2cfec7f9127a2bfa83bd2ed",
-  "DELE_B1_T4_co.md": "2245d155d873df7da6c901548a27b818",
-  "DELE_B1_T5_ce.md": "334d470ca473d39b87f1bf9e07b6c9b5",
-  "DELE_B1_T5_co.md": "5e687ddb541a4512a03cb70916c600e4",
+  "DELE_B1_T1_ce.md": "a8fc3fb93aaa495d3d1e479ca26c576e",
+  "DELE_B1_T1_co.md": "a1e901382cb86d53503c1efc0ae9256a",
+  "DELE_B1_T2_ce.md": "7af83046f1d67b65ac9691d8514a9953",
+  "DELE_B1_T2_co.md": "e7e1c07529c148adde29af5678db4c00",
+  "DELE_B1_T3_ce.md": "c08f6597a0abd4bcd48b123c83b09f7c",
+  "DELE_B1_T3_co.md": "4b1a0b8c98bb30b36ff8b4073679968e",
+  "DELE_B1_T4_ce.md": "4c1f3ee7f41e13effb7821e295eb1083",
+  "DELE_B1_T4_co.md": "78edee90d58fdf1d9f2b422223498a58",
+  "DELE_B1_T5_ce.md": "271b78608aab283aaaf47d998efb8d10",
+  "DELE_B1_T5_co.md": "78ef617061a0c4a1d95d8d71741a83e6",
   "DELE_B1_Pack_EE_EO.md": "00e9d39dd22651d0d24045fa6dbe3202",
-  "DELE_B2_T1_ce.md": "6d8ccc63a6408fd0d6e977bf0191b9a4",
-  "DELE_B2_T1_co.md": "b8d093e401a74b39f85b26eb3ebaa5a5",
-  "DELE_B2_T2_ce.md": "e6b4b55235b2e1f52c6adb9e43c25218",
-  "DELE_B2_T2_co.md": "a4e2e379c64f01e37e4f12f47c54c87b",
-  "DELE_B2_T3_ce.md": "b6743a885c491e17dffec927cd9e0d9b",
-  "DELE_B2_T3_co.md": "63adec07dc302aa2d9ff5694d4869806",
-  "DELE_B2_T4_ce.md": "cf1fdf6f1598283e23b23364cf20039f",
-  "DELE_B2_T4_co.md": "971f79e3d8ee38acb643ca4992010677",
-  "DELE_B2_T5_ce.md": "d90abb988bf1d368128911597942cff0",
-  "DELE_B2_T5_co.md": "371aab07714bab728ce53851e90e26fd",
+  "DELE_B2_T1_ce.md": "1a844f6f2baada8b841fa565f5a4c6bf",
+  "DELE_B2_T1_co.md": "410f77aba6b6cd1e9db14f93e4627f7d",
+  "DELE_B2_T2_ce.md": "28ff342149a3396601ddab0a3b921958",
+  "DELE_B2_T2_co.md": "85c53fc03efc4d251dfabf93606003de",
+  "DELE_B2_T3_ce.md": "43af732331292c145caf47f1f071f8ed",
+  "DELE_B2_T3_co.md": "9e6d06ee1b07e67be1e1b7c2319d8f3a",
+  "DELE_B2_T4_ce.md": "fa6b5cff190dd43fbae3c1caa6b0b47d",
+  "DELE_B2_T4_co.md": "bd243f4a0daf5ac06361f59936a2a59e",
+  "DELE_B2_T5_ce.md": "f007cc85d67cd05744fa166a9b8e55b1",
+  "DELE_B2_T5_co.md": "7bb96bb5509a771847dd49575cd64b19",
   "DELE_B2_Pack_EE_EO.md": "ff0e8fb109aa5d549b70b12b043031df",
-  "DELE_C1_T1_ce.md": "9ebe0b59e3e61c16ee76a62a2732fbbb",
-  "DELE_C1_T1_co.md": "4d626b19c09f77191d24236c03732c17",
-  "DELE_C1_T2_ce.md": "a69e317fb1a2b2e3eecab029907ca2d2",
-  "DELE_C1_T2_co.md": "9e5a534536cf5723714bc371d47d2545",
-  "DELE_C1_T3_ce.md": "b7753db0902a544819d5d6ad13032025",
-  "DELE_C1_T3_co.md": "28c986cff6e3c4913c03d4a12def6fcd",
-  "DELE_C1_T4_ce.md": "78e3775d3a0260b8ac2bb5670a070d93",
-  "DELE_C1_T4_co.md": "4a806053fc659e343763aa094b14b1e9",
-  "DELE_C1_T5_ce.md": "a47ff1bca9a788ae2150c5c3d8cb9380",
-  "DELE_C1_T5_co.md": "32c90b4fb783faa9e017de6e5c566898",
+  "DELE_C1_T1_ce.md": "c54274b42c3998700afae6eaf6320163",
+  "DELE_C1_T1_co.md": "a70751613af46011b600a4fc35ce5231",
+  "DELE_C1_T2_ce.md": "97f0e244c70c09d79332afd4217ed49a",
+  "DELE_C1_T2_co.md": "6987027917908b0e69cd3da4f414e8cc",
+  "DELE_C1_T3_ce.md": "d9e80015b6fc4200ec334c13f330e71d",
+  "DELE_C1_T3_co.md": "5e10a902992107384d747f5ad7d017fa",
+  "DELE_C1_T4_ce.md": "52758918d83baeeac2b7f096fc62043a",
+  "DELE_C1_T4_co.md": "798c7a62f585f9c050ede8922af91fb5",
+  "DELE_C1_T5_ce.md": "82ab0b1b9eb291f2b83c90abf415ac34",
+  "DELE_C1_T5_co.md": "1bff4b492fa5acca5332d9b36bba2819",
   "DELE_C1_Pack_EE_EO.md": "4f8ed7fae17d7820555893760257226f",
-  "DELE_C2_T1_ce.md": "899d66ac0022114c20cb71c64df8693f",
-  "DELE_C2_T1_co.md": "7fb927ea2f5c565942ac1d61234895d5",
-  "DELE_C2_T2_ce.md": "ecedf57b10cd4cb6c1a537444509b0f1",
-  "DELE_C2_T2_co.md": "ceab9caa426041e5738cb26eaf4c4313",
-  "DELE_C2_T3_ce.md": "57bb6e4af532087721bc5b2f95d33a80",
-  "DELE_C2_T3_co.md": "57877a5706fb83af106e2cbf2dada7b4",
-  "DELE_C2_T4_ce.md": "9f5fc88431f7da2d22d66041823d3db1",
-  "DELE_C2_T4_co.md": "9a1a69b7c3a0f57453529c4bc8c8c2c8",
-  "DELE_C2_T5_ce.md": "e65abc799a9a0d4920dfc5437e4d2d6b",
-  "DELE_C2_T5_co.md": "43cfa760e2272fc714dea0b7f2cb8620",
+  "DELE_C2_T1_ce.md": "c631204849d49e8f68d9acfe018da8c4",
+  "DELE_C2_T1_co.md": "b5c8d7e9094298aa1fb4113e71317f20",
+  "DELE_C2_T2_ce.md": "86c29cbcb9a2c5029c2e96fdf7db6e38",
+  "DELE_C2_T2_co.md": "46859b013fe21bad0a063603aa835aaa",
+  "DELE_C2_T3_ce.md": "38a0c7877b1761e6d1cd9e5095db0e5a",
+  "DELE_C2_T3_co.md": "57cc1f2f68771c0e3e7c924316da323f",
+  "DELE_C2_T4_ce.md": "a968540f3801527f70cb4bbc86cab5c5",
+  "DELE_C2_T4_co.md": "a9a3d8e2d77ae58bea9cd520901991af",
+  "DELE_C2_T5_ce.md": "097c69c147f97af103dd7534bdaa3239",
+  "DELE_C2_T5_co.md": "98e90abf70805ff680fcdb433739fd54",
   "DELE_C2_Pack_EE_EO.md": "4ec023e83cc0e69914d6517412f8d6a6"
  },
  "exams": [
@@ -214,7 +214,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
+         "anweisung": "Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
         },
         {
          "head": "Tarea 2 · 3 preguntas · Derechos y deberes fundamentales",
@@ -566,7 +566,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
+         "anweisung": "Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
         },
         {
          "head": "Tarea 2 · 3 preguntas · Derechos y deberes fundamentales",
@@ -918,7 +918,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
+         "anweisung": "Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
         },
         {
          "head": "Tarea 2 · 3 preguntas · Derechos y deberes fundamentales",
@@ -1270,7 +1270,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
+         "anweisung": "Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
         },
         {
          "head": "Tarea 2 · 3 preguntas · Derechos y deberes fundamentales",
@@ -1622,7 +1622,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
+         "anweisung": "Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Esta es una prueba de práctica original de AlmiSpanish, no una prueba oficial."
         },
         {
          "head": "Tarea 2 · 3 preguntas · Derechos y deberes fundamentales",
@@ -1928,7 +1928,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el correo y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el correo y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -2315,7 +2315,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 5 preguntas",
@@ -2716,7 +2716,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea la postal y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea la postal y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -3103,7 +3103,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 5 preguntas",
@@ -3504,7 +3504,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el correo y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el correo y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -3891,7 +3891,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 5 preguntas",
@@ -4292,7 +4292,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el correo y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el correo y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -4679,7 +4679,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 5 preguntas",
@@ -5080,7 +5080,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el mensaje y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el mensaje y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -5467,7 +5467,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar cinco conversaciones breves. Cada conversación se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 5 preguntas",
@@ -5876,7 +5876,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -6290,7 +6290,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -6692,7 +6692,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -7106,7 +7106,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -7508,7 +7508,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -7922,7 +7922,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -8324,7 +8324,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -8738,7 +8738,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -9140,7 +9140,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -9554,7 +9554,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones. Cada una se escucha dos veces. Elija la imagen correcta (a, b o c); las imágenes se describen con una frase. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -9981,7 +9981,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -10426,7 +10426,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -10908,7 +10908,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -11353,7 +11353,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -11835,7 +11835,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -12280,7 +12280,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -12762,7 +12762,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -13207,7 +13207,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -13689,7 +13689,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea lo que buscan seis personas y los diez anuncios (a–j). Relacione cada persona con un anuncio. Hay cuatro anuncios que no necesita. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -14134,7 +14134,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis mensajes breves. Cada uno se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -14619,7 +14619,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 10 preguntas",
@@ -15105,7 +15105,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -15565,7 +15565,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 10 preguntas",
@@ -16051,7 +16051,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -16511,7 +16511,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 10 preguntas",
@@ -16997,7 +16997,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -17457,7 +17457,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 10 preguntas",
@@ -17943,7 +17943,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -18403,7 +18403,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 10 preguntas",
@@ -18889,7 +18889,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar seis conversaciones breves. Cada una se escucha dos veces. Elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -19357,7 +19357,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -19914,7 +19914,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -20404,7 +20404,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -20961,7 +20961,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -21451,7 +21451,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -22008,7 +22008,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -22498,7 +22498,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -23055,7 +23055,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -23545,7 +23545,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la respuesta correcta (a, b o c). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -24102,7 +24102,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los seis que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 8 preguntas",
@@ -24672,7 +24672,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -24952,7 +24952,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 5 · 7 preguntas",
@@ -25436,7 +25436,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -25716,7 +25716,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 5 · 7 preguntas",
@@ -26200,7 +26200,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -26480,7 +26480,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 5 · 7 preguntas",
@@ -26964,7 +26964,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -27244,7 +27244,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 5 · 7 preguntas",
@@ -27728,7 +27728,7 @@
          ],
          "ads": [],
          "opinions": [],
-         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Lea el texto y elija la opción correcta (a, b o c) para cada hueco (1–12). Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 2 · 6 preguntas",
@@ -28008,7 +28008,7 @@
           }
          ],
          "opinions": [],
-         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Barème AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
+         "anweisung": "Va a escuchar una conferencia. La escuchará dos veces. Entre los doce enunciados (a–l), elija los cinco que corresponden al contenido de la conferencia, en el orden en que aparecen las ideas. Puntuación AlmiSpanish: 1 punto por pregunta. Prueba de práctica original de AlmiSpanish, no oficial."
         },
         {
          "head": "Tarea 5 · 7 preguntas",
