@@ -7,19 +7,21 @@ baseline gate: exit 0
   PASS  #6 a wrong timer (DELE A1 reading 45 → 40 min in the app's exam list): planted → RED; restored (sha256 same) → GREEN · dele-a1 ce: timer 40 min, the official time is 45 min
   PASS  #7 a key leaked into the client payload (sanitizeTest keeps `answer`): planted → RED; restored (sha256 same) → GREEN · ccse T1 ccse: a key ("answer") is in the client payload
   PASS  #8 a listening script sent to the client (sanitizeTest keeps the body of an audio part): planted → RED; restored (sha256 same) → GREEN · dele-a1 T1 co tarea 1: a listening script is in the client payload
-  PASS  #9 an input md5 changed (one byte added to the pack .md copy): planted → RED; restored (sha256 same) → GREEN · AlmiSpanish_Pack_v1.md: md5 afa5cfc46e92dd7f56f2e4ed0b65f55f, pinned 74f08a46004b1e6ccb3c611a27cbb06b
-  PASS  #10 a clip rendered from a different script (dele-a2-t1-tarea1-text1 replaced by the clip of dele-a2-t1-tarea1-text2): planted → RED; restored (sha256 same) → GREEN · dele-a2-t1-tarea1-text1: the clip file is not the one that was listen-checked (different bytes)
-  PASS  #11 listen check on a clip of a different script: the transcript of dele-a2-t1-tarea1-text2 against the script of dele-a2-t1-tarea1-text1 → recall 0.129, gap 16 (RED); its own clip → recall 1 (GREEN)
-  PASS  #12 a paid TTS call on the learner path (the audio route calls OpenAI /v1/audio/speech): planted → RED; restored (sha256 same) → GREEN · src/app/api/spanish/audio/[itemId]/route.ts: calls the paid OpenAI speech (TTS) endpoint
-  PASS  #13 "official DELE score" on a page (the whole-tests page): planted → RED; restored (sha256 same) → GREEN · src/app/(app)/practice/tests/page.tsx: "official DELE score" (no negation before it)
-  PASS  #14 "resultado oficial" on a page (the test runner): planted → RED; restored (sha256 same) → GREEN · src/components/spanish/TestRunner.tsx: "resultado oficial" (no negation before it)
-  PASS  #15 the trademark line changed (CCSE part removed from labels.ts): planted → RED; restored (sha256 same) → GREEN · labels.ts lost the trademark line (G7, word for word)
-  PASS  #16 the trademark line removed from a page (the pack list page): planted → RED; restored (sha256 same) → GREEN · practice/packs/[exam]/page.tsx: no trademark line
-  PASS  #17 a model answer on a pack page before submit (the page renders u.model): planted → RED; restored (sha256 same) → GREEN · the pack page shows more than the task before submit
-  PASS  #18 the false DELE rule back on a page ("≥25% in every single skill" on /which-spanish-test): planted → RED; restored (sha256 same) → GREEN · src/app/which-spanish-test/page.tsx: the false DELE "25% per skill" rule: "≥25% in every single skill"
-  PASS  #19 the CCSE "300-pool" back in exams.ts: planted → RED; restored (sha256 same) → GREEN · src/lib/spanish/exams.ts: the CCSE "300" pool: "300-pool"
-  PASS  #20 a SIELE practice door (SIELE added back to the practice families): planted → RED; restored (sha256 same) → GREEN · exams.ts: the practice families include SIELE
-  PASS  #21 the practice pool draws whole tests (pickItems loses its topicTag filter): planted → RED; restored (sha256 same) → GREEN · the practice pools / the CCSE mock do not exclude the whole tests
-  PASS  #22 the build gains a database write (npm run seed:append after next build): planted → RED; restored (sha256 same) → GREEN · the build script writes to the database: node scripts/gates/rr400-health-gate.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gat
+  PASS  #9 an input md5 changed (one byte added to the pack .md copy): planted → RED; restored (sha256 same) → GREEN · AlmiSpanish_Pack_v1.md: md5 aaeee60ae7fc3c3bd3eec2ba9052caec, pinned ebf7ebdcde35f8b607fa3c24ef4a5ced
+  PASS  #10 "Barème" back in a score line (the JSON, first "Puntuación AlmiSpanish"): planted → RED; restored (sha256 same) → GREEN · almispanish_content_v1.json: French word "Barème" ×1
+  PASS  #11 "Barème" back in a score line (the pack .md the pack pages read): planted → RED; restored (sha256 same) → GREEN · AlmiSpanish_Pack_v1.md: French word "Barème" ×1
+  PASS  #12 a clip rendered from a different script (dele-a2-t1-tarea1-text1 replaced by the clip of dele-a2-t1-tarea1-text2): planted → RED; restored (sha256 same) → GREEN · dele-a2-t1-tarea1-text1: the clip file is not the one that was listen-checked (different bytes)
+  PASS  #13 listen check on a clip of a different script: the transcript of dele-a2-t1-tarea1-text2 against the script of dele-a2-t1-tarea1-text1 → recall 0.129, gap 16 (RED); its own clip → recall 1 (GREEN)
+  PASS  #14 a paid TTS call on the learner path (the audio route calls OpenAI /v1/audio/speech): planted → RED; restored (sha256 same) → GREEN · src/app/api/spanish/audio/[itemId]/route.ts: calls the paid OpenAI speech (TTS) endpoint
+  PASS  #15 "official DELE score" on a page (the whole-tests page): planted → RED; restored (sha256 same) → GREEN · src/app/(app)/practice/tests/page.tsx: "official DELE score" (no negation before it)
+  PASS  #16 "resultado oficial" on a page (the test runner): planted → RED; restored (sha256 same) → GREEN · src/components/spanish/TestRunner.tsx: "resultado oficial" (no negation before it)
+  PASS  #17 the trademark line changed (CCSE part removed from labels.ts): planted → RED; restored (sha256 same) → GREEN · labels.ts lost the trademark line (G7, word for word)
+  PASS  #18 the trademark line removed from a page (the pack list page): planted → RED; restored (sha256 same) → GREEN · practice/packs/[exam]/page.tsx: no trademark line
+  PASS  #19 a model answer on a pack page before submit (the page renders u.model): planted → RED; restored (sha256 same) → GREEN · the pack page shows more than the task before submit
+  PASS  #20 the false DELE rule back on a page ("≥25% in every single skill" on /which-spanish-test): planted → RED; restored (sha256 same) → GREEN · src/app/which-spanish-test/page.tsx: the false DELE "25% per skill" rule: "≥25% in every single skill"
+  PASS  #21 the CCSE "300-pool" back in exams.ts: planted → RED; restored (sha256 same) → GREEN · src/lib/spanish/exams.ts: the CCSE "300" pool: "300-pool"
+  PASS  #22 a SIELE practice door (SIELE added back to the practice families): planted → RED; restored (sha256 same) → GREEN · exams.ts: the practice families include SIELE
+  PASS  #23 the practice pool draws whole tests (pickItems loses its topicTag filter): planted → RED; restored (sha256 same) → GREEN · the practice pools / the CCSE mock do not exclude the whole tests
+  PASS  #24 the build gains a database write (npm run seed:append after next build): planted → RED; restored (sha256 same) → GREEN · the build script writes to the database: node scripts/gates/rr400-health-gate.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gat
 after all restores: gate exit 0
-sabotage: 22 PASS, 0 FAIL
+sabotage: 24 PASS, 0 FAIL
