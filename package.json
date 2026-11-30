@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && prisma generate && next build",
+    "gate:offer": "node scripts/gates/offer-48h.mjs",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/gates/offer-48h.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && prisma generate && next build",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx --env-file-if-exists=.env scripts/seed/a1.ts",
