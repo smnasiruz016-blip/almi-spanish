@@ -31,7 +31,7 @@ correct/25) — **never a fabricated overall**. All content is original and
 CCSE civic facts match the official curriculum exactly.
 Admission, registration or naturalisation is not a visa — confirm with the Spanish
 consulate, registro civil, or your university. 25% of AlmiWorld income supports the
-Shamool Foundation. $12/month + 7-day trial; objective tasks free, AI feedback paid.
+Shamool Foundation. Free for 48 hours from sign-up, no card, then $12/month; objective tasks free, AI feedback paid.
 
 ## CCSE annual maintenance (standing doctrine)
 
