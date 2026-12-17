@@ -1,19 +1,12 @@
 // AlmiSpanish header. RR-398: on top, the AlmiWorld family bar (logo + Home to almiworld.com, and the same menus as almiworld.com)
-// from the one generated kit; under it AlmiSpanish's own wordmark, Practice, Log in and its own button. The old family strip (with its
+// from the one generated kit; under it AlmiSpanish's own wordmark and its own actions, which follow sign-in (RR-450: HeaderAuthNav / HeaderMobileMenu, lists in header-nav.ts; this shell stays static). The old family strip (with its
 // eBooks and WordPress links) is gone.
 
 import Link from "next/link";
 import { AlmiWorldBar } from "@/components/almiworld/AlmiWorldBar";
+import { HeaderAuthNav } from "./HeaderAuthNav";
 import { HeaderMobileMenu } from "./HeaderMobileMenu";
 
-// Product entry points into AlmiSpanish's own practice product.
-export const PRODUCT_NAV = [
-  { label: "Practice", href: "/practice" },
-  { label: "Log in", href: "/login" },
-] as const;
-
-// Primary CTA → create an account and start practising.
-export const GET_STARTED_HREF = "/signup";
 
 export function GlobalHeader() {
   return (
@@ -31,24 +24,7 @@ export function GlobalHeader() {
 
         {/* Desktop: AlmiSpanish's own actions (the family menus are in the AlmiWorld bar above). */}
         <div className="hidden flex-1 flex-col items-end gap-2 lg:flex">
-          <div className="flex items-center gap-x-4">
-            {PRODUCT_NAV.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="rounded-sm text-base font-semibold text-almi-ink hover:text-almi-coral focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-almi-coral focus-visible:ring-offset-2 focus-visible:ring-offset-almi-bg"
-              >
-                {item.label}
-              </Link>
-            ))}
-            <Link
-              href={GET_STARTED_HREF}
-              className="inline-flex min-h-[40px] items-center justify-center bg-almi-coral px-5 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30"
-              style={{ borderRadius: 9999 }}
-            >
-              Try free for 48 hours
-            </Link>
-          </div>
+          <HeaderAuthNav />
         </div>
 
         <div className="lg:hidden">

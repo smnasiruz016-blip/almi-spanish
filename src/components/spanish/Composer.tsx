@@ -3,7 +3,7 @@
 // One-item practice composer for all four skills:
 //   Reading   — passages + questions, auto-marked
 //   Listening — server TTS audio (script never sent) + questions, auto-marked
-//   Writing   — production écrite, AI feedback (Pro)
+//   Writing   — expresión escrita, AI feedback (Pro)
 //   Speaking  — spoken-answer transcript, AI feedback (Pro)
 // Posts to /api/spanish/submit and renders the engine estimate.
 
@@ -95,8 +95,8 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
               </legend>
               <div className="mt-2 space-y-1.5">
                 {(q.options ?? [
-                  { id: "true", text: "Vrai" },
-                  { id: "false", text: "Faux" },
+                  { id: "true", text: "Verdadero" },
+                  { id: "false", text: "Falso" },
                 ]).map((o) => (
                   <label key={o.id} className="flex items-center gap-2 text-sm text-almi-text">
                     <input
@@ -132,7 +132,7 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
           />
           {isWriting && (
             <p className="mt-1 text-xs text-almi-text-muted">
-              {words} words{p.wordMin ? ` · target ${p.wordMin}–${p.wordMax ?? p.wordMin}` : ""}
+              {words} words{p.wordMin ? ` · target ${p.wordMin}–${p.wordMax ?? p.wordMin} words` : ""}
             </p>
           )}
         </div>
