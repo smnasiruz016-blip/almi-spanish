@@ -83,7 +83,8 @@ export default async function PracticePage({
         </section>
       )}
 
-      {exam && (
+      {/* RR-450: no level/skill step for the CCSE (no levels, no writing/speaking); it has the simulacro above and whole tests */}
+      {exam && exam.family !== "CCSE" && (
         <section className="mt-8">
           <h2 className="font-display text-lg font-semibold text-almi-ink">2. Level</h2>
           <p className="mt-1 text-xs text-almi-text-muted">{exam.keyHonestFact}</p>
@@ -105,7 +106,7 @@ export default async function PracticePage({
         </section>
       )}
 
-      {exam && level && (
+      {exam && exam.family !== "CCSE" && level && (
         <section className="mt-8">
           <h2 className="font-display text-lg font-semibold text-almi-ink">3. Skill</h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-2">

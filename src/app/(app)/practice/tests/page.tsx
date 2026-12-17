@@ -27,7 +27,7 @@ export default async function TestsPage() {
         <h1 className="font-display text-3xl font-bold text-almi-ink">Whole practice tests</h1>
         <p className="mt-2 text-sm text-almi-text">
           Five tests per exam. Each test has every tarea, in order, with the item count and the time of the official format. One point per item; after
-          you submit you see every right answer and why. Listening audio uses recorded voices (European Spanish, with other varieties of Spanish for
+          you submit you see every right answer and why. Listening audio is computer-generated speech (European Spanish, with other varieties of Spanish for
           some speakers).
         </p>
         <p className="mt-2 text-xs text-almi-text-muted">{SCORE_LABEL}. {NOT_APTO}</p>

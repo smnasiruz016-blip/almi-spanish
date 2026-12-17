@@ -7,7 +7,7 @@ import { LEVELS, SKILL_SLUG, SKILL_LABEL, isObjective } from "@/lib/spanish/type
 import { requireUser } from "@/lib/auth";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import type { CefrLevel, SpanishSkill } from "@prisma/client";
-import { pickItems, stripAnswers } from "@/lib/spanish/session";
+import { pickNextItem, stripAnswers } from "@/lib/spanish/session";
 import { Composer, type ComposerItem } from "@/components/spanish/Composer";
 
 export const metadata = { title: "Practice run" };
@@ -19,7 +19,7 @@ const SLUG_TO_SKILL = Object.fromEntries(
 export default async function RunPage({
   searchParams,
 }: {
-  searchParams: Promise<{ exam?: string; level?: string; skill?: string }>;
+  searchParams: Promise<{ exam?: string; level?: string; skill?: string; after?: string }>;
 }) {
   const user = await requireUser();
   const sp = await searchParams;
@@ -28,7 +28,8 @@ export default async function RunPage({
   const level = sp.level as CefrLevel | undefined;
   const skill = SLUG_TO_SKILL[sp.skill ?? ""];
 
-  if (!exam || !level || !LEVELS.includes(level) || !skill) {
+  // RR-450: the CCSE has no single-item practice (see /practice): its practice is the simulacro and the whole tests
+  if (!exam || exam.family === "CCSE" || !level || !LEVELS.includes(level) || !skill) {
     return (
       <div className="mx-auto max-w-2xl px-6 py-16 text-center">
         <p className="text-almi-text">That practice link is incomplete.</p>
@@ -39,8 +40,8 @@ export default async function RunPage({
     );
   }
 
-  const items = await pickItems({ level, skill, exam, limit: 1 });
-  const item = items[0];
+  // RR-450: the learner's own order through this cell, never the same oldest item for everyone
+  const item = await pickNextItem({ userId: user.id, level, skill, exam, after: sp.after ?? null });
 
   if (!item) {
     return (
@@ -69,7 +70,20 @@ export default async function RunPage({
           <FreeTimeBanner user={user} ai={skill === "EXPRESION_ORAL" ? "SPEAKING" : "WRITING"} />
         </div>
       )}
-      <Composer item={stripAnswers(item) as unknown as ComposerItem} examId={exam.id} />
+      <Composer key={item.id} item={stripAnswers(item) as unknown as ComposerItem} examId={exam.id} />
+      {/* RR-450: "Next item" moves on through the learner's own order (also before submitting: skipping is allowed) */}
+      <div className="mt-6 flex flex-wrap items-center gap-4 border-t border-almi-bg-peach pt-4">
+        <Link
+          href={`/practice/run?exam=${exam.id}&level=${level}&skill=${SKILL_SLUG[skill]}&after=${item.id}`}
+          data-testid="next-item"
+          className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral px-5 py-2 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10"
+        >
+          Next item →
+        </Link>
+        <Link href={`/practice?exam=${exam.id}&level=${level}`} className="text-sm font-semibold text-almi-coral-text hover:underline">
+          Choose another skill or level
+        </Link>
+      </div>
     </div>
   );
 }

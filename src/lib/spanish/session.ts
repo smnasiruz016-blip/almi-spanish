@@ -9,6 +9,7 @@ import type { CefrLevel, ExamFamily, SpanishItem, SpanishSkill } from "@prisma/c
 import type { Exam } from "./exams";
 import { CCSE_QUESTIONS, CCSE_MOCK_COMPOSITION } from "./engines/ccse";
 import { TEST_TOPIC } from "@/lib/rr425/format";
+import { learnerOrder, nextAfter, seenThisRound, sweepKey } from "./sweep";
 
 // exams.ts family ("DELE"|"SIELE"|"CCSE") already equals the prisma ExamFamily enum.
 export function toExamFamilyEnum(family: Exam["family"]): ExamFamily {
@@ -34,6 +35,29 @@ export async function pickItems(args: {
     orderBy: { createdAt: "asc" },
     take: args.limit ?? 8,
   });
+}
+
+// RR-450 · the item a learner is served on /practice/run: their own order through the cell (sweep.ts), skipping what they
+// answered this round; "Next item" passes the item on screen as `after`. The pool is pickItems' own query (shared + this
+// family, never a whole test), so every guard on that query still holds here.
+export async function pickNextItem(args: {
+  userId: string;
+  level: CefrLevel;
+  skill: SpanishSkill;
+  exam: Exam;
+  after?: string | null;
+}): Promise<SpanishItem | null> {
+  const pool = await pickItems({ level: args.level, skill: args.skill, exam: args.exam, limit: 100000 });
+  if (pool.length === 0) return null;
+  const ids = pool.map((it) => it.id);
+  const history = await prisma.spanishAttempt.findMany({
+    where: { userId: args.userId, level: args.level, skill: args.skill, status: "SCORED", itemId: { in: ids } },
+    orderBy: { submittedAt: "asc" },
+    select: { itemId: true },
+  });
+  const order = learnerOrder(ids, sweepKey(args.userId, toExamFamilyEnum(args.exam.family), args.level, args.skill));
+  const id = nextAfter(order, seenThisRound(ids, history.map((h) => h.itemId)), args.after ?? null);
+  return pool.find((it) => it.id === id) ?? null;
 }
 
 // Draw a 25-question CCSE mock weighted PER TAREA (the official ~60/40 blend),
