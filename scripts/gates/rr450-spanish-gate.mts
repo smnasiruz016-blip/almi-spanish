@@ -153,7 +153,7 @@ function check(w: World): [string, string][] {
 
   // ── W1 ─────────────────────────────────────────────────────────────────────────────────────────────────────────
   const comp = fl(F.composer);
-  if (!/const words = text\.trim\(\) \? text\.trim\(\)\.split\(\/\\s\+\/\)\.length : 0;/.test(comp)) bad.push(["W1", "the writing counter does not count words"]);
+  if (!/const words = packWords\(text\);/.test(comp)) bad.push(["W1", "the writing counter does not count words"]);
   if (!/\{words\} words\{p\.wordMin \? ` · target \$\{p\.wordMin\}–\$\{p\.wordMax \?\? p\.wordMin\} words`/.test(comp)) bad.push(["W1", "the counter and the target are not both labelled words"]);
   for (const i of w.items.filter((x) => x.skill === "EXPRESION_ESCRITA" && x.topicTag !== "rr425-test")) {
     const mn = Number(i.payload.wordMin), mx = Number(i.payload.wordMax ?? i.payload.wordMin);
@@ -188,7 +188,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "mobile-static": ["H1", (w) => sub(w, F.mob, "navFor(signedIn)", "SIGNED_OUT_NAV")],
   "cta-signed-in": ["H1", (w) => sub(w, F.desk, "signedIn ? null : (", "true ? (")],
   "me-leaks": ["H1", (w) => sub(w, F.me, "{ loggedIn: Boolean(user) }", "{ loggedIn: Boolean(user), email: user?.email }")],
-  "count-chars": ["W1", (w) => sub(w, F.composer, "const words = text.trim() ? text.trim().split(/\\s+/).length : 0;", "const words = text.trim().length;")],
+  "count-chars": ["W1", (w) => sub(w, F.composer, "const words = packWords(text);", "const words = text.trim().length;")],
   "target-no-unit": ["W1", (w) => sub(w, F.composer, "p.wordMax ?? p.wordMin} words`", "p.wordMax ?? p.wordMin}`")],
   "band-in-chars": ["W1", (w) => { const i = w.items.findIndex((x) => x.skill === "EXPRESION_ESCRITA"); w.items[i] = { ...w.items[i], payload: { ...w.items[i].payload, wordMin: 900, wordMax: 1400 } }; }],
   "vrai-faux": ["C1", (w) => sub(w, F.composer, "text: \"Verdadero\"", "text: \"Vrai\"")],
