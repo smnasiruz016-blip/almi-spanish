@@ -85,7 +85,7 @@ export function HeaderMobileMenu() {
                 {item.label}
               </Link>
             ))}
-            {signedIn ? null : (
+            {signedIn !== false ? null : (
               <Link
                 href={GET_STARTED_HREF}
                 onClick={() => setOpen(false)}
