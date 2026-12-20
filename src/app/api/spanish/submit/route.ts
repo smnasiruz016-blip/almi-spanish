@@ -13,6 +13,8 @@ import { markObjective, estimateSkill, toCefrSkill, type ObjectiveResponse } fro
 import { answerKey } from "@/lib/spanish/session";
 import { gradeProductive } from "@/lib/spanish/grader";
 import { isEsTest } from "@/lib/rr425/format";
+import { isMockTask } from "@/lib/rr481/topics";
+import { mockTaskPrompt } from "@/lib/rr481/task-view";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -69,9 +71,13 @@ export async function POST(req: Request): Promise<NextResponse> {
     );
     if (!gate.ok) return NextResponse.json(gate.body, { status: gate.status });
     const payload = item.payload as Record<string, unknown>;
-    const taskPrompt = [item.prompt, payload?.situation, payload?.instruction, payload?.taskPrompt]
-      .filter((x): x is string => typeof x === "string" && x.length > 0)
-      .join("\n");
+    // RR-481: a full-mock tarea gives the grader its whole task, with the option the learner chose
+    const option = typeof (body.response as { option?: unknown } | null)?.option === "string" ? String((body.response as { option: string }).option) : undefined;
+    const taskPrompt = isMockTask(payload)
+      ? mockTaskPrompt(payload, option)
+      : [item.prompt, payload?.situation, payload?.instruction, payload?.taskPrompt]
+          .filter((x): x is string => typeof x === "string" && x.length > 0)
+          .join("\n");
     let grade: Awaited<ReturnType<typeof gradeProductive>> & { latencyMs?: number };
     try {
       grade = (await gradeProductive({

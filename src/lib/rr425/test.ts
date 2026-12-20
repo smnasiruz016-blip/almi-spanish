@@ -5,11 +5,11 @@
  * its clip.
  */
 import { z } from "zod";
-import type { TestItem, TestKind, TestPayload, TestTeil } from "./content";
+import type { TestItem, TestKind, TestOption, TestPayload, TestTeil } from "./content";
 
 export const SCORE_LABEL = "AlmiSpanish practice estimate, not an official score";
 
-export type ClientItem = { id: string; kind: TestKind; stem: string; options?: { id: string; text: string }[]; text: number };
+export type ClientItem = { id: string; kind: TestKind; stem: string; options?: TestOption[]; text: number };
 export type ClientText = { id?: string; title: string; body?: string; audio?: true };
 export type ClientTeil = Omit<TestTeil, "texts" | "items"> & { texts: ClientText[]; items: ClientItem[] };
 export type ClientTest = { format: TestPayload["format"]; exam: string; module: TestPayload["module"]; test: number; teile: ClientTeil[] };
@@ -66,14 +66,16 @@ function display(t: TestTeil, i: TestItem, v: string): string {
   return ad ? `${v}) ${ad}` : v;
 }
 
-export type ReviewTeil = { n: number; head: string; rows: { id: string; stem: string; your: string; correct: string; ok: boolean; why: string }[] };
+export type ReviewTeil = { n: number; head: string; rows: { id: string; stem: string; your: string; correct: string; ok: boolean; why: string }[]; transcripts?: { title: string; body: string }[] };
 
-/** after submit only: per part, the learner's answer, the right answer and the why */
+/** after submit only: per part, the learner's answer, the right answer and the why; RR-481: and, for a listening part, the transcript
+ *  of each recording (never before submit) */
 export function reviewTest(p: TestPayload, response: unknown): { teile: ReviewTeil[]; correct: number; total: number } {
   const answers = ((response as { answers?: Record<string, unknown> } | null)?.answers ?? {}) as Record<string, unknown>;
   const teile = p.teile.map((t) => ({
     n: t.n,
     head: t.head,
+    ...(t.audio ? { transcripts: t.texts.map((x) => ({ title: x.title, body: x.body })) } : {}),
     rows: t.items.map((i) => {
       const v = typeof answers[i.id] === "string" ? String(answers[i.id]).trim() : "";
       return { id: i.id, stem: i.stem, your: display(t, i, v), correct: display(t, i, i.answer), ok: v === i.answer, why: i.why };

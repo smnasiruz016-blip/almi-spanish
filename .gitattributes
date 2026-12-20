@@ -1,4 +1,6 @@
 # RR-425: the shipped content inputs are byte copies of the factory files (md5 pinned in scripts/rr425/inputs.ts). No line-ending
 # conversion on any checkout (the owner block checks out on Windows, where core.autocrlf=true would change their bytes).
 src/content/rr425/** -text
+# RR-481: the 2026-12 mocks pack, a byte copy of the factory file (md5 pinned in src/lib/rr481/pack.ts)
+src/content/rr481/** -text
 public/audio/spanish/** -text binary

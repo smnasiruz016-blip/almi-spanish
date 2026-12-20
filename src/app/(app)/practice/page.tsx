@@ -33,9 +33,21 @@ export default async function PracticePage({
           Five whole tests each for the CCSE and DELE A1–C2 (reading and listening), every tarea in the official shape and time, plus
           writing and speaking tasks with model answers for every DELE level.
         </p>
-        <Link href="/practice/tests" className="mt-3 inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep">
-          Open the practice tests →
-        </Link>
+        <div className="mt-3 flex flex-wrap gap-3">
+          <Link href="/practice/tests" className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            Open the practice tests →
+          </Link>
+          {/* RR-481: full timed mocks (all four pruebas, APTO estimate) and the speaking simulator */}
+          <Link href="/practice/mocks" className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+            Full mock exams
+          </Link>
+          <Link href="/practice/speaking" className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+            Speaking simulator
+          </Link>
+          <Link href="/exam-dates" className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-ink/15 px-6 py-2.5 text-sm font-semibold text-almi-ink">
+            2027 exam dates
+          </Link>
+        </div>
       </section>
 
       {/* Step 1 — exam */}

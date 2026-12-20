@@ -2,12 +2,12 @@
   "name": "almi-spanish",
   "version": "0.1.0",
   "private": true,
-  "description": "AlmiSpanish — AI-powered Spanish exam practice in the AlmiWorld family. DELE, SIELE and CCSE across four skills and six CEFR levels (A1–C2), with three honest scoring engines — DELE's APTO/NO APTO per-group floor, SIELE's 0–1000 placement, CCSE's 15/25 civic pass — each on its own real scale, mapped to CEFR. Separate product (almispanish.almiworld.com). Original, pan-Hispanic content — never copied from the test-makers. Practice estimates only; confirm with the official body.",
+  "description": "AlmiSpanish — AI-powered Spanish exam practice in the AlmiWorld family. DELE (A1–C2, four skills) and CCSE practice, with honest scoring on each exam's own scale — DELE's APTO/NO APTO per-group floor, CCSE's 15/25 civic pass. No SIELE practice (information only). Separate product (almispanish.almiworld.com). Original content — never copied from the test-makers. Practice estimates only; confirm with the official body.",
   "scripts": {
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
     "gate:offer": "node scripts/gates/offer-48h.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/gates/offer-48h.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && tsx scripts/gates/rr450-spanish-gate.mts && tsx scripts/gates/rr456-word-rule.mts && prisma generate && next build",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/gates/offer-48h.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && tsx scripts/gates/rr450-spanish-gate.mts && tsx scripts/gates/rr456-word-rule.mts && tsx scripts/gates/rr481-spanish-gate.mts && prisma generate && next build",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx --env-file-if-exists=.env scripts/seed/a1.ts",
@@ -24,6 +24,8 @@
     "validate:seed": "tsx scripts/validate-seed.ts",
     "gate:rr425": "tsx scripts/rr425/rr425-gate.mts",
     "gate:rr425:proof": "tsx scripts/rr425/rr425.test.mts",
+    "gate:rr481": "tsx scripts/gates/rr481-spanish-gate.mts",
+    "gate:rr481:proof": "tsx scripts/gates/rr481-spanish-gate.mts --red=all",
     "rr425:sabotage": "tsx scripts/rr425/sabotage-rr425.mts",
     "rr425:local-pg": "tsx scripts/rr425/rr425-local-pg.test.ts",
     "rr425:apply": "tsx scripts/rr425/apply-rr425.ts"

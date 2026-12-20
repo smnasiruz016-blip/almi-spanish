@@ -30,6 +30,7 @@ export default async function sitemap({
   return [
     entry("", 1),
     entry("/which-spanish-test", 0.7),
+    entry("/exam-dates", 0.7),
     entry("/study-in-spain", 0.8),
     entry("/universities", 0.7),
     entry("/programs", 0.7),

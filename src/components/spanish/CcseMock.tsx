@@ -19,7 +19,34 @@ type MockResult = {
   correct: number;
   total: number;
   perTarea: Record<string, { correct: number; total: number }>;
+  /** RR-481: each right answer and its explanation, after submit only */
+  review?: { id: string; ok: boolean; correct: string; explanation: string }[];
 };
+
+/** RR-481 gap 6: the question read aloud (pre-rendered es-ES voice, served only when its listen check passed) */
+function ReadAloud({ id }: { id: string }) {
+  const [state, setState] = useState<"idle" | "playing" | "none">("idle");
+  return (
+    <button
+      type="button"
+      disabled={state === "playing"}
+      onClick={async () => {
+        try {
+          setState("playing");
+          const a = new Audio(`/api/spanish/audio/${id}?read=1`);
+          a.onended = () => setState("idle");
+          await a.play();
+        } catch {
+          setState("none");
+        }
+      }}
+      className="mt-2 inline-flex min-h-[36px] items-center rounded-full border border-almi-ink/15 px-3 text-xs font-semibold text-almi-ink disabled:opacity-60"
+      aria-label="Leer la pregunta en voz alta"
+    >
+      {state === "none" ? "Audio no disponible" : state === "playing" ? "Leyendo…" : "▶ Leer en voz alta"}
+    </button>
+  );
+}
 
 const TAREA_LABEL: Record<number, string> = {
   1: "Gobierno, legislación y participación",
@@ -107,6 +134,25 @@ export function CcseMock({ questions }: { questions: MockQuestion[] }) {
           ))}
         </div>
 
+        {result.review && result.review.length > 0 && (
+          <>
+            <h3 className="mt-6 font-display text-lg font-semibold text-almi-ink">Respuestas</h3>
+            <ol className="mt-2 space-y-2" data-testid="ccse-review">
+              {questions.map((q, i) => {
+                const rv = result.review!.find((x) => x.id === q.id);
+                if (!rv) return null;
+                return (
+                  <li key={q.id} className={`rounded-xl border px-4 py-3 text-sm ${rv.ok ? "border-emerald-300 bg-emerald-50" : "border-almi-coral/40 bg-almi-paper"}`}>
+                    <p className="font-medium text-almi-ink">{i + 1}. {q.stem}</p>
+                    <p className="mt-1 text-almi-text">{rv.ok ? "✓" : "✗"} Respuesta correcta: <strong>{rv.correct}</strong></p>
+                    {rv.explanation && <p className="mt-1 text-xs text-almi-text-muted" lang="en">{rv.explanation}</p>}
+                  </li>
+                );
+              })}
+            </ol>
+          </>
+        )}
+
         <p className="mt-5 text-xs text-almi-text-muted">{r.sourceNote}</p>
         <p className="mt-1 text-xs text-almi-text-muted">{r.pairingNote}</p>
         <p className="mt-1 text-xs text-almi-text-muted">{r.confirm}</p>
@@ -140,7 +186,8 @@ export function CcseMock({ questions }: { questions: MockQuestion[] }) {
 
       <h1 className="mt-4 font-display text-2xl font-bold text-almi-ink">Simulacro CCSE</h1>
       <p className="mt-2 text-sm text-almi-text-muted">
-        25 preguntas originales sobre el temario CCSE 2026, repartidas por tarea. Elige una respuesta en cada
+        25 preguntas originales de práctica (no son preguntas oficiales) sobre el temario del CCSE, repartidas por tarea. Cada
+        pregunta se puede escuchar en voz alta. Elige una respuesta en cada
         pregunta. Apruebas con 15/25. No es el examen oficial: es una estimación de práctica.
       </p>
 
@@ -150,6 +197,7 @@ export function CcseMock({ questions }: { questions: MockQuestion[] }) {
             <legend className="px-1 text-sm font-medium text-almi-ink">
               {i + 1}. {q.stem}
             </legend>
+            <ReadAloud id={q.id} />
             <div className="mt-2 space-y-1.5">
               {q.options.map((o) => (
                 <label key={o.id} className="flex items-center gap-2 text-sm text-almi-text">
