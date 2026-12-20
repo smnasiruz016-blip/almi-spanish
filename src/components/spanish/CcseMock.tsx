@@ -185,6 +185,10 @@ export function CcseMock({ questions }: { questions: MockQuestion[] }) {
       </div>
 
       <h1 className="mt-4 font-display text-2xl font-bold text-almi-ink">Simulacro CCSE</h1>
+      {/* RR-481b: on only after the CCSE 2027 check passed (gates rr481 U1 + rr481b U2: no open wrong, outdated or copy-risk item) */}
+      <p className="mt-1 text-xs font-semibold text-almi-coral-text">
+        Updated for the 2027 manual: every question checked against the Instituto Cervantes CCSE 2027 manual (December 2026).
+      </p>
       <p className="mt-2 text-sm text-almi-text-muted">
         25 preguntas originales de práctica (no son preguntas oficiales) sobre el temario del CCSE, repartidas por tarea. Cada
         pregunta se puede escuchar en voz alta. Elige una respuesta en cada

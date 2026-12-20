@@ -286,7 +286,8 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "siele-claim": ["S1", (w) => sub(w, F.pkg, "DELE (A1–C2, four skills) and CCSE practice", "DELE, SIELE and CCSE practice")],
   "retired-link": ["L1", (w) => sub(w, "src/app/exam-dates/page.tsx", "href={OFFICIAL_LINKS.dele}", `href="https://examenes.cervantes.es/es/dele/fechas"`)],
   "unchecked-link": ["L1", (w) => sub(w, "src/app/exam-dates/page.tsx", "href={OFFICIAL_LINKS.ccse}", `href="https://cervantes.org/es/examenes/ccse-fechas-2027"`)],
-  "early-label": ["U1", (w) => sub(w, "src/components/spanish/CcseMock.tsx", "Simulacro CCSE</h1>", "Simulacro CCSE · Updated for the 2027 manual</h1>")],
+  // RR-481b: the label is on now (the check passed); the fault re-opens the check while the label stays
+  "early-label": ["U1", (w) => sub(w, F.check, "OPEN WRONG/OUTDATED: 0", "OPEN WRONG/OUTDATED: 5")],
   "prep-wrong": ["V1", (w) => { w.prep.C2 = 20; }],
   "one-group-carries": ["V1", (w) => { const real = w.verdict; w.verdict = (s) => { const v = real(s); const total = (v.groups[0].points ?? 0) + (v.groups[1].points ?? 0); return v.verdict === "Not complete" ? v : { ...v, verdict: total >= 60 ? "APTO (estimate)" : "NO APTO (estimate)" }; }; }],
   "old-home-groups": ["V1", (w) => sub(w, F.home, `channel: "Lectura + escritas"`, `channel: "Comprensión"`)],

@@ -1,0 +1,248 @@
+{
+ "note": "RR-481b (20 Dec 2026, owner GREEN): the corrected text of live CCSE questions. 2 WRONG + 3 OUTDATED (fact checked against an official source, URL + date in 'source'), 35 COPY-RISK (same fact, same key meaning, rewritten in original wording and checked by script against every question of the Instituto Cervantes CCSE 2027 manual) and 2 DATE-SENSITIVE (made time-proof). 'where' = row id + '#' + question id. Bank rows: options keep their ids; 'title'/'passage'/'timeSensitive' when given replace the row's. Whole-test rows (rr425-ccse-*): applied over the pinned factory file by src/lib/rr425/content.ts.",
+ "checkedOn": "2026-12-20",
+ "items": [
+  {
+   "where": "cmr2lbntl003hqoasjfcvj848#q1", "verdict": "WRONG",
+   "title": "CCSE — Sede de las instituciones vascas",
+   "stem": "El Estatuto vasco no fija una capital. ¿En qué ciudad se reúnen el Parlamento y el Gobierno Vasco?",
+   "options": [{"id": "a", "text": "Bilbao"}, {"id": "b", "text": "Vitoria-Gasteiz"}, {"id": "c", "text": "San Sebastián"}], "answer": "b",
+   "source": "Decreto Legislativo 6/2023 (texto refundido de la Ley de Sede de las Instituciones de la CAPV; replaces Ley 1/1980): Vitoria-Gasteiz is the seat of Parliament and Government; no capital is declared. https://www.boe.es/buscar/pdf/2023/BOE-A-2023-23221-consolidado.pdf (BOE 16 Nov 2023), read 2026-12-20; CCSE 2027 manual Tabla 4 note 4 ('No declarada')."
+  },
+  {
+   "where": "cmr2lbre7003lqoaswecmezn3#q1", "verdict": "WRONG",
+   "title": "CCSE — Sede de las instituciones de Castilla y León",
+   "stem": "Castilla y León no tiene capital oficial, pero una ley fija dónde están sus Cortes y su Junta. ¿En qué ciudad?",
+   "options": [{"id": "a", "text": "Valladolid"}, {"id": "b", "text": "Salamanca"}, {"id": "c", "text": "Burgos"}], "answer": "a",
+   "source": "Ley 13/1987, de 29 de diciembre, de Castilla y León (sede de las instituciones de autogobierno en Valladolid), https://www.boe.es/buscar/act.php?id=BOE-A-1988-3241, read 2026-12-20; CCSE 2027 manual Tabla 4 note 3 ('No hay capital oficial')."
+  },
+  {
+   "where": "cmr2laoz5002kqoasl1v71rf4#q1", "verdict": "OUTDATED",
+   "stem": "¿Qué dice hoy la ley española sobre la pena de muerte?",
+   "options": [{"id": "a", "text": "Está abolida en todos los casos, también en tiempo de guerra"}, {"id": "b", "text": "Se aplica a los delitos más graves"}, {"id": "c", "text": "La deciden los tribunales de cada comunidad autónoma"}], "answer": "a",
+   "source": "Ley Orgánica 11/1995, de 27 de noviembre, de abolición de la pena de muerte en tiempo de guerra, art. 1 ('Queda abolida la pena de muerte establecida para tiempo de guerra'), https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714, read 2026-12-20."
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#t2-2", "verdict": "OUTDATED",
+   "stem": "Hoy en España no existe la pena de muerte, ni siquiera en las leyes militares para tiempo de guerra.",
+   "options": [{"id": "a", "text": "Verdadero"}, {"id": "b", "text": "Falso"}], "answer": "a",
+   "why": "La Constitución (art. 15) suprime la pena de muerte y la Ley Orgánica 11/1995 la abolió también en tiempo de guerra.",
+   "source": "Ley Orgánica 11/1995, art. 1, https://www.boe.es/buscar/act.php?id=BOE-A-1995-25714, read 2026-12-20."
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#t5-2", "verdict": "OUTDATED",
+   "stem": "Desde 2021, el Registro Civil ya no hace libros de familia nuevos. ¿Qué tiene ahora cada persona en el Registro Civil?",
+   "options": [{"id": "a", "text": "Un registro individual electrónico."}, {"id": "b", "text": "Una tarjeta del padrón municipal."}, {"id": "c", "text": "Un certificado de la Seguridad Social."}], "answer": "a",
+   "why": "La Ley 20/2011 del Registro Civil, en vigor desde el 30 de abril de 2021, da a cada persona un registro individual electrónico y suprime el libro de familia; los libros que ya existen conservan sus efectos durante la transición.",
+   "source": "Ley 20/2011, de 21 de julio, del Registro Civil, art. 5.1 ('Cada persona tendrá un registro individual') and preámbulo (the Libro de Familia is suppressed), in force 30/04/2021, https://www.boe.es/buscar/act.php?id=BOE-A-2011-12628 (consolidated 03/01/2025), read 2026-12-20."
+  },
+  {
+   "where": "cmr17n23w001iqoww1hfmsp0m#q1", "verdict": "COPY-RISK",
+   "stem": "Los españoles votaron en referéndum la Constitución que sigue en vigor. ¿En qué año fue?",
+   "options": [{"id": "a", "text": "1975"}, {"id": "b", "text": "1978"}, {"id": "c", "text": "1981"}], "answer": "b"
+  },
+  {
+   "where": "cmr17n23w001iqoww1hfmsp0m#q3", "verdict": "COPY-RISK",
+   "stem": "Según la Constitución, ¿qué cargo ocupa el Rey dentro del Estado?",
+   "options": [{"id": "a", "text": "Es el presidente del Gobierno"}, {"id": "b", "text": "Es el jefe del Estado"}, {"id": "c", "text": "Es el presidente del Congreso"}], "answer": "b"
+  },
+  {
+   "where": "cmr17n2zk001jqowwrt3luay5#q2", "verdict": "COPY-RISK",
+   "stem": "¿Quién da su confianza al candidato a presidente del Gobierno en la votación de investidura?",
+   "options": [{"id": "a", "text": "El Congreso de los Diputados"}, {"id": "b", "text": "El Rey, sin ninguna votación"}, {"id": "c", "text": "El Defensor del Pueblo"}], "answer": "a"
+  },
+  {
+   "where": "cmr17n2zk001jqowwrt3luay5#q3", "verdict": "COPY-RISK",
+   "stem": "Sin contar Ceuta y Melilla, ¿en cuántas comunidades autónomas se divide el territorio español?",
+   "options": [{"id": "a", "text": "17"}, {"id": "b", "text": "13"}, {"id": "c", "text": "22"}], "answer": "a"
+  },
+  {
+   "where": "cmr2l8g290001qoas0dcaebe7#q1", "verdict": "COPY-RISK",
+   "stem": "La Jefatura del Estado español corresponde, según la Constitución, a…",
+   "options": [{"id": "a", "text": "quien gane las elecciones generales"}, {"id": "b", "text": "el Rey"}, {"id": "c", "text": "la presidencia del Congreso"}], "answer": "b"
+  },
+  {
+   "where": "cmr2l8gxn0002qoasf0xk1cp4#q1", "verdict": "COPY-RISK",
+   "stem": "¿Qué rey ocupa el trono de España desde 2014?",
+   "options": [{"id": "a", "text": "Carlos III"}, {"id": "b", "text": "Felipe VI"}, {"id": "c", "text": "Fernando VII"}], "answer": "b"
+  },
+  {
+   "where": "cmr2l9dr10013qoass5c6vztm#q1", "verdict": "COPY-RISK",
+   "stem": "El Gobierno prepara los Presupuestos Generales del Estado, pero ¿qué órgano los debate y les da su aprobación?",
+   "options": [{"id": "a", "text": "Las Cortes Generales"}, {"id": "b", "text": "El Banco de España"}, {"id": "c", "text": "La Audiencia Nacional"}], "answer": "a"
+  },
+  {
+   "where": "cmr2l9wm5001oqoasgewhp489#q1", "verdict": "COPY-RISK",
+   "stem": "La Constitución actual entró en vigor un 29 de diciembre. ¿De qué año?",
+   "options": [{"id": "a", "text": "1975"}, {"id": "b", "text": "1978"}, {"id": "c", "text": "1982"}], "answer": "b"
+  },
+  {
+   "where": "cmr2la8an0021qoas0r6yl15m#q1", "verdict": "COPY-RISK",
+   "stem": "Un joven español podrá votar por primera vez cuando cumpla…",
+   "options": [{"id": "a", "text": "17 años"}, {"id": "b", "text": "18 años"}, {"id": "c", "text": "30 años"}], "answer": "b"
+  },
+  {
+   "where": "cmr2laco20026qoasuhjlzshj#q1", "verdict": "COPY-RISK",
+   "stem": "En las elecciones europeas, los votantes españoles eligen…",
+   "options": [{"id": "a", "text": "a miembros del Parlamento Europeo"}, {"id": "b", "text": "a los alcaldes"}, {"id": "c", "text": "a los senadores"}], "answer": "a"
+  },
+  {
+   "where": "cmr2lbikd003bqoas09bqmyze#q1", "verdict": "COPY-RISK",
+   "stem": "Además de Ceuta y Melilla, el mapa autonómico de España tiene un número fijo de comunidades. ¿Cuántas?",
+   "options": [{"id": "a", "text": "15 comunidades autónomas"}, {"id": "b", "text": "17 comunidades autónomas"}, {"id": "c", "text": "19 comunidades autónomas"}], "answer": "b"
+  },
+  {
+   "where": "cmr2lbkbi003dqoasi3mo503a#q1", "verdict": "COPY-RISK",
+   "stem": "El Parlamento de Andalucía y la Junta tienen su sede en la capital andaluza. ¿Qué ciudad es?",
+   "options": [{"id": "a", "text": "Almería"}, {"id": "b", "text": "Sevilla"}, {"id": "c", "text": "Granada"}], "answer": "b"
+  },
+  {
+   "where": "cmr2lboox003iqoaso60etbij#q1", "verdict": "COPY-RISK",
+   "stem": "¿Qué ciudad mediterránea es la capital de la Comunitat Valenciana y la sede de la Generalitat?",
+   "options": [{"id": "a", "text": "Elche"}, {"id": "b", "text": "Murcia"}, {"id": "c", "text": "Valencia"}], "answer": "c"
+  },
+  {
+   "where": "cmr2lbu0g003oqoas8h99r73t#q1", "verdict": "COPY-RISK",
+   "stem": "Las instituciones de Extremadura están en una ciudad famosa por su teatro romano. ¿Cuál?",
+   "options": [{"id": "a", "text": "Plasencia"}, {"id": "b", "text": "Mérida"}, {"id": "c", "text": "Trujillo"}], "answer": "b"
+  },
+  {
+   "where": "cmr2ldl3e005nqoaszduwby7s#q1", "verdict": "COPY-RISK",
+   "stem": "Las constituciones de 1812 y de 1931 ya no rigen. ¿De qué año es la Constitución que está en vigor?",
+   "options": [{"id": "a", "text": "1978"}, {"id": "b", "text": "1876"}, {"id": "c", "text": "1869"}], "answer": "a"
+  },
+  {
+   "where": "cmr2le00d0064qoas2maytlo6#q1", "verdict": "COPY-RISK",
+   "stem": "El cuadro de Picasso sobre el bombardeo de Guernica se puede ver en Madrid. ¿En qué museo?",
+   "options": [{"id": "a", "text": "En el Museo Reina Sofía"}, {"id": "b", "text": "En el Museo Sorolla"}, {"id": "c", "text": "En el Museo Lázaro Galdiano"}], "answer": "a"
+  },
+  {
+   "where": "cmr2le2pk0067qoasyhjw8ui3#q1", "verdict": "COPY-RISK",
+   "stem": "El edificio de titanio de Frank Gehry que alberga el Museo Guggenheim está en…",
+   "options": [{"id": "a", "text": "Bilbao"}, {"id": "b", "text": "Zaragoza"}, {"id": "c", "text": "Salamanca"}], "answer": "a"
+  },
+  {
+   "where": "cmr2le4g70069qoasi8lwgctr#q1", "verdict": "COPY-RISK",
+   "stem": "Los palacios nazaríes de la Alhambra son la visita más famosa de una ciudad andaluza. ¿Cuál?",
+   "options": [{"id": "a", "text": "Granada"}, {"id": "b", "text": "Cádiz"}, {"id": "c", "text": "Huelva"}], "answer": "a"
+  },
+  {
+   "where": "cmr2lffz8007qqoasey1zwwj3#q1", "verdict": "COPY-RISK",
+   "stem": "¿En qué fecha celebra España su Fiesta Nacional, con un desfile militar en Madrid?",
+   "options": [{"id": "a", "text": "El 12 de octubre"}, {"id": "b", "text": "El 2 de mayo"}, {"id": "c", "text": "El 25 de julio"}], "answer": "a"
+  },
+  {
+   "where": "cmr2lfn8u007yqoas5n042yyr#q1", "verdict": "COPY-RISK",
+   "stem": "En una autovía, si ninguna señal indica otra cosa, un turismo puede circular como máximo a…",
+   "options": [{"id": "a", "text": "100 km/h"}, {"id": "b", "text": "120 km/h"}, {"id": "c", "text": "140 km/h"}], "answer": "b"
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#t1-5", "verdict": "COPY-RISK",
+   "stem": "Según el artículo 56 de la Constitución, ¿quién es el jefe del Estado español?",
+   "options": [{"id": "a", "text": "La presidencia del Congreso."}, {"id": "b", "text": "La presidencia del Tribunal Supremo."}, {"id": "c", "text": "El Rey."}], "answer": "c",
+   "why": "Artículo 56: el Rey es el jefe del Estado."
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#t1-6", "verdict": "COPY-RISK",
+   "stem": "En la votación de investidura, ¿qué cámara da su confianza al candidato a presidente del Gobierno?",
+   "options": [{"id": "a", "text": "El Consejo de Ministros."}, {"id": "b", "text": "El Congreso de los Diputados."}, {"id": "c", "text": "Los parlamentos autonómicos."}], "answer": "b",
+   "why": "Artículo 99: el candidato necesita la confianza del Congreso de los Diputados."
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#t3-1", "verdict": "COPY-RISK",
+   "stem": "España tiene dos ciudades autónomas, Ceuta y Melilla. ¿Y cuántas comunidades autónomas tiene?",
+   "options": [{"id": "a", "text": "Cincuenta."}, {"id": "b", "text": "Doce."}, {"id": "c", "text": "Diecisiete."}], "answer": "c",
+   "why": "España tiene 17 comunidades autónomas y 2 ciudades autónomas (Ceuta y Melilla)."
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#t5-1", "verdict": "COPY-RISK",
+   "stem": "Si hay un incendio o un accidente grave, ¿a qué número gratuito de emergencias se llama?",
+   "options": [{"id": "a", "text": "Al 112."}, {"id": "b", "text": "Al 911."}, {"id": "c", "text": "Al 999."}], "answer": "a",
+   "why": "El 112 es el número de emergencias en España y en toda la Unión Europea."
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#t1-2", "verdict": "COPY-RISK",
+   "stem": "Las leyes del Estado y sus cuentas anuales necesitan la aprobación de…",
+   "options": [{"id": "a", "text": "las Cortes Generales."}, {"id": "b", "text": "el Defensor del Pueblo."}, {"id": "c", "text": "el Banco de España."}], "answer": "a",
+   "why": "Artículo 66.2: las Cortes ejercen la potestad legislativa y aprueban los Presupuestos."
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#t3-2", "verdict": "COPY-RISK",
+   "stem": "Mallorca, Menorca, Ibiza y Formentera están rodeadas por…",
+   "options": [{"id": "a", "text": "el mar Mediterráneo."}, {"id": "b", "text": "el océano Índico."}, {"id": "c", "text": "el mar del Norte."}], "answer": "a",
+   "why": "Las Baleares (Mallorca, Menorca, Ibiza, Formentera) están en el Mediterráneo; las Canarias, en el Atlántico."
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#t5-3", "verdict": "COPY-RISK",
+   "stem": "Para pedir cita con tu médico de cabecera en la sanidad pública, normalmente necesitas…",
+   "options": [{"id": "a", "text": "el permiso de conducir."}, {"id": "b", "text": "la tarjeta sanitaria."}, {"id": "c", "text": "el carné de la biblioteca."}], "answer": "b",
+   "why": "La tarjeta sanitaria individual da acceso al sistema público de salud."
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#t1-2", "verdict": "COPY-RISK",
+   "stem": "¿A quién atribuye la Constitución el mando supremo de los ejércitos españoles?",
+   "options": [{"id": "a", "text": "A la presidencia del Senado."}, {"id": "b", "text": "Al ministro del Interior."}, {"id": "c", "text": "Al Rey."}], "answer": "c",
+   "why": "Artículo 62.h: corresponde al Rey el mando supremo de las Fuerzas Armadas."
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#t1-5", "verdict": "COPY-RISK",
+   "stem": "¿Qué órgano dirige la política del país, dentro y fuera de España?",
+   "options": [{"id": "a", "text": "El Consejo General del Poder Judicial."}, {"id": "b", "text": "El Senado."}, {"id": "c", "text": "El Gobierno."}], "answer": "c",
+   "why": "Artículo 97: el Gobierno dirige la política interior y exterior."
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#t1-7", "verdict": "COPY-RISK",
+   "stem": "¿Qué cámara de las Cortes Generales tiene como función propia representar a los territorios?",
+   "options": [{"id": "a", "text": "El Congreso."}, {"id": "b", "text": "El Senado."}, {"id": "c", "text": "Las dos por igual."}], "answer": "b",
+   "why": "Artículo 69.1: el Senado es la Cámara de representación territorial."
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#t4-2", "verdict": "COPY-RISK",
+   "stem": "¿Qué museo madrileño conserva el «Guernica», pintado por Picasso en 1937?",
+   "options": [{"id": "a", "text": "El Museo Sorolla."}, {"id": "b", "text": "El Museo Arqueológico Nacional."}, {"id": "c", "text": "El Museo Reina Sofía."}], "answer": "c",
+   "why": "El «Guernica» está en el Museo Nacional Centro de Arte Reina Sofía, en Madrid."
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#t1-9", "verdict": "COPY-RISK",
+   "stem": "La ley electoral fija el número de escaños del Congreso de los Diputados. ¿Cuántos son?",
+   "options": [{"id": "a", "text": "250."}, {"id": "b", "text": "266."}, {"id": "c", "text": "350."}], "answer": "c",
+   "why": "La Constitución fija entre 300 y 400; la ley electoral establece 350."
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#t1-10", "verdict": "COPY-RISK",
+   "stem": "¿Qué institución gobierna y administra cada municipio?",
+   "options": [{"id": "a", "text": "El ayuntamiento."}, {"id": "b", "text": "La oficina de Correos."}, {"id": "c", "text": "El Tribunal Superior de Justicia."}], "answer": "a",
+   "why": "El ayuntamiento gobierna el municipio; la diputación, la provincia; el cabildo, cada isla canaria."
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#t3-1", "verdict": "COPY-RISK",
+   "stem": "Madrid, Sevilla o Lugo son ejemplos de provincias. ¿Cuántas provincias tiene España en total?",
+   "options": [{"id": "a", "text": "Diecisiete."}, {"id": "b", "text": "Cincuenta."}, {"id": "c", "text": "Cuarenta y dos."}], "answer": "b",
+   "why": "España tiene 50 provincias."
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#t5-5", "verdict": "COPY-RISK",
+   "stem": "Un ciudadano español puede votar en las elecciones generales desde que cumple…",
+   "options": [{"id": "a", "text": "30 años."}, {"id": "b", "text": "17 años."}, {"id": "c", "text": "18 años."}], "answer": "c",
+   "why": "Se vota a partir de la mayoría de edad, 18 años."
+  },
+  {
+   "where": "cmr2l8rn8000eqoas3000kp7x#q1", "verdict": "DATE-SENSITIVE",
+   "title": "CCSE — presidente del Gobierno desde 2018",
+   "passage": "En 2018 una moción de censura cambió al presidente del Gobierno.",
+   "timeSensitive": false,
+   "stem": "¿Quién llegó a la presidencia del Gobierno en 2018, después de una moción de censura?",
+   "options": [{"id": "a", "text": "Pedro Sánchez"}, {"id": "b", "text": "Mariano Rajoy"}, {"id": "c", "text": "Felipe González"}], "answer": "a",
+   "source": "Real Decreto 806/2026, de 5 de octubre, de disolución del Congreso y del Senado y de convocatoria de elecciones (general election 29 Nov 2026; new Cortes meet 23 Dec 2026), https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742 (BOE 6 Oct 2026), read 2026-12-20. A new investiture follows, so 'who is the prime minister now' can change during the 2027 sessions; the question now asks a fixed fact (2018 motion of censure)."
+  },
+  {
+   "where": "cmr2l8w0v000jqoasnlybwmxn#q1", "verdict": "DATE-SENSITIVE",
+   "title": "CCSE — día del Consejo de Ministros (legislatura 2023-2026)",
+   "passage": "El día de reunión del Consejo de Ministros no lo fija la ley: lo decide cada Gobierno.",
+   "timeSensitive": false,
+   "stem": "En la legislatura que empezó en 2023, ¿qué día de la semana se reunía normalmente el Consejo de Ministros?",
+   "options": [{"id": "a", "text": "Los martes"}, {"id": "b", "text": "Los domingos"}, {"id": "c", "text": "Los sábados"}], "answer": "a",
+   "source": "La Moncloa, referencias del Consejo de Ministros: dated pages 20251223, 20260127, 20260203, 20260210, 20260217, 20260310, 20260421, 20260721, 20261117, 20261124 (all Tuesdays), e.g. https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261124-referencia-rueda-de-consejo-ministros.aspx, found 2026-12-20 (the site does not answer from this network; dates read from the page addresses). Real Decreto 806/2026 (BOE-A-2026-20742): a new Government forms after 23 Dec 2026 and may choose another day."
+  }
+ ]
+}

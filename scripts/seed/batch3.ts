@@ -96,19 +96,19 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Quién es el Jefe del Estado en España?",
+          "stem": "La Jefatura del Estado español corresponde, según la Constitución, a…",
           "options": [
             {
               "id": "a",
-              "text": "El presidente del Gobierno"
+              "text": "quien gane las elecciones generales"
             },
             {
               "id": "b",
-              "text": "El Rey"
+              "text": "el Rey"
             },
             {
               "id": "c",
-              "text": "El presidente del Congreso"
+              "text": "la presidencia del Congreso"
             }
           ],
           "answer": "b"
@@ -141,11 +141,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cómo se llama el Rey de España en la actualidad?",
+          "stem": "¿Qué rey ocupa el trono de España desde 2014?",
           "options": [
             {
               "id": "a",
-              "text": "Juan Carlos I"
+              "text": "Carlos III"
             },
             {
               "id": "b",
@@ -153,7 +153,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "c",
-              "text": "Alfonso XIII"
+              "text": "Fernando VII"
             }
           ],
           "answer": "b"
@@ -657,7 +657,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — presidente del Gobierno actual",
+    "title": "CCSE — presidente del Gobierno desde 2018",
     "prompt": "Conocimientos constitucionales de España. Elige la respuesta correcta.",
     "difficulty": "FOUNDATION",
     "topicTag": "ccse-presidente-gobierno-actual",
@@ -666,18 +666,18 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
       "tarea": 1,
       "referenceYear": 2026,
       "sourceRef": "lamoncloa.gob.es",
-      "timeSensitive": true,
+      "timeSensitive": false,
       "passages": [
         {
           "id": "p1",
-          "body": "El presidente del Gobierno dirige la acción del ejecutivo en la actualidad."
+          "body": "En 2018 una moción de censura cambió al presidente del Gobierno."
         }
       ],
       "questions": [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Quién es el presidente del Gobierno de España en la actualidad?",
+          "stem": "¿Quién llegó a la presidencia del Gobierno en 2018, después de una moción de censura?",
           "options": [
             {
               "id": "a",
@@ -689,7 +689,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "c",
-              "text": "José Luis Rodríguez Zapatero"
+              "text": "Felipe González"
             }
           ],
           "answer": "a"
@@ -882,7 +882,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — día habitual del Consejo de Ministros",
+    "title": "CCSE — día del Consejo de Ministros (legislatura 2023-2026)",
     "prompt": "Conocimientos constitucionales de España. Elige la respuesta correcta.",
     "difficulty": "STRETCH",
     "topicTag": "ccse-consejo-ministros-martes",
@@ -895,14 +895,14 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
       "passages": [
         {
           "id": "p1",
-          "body": "El Consejo de Ministros suele reunirse un día concreto de la semana."
+          "body": "El día de reunión del Consejo de Ministros no lo fija la ley: lo decide cada Gobierno."
         }
       ],
       "questions": [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Qué día de la semana se reúne habitualmente el Consejo de Ministros?",
+          "stem": "En la legislatura que empezó en 2023, ¿qué día de la semana se reunía normalmente el Consejo de Ministros?",
           "options": [
             {
               "id": "a",
@@ -1790,7 +1790,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Quién examina, enmienda y aprueba los Presupuestos Generales del Estado?",
+          "stem": "El Gobierno prepara los Presupuestos Generales del Estado, pero ¿qué órgano los debate y les da su aprobación?",
           "options": [
             {
               "id": "a",
@@ -1798,7 +1798,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "b",
-              "text": "El Consejo General del Poder Judicial"
+              "text": "El Banco de España"
             },
             {
               "id": "c",
@@ -2719,7 +2719,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué año se aprobó la Constitución Española vigente?",
+          "stem": "La Constitución actual entró en vigor un 29 de diciembre. ¿De qué año?",
           "options": [
             {
               "id": "a",
@@ -3304,19 +3304,19 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿A partir de qué edad se puede votar en España?",
+          "stem": "Un joven español podrá votar por primera vez cuando cumpla…",
           "options": [
             {
               "id": "a",
-              "text": "A los 16 años"
+              "text": "17 años"
             },
             {
               "id": "b",
-              "text": "A los 18 años"
+              "text": "18 años"
             },
             {
               "id": "c",
-              "text": "A los 21 años"
+              "text": "30 años"
             }
           ],
           "answer": "b"
@@ -3529,19 +3529,19 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿A quiénes se elige en las elecciones europeas?",
+          "stem": "En las elecciones europeas, los votantes españoles eligen…",
           "options": [
             {
               "id": "a",
-              "text": "A los diputados del Parlamento Europeo"
+              "text": "a miembros del Parlamento Europeo"
             },
             {
               "id": "b",
-              "text": "A los concejales de los municipios"
+              "text": "a los alcaldes"
             },
             {
               "id": "c",
-              "text": "A los senadores españoles"
+              "text": "a los senadores"
             }
           ],
           "answer": "a"
@@ -4143,11 +4143,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Qué establece la Constitución española sobre la pena de muerte?",
+          "stem": "¿Qué dice hoy la ley española sobre la pena de muerte?",
           "options": [
             {
               "id": "a",
-              "text": "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra"
+              "text": "Está abolida en todos los casos, también en tiempo de guerra"
             },
             {
               "id": "b",
@@ -5346,7 +5346,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuántas comunidades autónomas tiene España?",
+          "stem": "Además de Ceuta y Melilla, el mapa autonómico de España tiene un número fijo de comunidades. ¿Cuántas?",
           "options": [
             {
               "id": "a",
@@ -5436,11 +5436,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es la capital de la comunidad autónoma de Andalucía?",
+          "stem": "El Parlamento de Andalucía y la Junta tienen su sede en la capital andaluza. ¿Qué ciudad es?",
           "options": [
             {
               "id": "a",
-              "text": "Málaga"
+              "text": "Almería"
             },
             {
               "id": "b",
@@ -5596,7 +5596,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — Capital del País Vasco",
+    "title": "CCSE — Sede de las instituciones vascas",
     "prompt": "Conocimientos de geografía y organización territorial de España. Elige la respuesta correcta.",
     "difficulty": "CORE",
     "topicTag": "ccse-capital-pais-vasco",
@@ -5616,7 +5616,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad tiene su sede el Parlamento Vasco, capital de la comunidad?",
+          "stem": "El Estatuto vasco no fija una capital. ¿En qué ciudad se reúnen el Parlamento y el Gobierno Vasco?",
           "options": [
             {
               "id": "a",
@@ -5661,15 +5661,15 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es la capital de la Comunidad Valenciana?",
+          "stem": "¿Qué ciudad mediterránea es la capital de la Comunitat Valenciana y la sede de la Generalitat?",
           "options": [
             {
               "id": "a",
-              "text": "Alicante"
+              "text": "Elche"
             },
             {
               "id": "b",
-              "text": "Castellón de la Plana"
+              "text": "Murcia"
             },
             {
               "id": "c",
@@ -5776,7 +5776,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — Capital de Castilla y León",
+    "title": "CCSE — Sede de las instituciones de Castilla y León",
     "prompt": "Conocimientos de geografía y organización territorial de España. Elige la respuesta correcta.",
     "difficulty": "STRETCH",
     "topicTag": "ccse-capital-castilla-y-leon",
@@ -5796,7 +5796,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad tienen su sede las Cortes de Castilla y León, capital de la comunidad?",
+          "stem": "Castilla y León no tiene capital oficial, pero una ley fija dónde están sus Cortes y su Junta. ¿En qué ciudad?",
           "options": [
             {
               "id": "a",
@@ -5931,11 +5931,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es la capital de la comunidad autónoma de Extremadura?",
+          "stem": "Las instituciones de Extremadura están en una ciudad famosa por su teatro romano. ¿Cuál?",
           "options": [
             {
               "id": "a",
-              "text": "Badajoz"
+              "text": "Plasencia"
             },
             {
               "id": "b",
@@ -5943,7 +5943,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "c",
-              "text": "Cáceres"
+              "text": "Trujillo"
             }
           ],
           "answer": "b"
@@ -9086,7 +9086,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué año se aprobó la Constitución española que está actualmente vigente?",
+          "stem": "Las constituciones de 1812 y de 1931 ya no rigen. ¿De qué año es la Constitución que está en vigor?",
           "options": [
             {
               "id": "a",
@@ -9094,11 +9094,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "b",
-              "text": "1812"
+              "text": "1876"
             },
             {
               "id": "c",
-              "text": "1931"
+              "text": "1869"
             }
           ],
           "answer": "a"
@@ -9847,7 +9847,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué museo de Madrid se expone el 'Guernica' de Picasso?",
+          "stem": "El cuadro de Picasso sobre el bombardeo de Guernica se puede ver en Madrid. ¿En qué museo?",
           "options": [
             {
               "id": "a",
@@ -9855,11 +9855,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "b",
-              "text": "En el Museo del Prado"
+              "text": "En el Museo Sorolla"
             },
             {
               "id": "c",
-              "text": "En el Museo Guggenheim"
+              "text": "En el Museo Lázaro Galdiano"
             }
           ],
           "answer": "a"
@@ -9982,19 +9982,19 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad española está el Museo Guggenheim?",
+          "stem": "El edificio de titanio de Frank Gehry que alberga el Museo Guggenheim está en…",
           "options": [
             {
               "id": "a",
-              "text": "En Bilbao"
+              "text": "Bilbao"
             },
             {
               "id": "b",
-              "text": "En Sevilla"
+              "text": "Zaragoza"
             },
             {
               "id": "c",
-              "text": "En Málaga"
+              "text": "Salamanca"
             }
           ],
           "answer": "a"
@@ -10072,19 +10072,19 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad española se encuentra la Alhambra?",
+          "stem": "Los palacios nazaríes de la Alhambra son la visita más famosa de una ciudad andaluza. ¿Cuál?",
           "options": [
             {
               "id": "a",
-              "text": "En Granada"
+              "text": "Granada"
             },
             {
               "id": "b",
-              "text": "En Córdoba"
+              "text": "Cádiz"
             },
             {
               "id": "c",
-              "text": "En Segovia"
+              "text": "Huelva"
             }
           ],
           "answer": "a"
@@ -12425,7 +12425,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Qué día se celebra la Fiesta Nacional de España?",
+          "stem": "¿En qué fecha celebra España su Fiesta Nacional, con un desfile militar en Madrid?",
           "options": [
             {
               "id": "a",
@@ -12433,11 +12433,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "b",
-              "text": "El 6 de diciembre"
+              "text": "El 2 de mayo"
             },
             {
               "id": "c",
-              "text": "El 1 de mayo"
+              "text": "El 25 de julio"
             }
           ],
           "answer": "a"
@@ -12785,11 +12785,11 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es el límite general de velocidad para un coche en autopista o autovía?",
+          "stem": "En una autovía, si ninguna señal indica otra cosa, un turismo puede circular como máximo a…",
           "options": [
             {
               "id": "a",
-              "text": "90 km/h"
+              "text": "100 km/h"
             },
             {
               "id": "b",
@@ -12797,7 +12797,7 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
             },
             {
               "id": "c",
-              "text": "150 km/h"
+              "text": "140 km/h"
             }
           ],
           "answer": "b"

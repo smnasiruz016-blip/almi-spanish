@@ -81,9 +81,9 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Qué establece la Constitución española sobre la pena de muerte?",
+          "stem": "¿Qué dice hoy la ley española sobre la pena de muerte?",
           "options": [
-            { "id": "a", "text": "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra" },
+            { "id": "a", "text": "Está abolida en todos los casos, también en tiempo de guerra" },
             { "id": "b", "text": "Se aplica a los delitos más graves" },
             { "id": "c", "text": "La deciden los tribunales de cada comunidad autónoma" }
           ],

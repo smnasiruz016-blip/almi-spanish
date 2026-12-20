@@ -30,9 +30,9 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
     payload: {
       passages: [{ id: "p1", body: "Preguntas sobre la Constitución española y la organización del Estado." }],
       questions: [
-        { id: "q1", kind: "mcq", stem: "¿En qué año se aprobó la Constitución española?", options: [{ id: "a", text: "1975" }, { id: "b", text: "1978" }, { id: "c", text: "1981" }], answer: "b" },
+        { id: "q1", kind: "mcq", stem: "Los españoles votaron en referéndum la Constitución que sigue en vigor. ¿En qué año fue?", options: [{ id: "a", text: "1975" }, { id: "b", text: "1978" }, { id: "c", text: "1981" }], answer: "b" },
         { id: "q2", kind: "mcq", stem: "¿Qué forma política tiene el Estado español?", options: [{ id: "a", text: "Monarquía parlamentaria" }, { id: "b", text: "República federal" }, { id: "c", text: "Monarquía absoluta" }], answer: "a" },
-        { id: "q3", kind: "mcq", stem: "¿Quién es el jefe del Estado en España?", options: [{ id: "a", text: "El presidente del Gobierno" }, { id: "b", text: "El Rey" }, { id: "c", text: "El presidente del Congreso" }], answer: "b" },
+        { id: "q3", kind: "mcq", stem: "Según la Constitución, ¿qué cargo ocupa el Rey dentro del Estado?", options: [{ id: "a", text: "Es el presidente del Gobierno" }, { id: "b", text: "Es el jefe del Estado" }, { id: "c", text: "Es el presidente del Congreso" }], answer: "b" },
         { id: "q4", kind: "mcq", stem: "¿Cómo se llama el Parlamento español?", options: [{ id: "a", text: "Las Cortes Generales" }, { id: "b", text: "La Asamblea Nacional" }, { id: "c", text: "El Consejo de Estado" }], answer: "a" },
         { id: "q5", kind: "mcq", stem: "¿Qué día se celebra el Día de la Constitución?", options: [{ id: "a", text: "El 12 de octubre" }, { id: "b", text: "El 6 de diciembre" }, { id: "c", text: "El 1 de mayo" }], answer: "b" },
       ],
@@ -48,8 +48,8 @@ export const ITEMS: Prisma.SpanishItemCreateManyInput[] = [
       passages: [{ id: "p1", body: "Preguntas sobre instituciones, derechos y deberes en España." }],
       questions: [
         { id: "q1", kind: "mcq", stem: "¿A qué edad se alcanza la mayoría de edad en España?", options: [{ id: "a", text: "A los 16 años" }, { id: "b", text: "A los 18 años" }, { id: "c", text: "A los 21 años" }], answer: "b" },
-        { id: "q2", kind: "mcq", stem: "¿Quién elige al presidente del Gobierno?", options: [{ id: "a", text: "El Congreso de los Diputados" }, { id: "b", text: "El Rey directamente" }, { id: "c", text: "El Tribunal Supremo" }], answer: "a" },
-        { id: "q3", kind: "mcq", stem: "¿En cuántas comunidades autónomas se organiza España?", options: [{ id: "a", text: "17" }, { id: "b", text: "12" }, { id: "c", text: "25" }], answer: "a" },
+        { id: "q2", kind: "mcq", stem: "¿Quién da su confianza al candidato a presidente del Gobierno en la votación de investidura?", options: [{ id: "a", text: "El Congreso de los Diputados" }, { id: "b", text: "El Rey, sin ninguna votación" }, { id: "c", text: "El Defensor del Pueblo" }], answer: "a" },
+        { id: "q3", kind: "mcq", stem: "Sin contar Ceuta y Melilla, ¿en cuántas comunidades autónomas se divide el territorio español?", options: [{ id: "a", text: "17" }, { id: "b", text: "13" }, { id: "c", text: "22" }], answer: "a" },
         { id: "q4", kind: "mcq", stem: "¿Cuál es la lengua oficial del Estado en toda España?", options: [{ id: "a", text: "El castellano (español)" }, { id: "b", text: "El catalán" }, { id: "c", text: "El gallego" }], answer: "a" },
         { id: "q5", kind: "mcq", stem: "¿Qué tribunal garantiza el cumplimiento de la Constitución?", options: [{ id: "a", text: "El Tribunal Constitucional" }, { id: "b", text: "El Tribunal de Cuentas" }, { id: "c", text: "La Audiencia Nacional" }], answer: "a" },
       ],

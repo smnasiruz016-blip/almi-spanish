@@ -19,7 +19,7 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué año se aprobó la Constitución Española vigente?",
+          "stem": "La Constitución actual entró en vigor un 29 de diciembre. ¿De qué año?",
           "options": [
             { "id": "a", "text": "1975" },
             { "id": "b", "text": "1978" },
@@ -422,11 +422,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿A partir de qué edad se puede votar en España?",
+          "stem": "Un joven español podrá votar por primera vez cuando cumpla…",
           "options": [
-            { "id": "a", "text": "A los 16 años" },
-            { "id": "b", "text": "A los 18 años" },
-            { "id": "c", "text": "A los 21 años" }
+            { "id": "a", "text": "17 años" },
+            { "id": "b", "text": "18 años" },
+            { "id": "c", "text": "30 años" }
           ],
           "answer": "b"
         }
@@ -577,11 +577,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿A quiénes se elige en las elecciones europeas?",
+          "stem": "En las elecciones europeas, los votantes españoles eligen…",
           "options": [
-            { "id": "a", "text": "A los diputados del Parlamento Europeo" },
-            { "id": "b", "text": "A los concejales de los municipios" },
-            { "id": "c", "text": "A los senadores españoles" }
+            { "id": "a", "text": "a miembros del Parlamento Europeo" },
+            { "id": "b", "text": "a los alcaldes" },
+            { "id": "c", "text": "a los senadores" }
           ],
           "answer": "a"
         }
