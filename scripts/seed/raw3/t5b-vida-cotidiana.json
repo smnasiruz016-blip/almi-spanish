@@ -143,11 +143,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Qué día se celebra la Fiesta Nacional de España?",
+          "stem": "¿En qué fecha celebra España su Fiesta Nacional, con un desfile militar en Madrid?",
           "options": [
             { "id": "a", "text": "El 12 de octubre" },
-            { "id": "b", "text": "El 6 de diciembre" },
-            { "id": "c", "text": "El 1 de mayo" }
+            { "id": "b", "text": "El 2 de mayo" },
+            { "id": "c", "text": "El 25 de julio" }
           ],
           "answer": "a"
         }
@@ -391,11 +391,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es el límite general de velocidad para un coche en autopista o autovía?",
+          "stem": "En una autovía, si ninguna señal indica otra cosa, un turismo puede circular como máximo a…",
           "options": [
-            { "id": "a", "text": "90 km/h" },
+            { "id": "a", "text": "100 km/h" },
             { "id": "b", "text": "120 km/h" },
-            { "id": "c", "text": "150 km/h" }
+            { "id": "c", "text": "140 km/h" }
           ],
           "answer": "b"
         }

@@ -360,11 +360,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué museo de Madrid se expone el 'Guernica' de Picasso?",
+          "stem": "El cuadro de Picasso sobre el bombardeo de Guernica se puede ver en Madrid. ¿En qué museo?",
           "options": [
             { "id": "a", "text": "En el Museo Reina Sofía" },
-            { "id": "b", "text": "En el Museo del Prado" },
-            { "id": "c", "text": "En el Museo Guggenheim" }
+            { "id": "b", "text": "En el Museo Sorolla" },
+            { "id": "c", "text": "En el Museo Lázaro Galdiano" }
           ],
           "answer": "a"
         }
@@ -453,11 +453,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad española está el Museo Guggenheim?",
+          "stem": "El edificio de titanio de Frank Gehry que alberga el Museo Guggenheim está en…",
           "options": [
-            { "id": "a", "text": "En Bilbao" },
-            { "id": "b", "text": "En Sevilla" },
-            { "id": "c", "text": "En Málaga" }
+            { "id": "a", "text": "Bilbao" },
+            { "id": "b", "text": "Zaragoza" },
+            { "id": "c", "text": "Salamanca" }
           ],
           "answer": "a"
         }
@@ -515,11 +515,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad española se encuentra la Alhambra?",
+          "stem": "Los palacios nazaríes de la Alhambra son la visita más famosa de una ciudad andaluza. ¿Cuál?",
           "options": [
-            { "id": "a", "text": "En Granada" },
-            { "id": "b", "text": "En Córdoba" },
-            { "id": "c", "text": "En Segovia" }
+            { "id": "a", "text": "Granada" },
+            { "id": "b", "text": "Cádiz" },
+            { "id": "c", "text": "Huelva" }
           ],
           "answer": "a"
         }

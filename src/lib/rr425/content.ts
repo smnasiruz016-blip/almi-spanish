@@ -7,6 +7,7 @@
  */
 import raw from "@/content/rr425/almispanish_content_v1.json";
 import { TEST_FORMAT, TEST_TOPIC, isEsTest } from "./format";
+import { testCorrection } from "@/lib/rr481b/corrections";
 export { TEST_FORMAT, TEST_TOPIC, isEsTest };
 
 /** the content file's module keys */
@@ -119,6 +120,15 @@ export function buildTest(exam: ExamDef, module: ModuleKey, test: RawTest): Test
       items: t.items.map((i, ii) => {
         const it: TestItem = { id: `t${n}-${ii + 1}`, kind: i.kind === "S" ? "MATCH" : "MC", stem: i.stem, text: i.text, answer: i.answer, why: i.why };
         if (i.options && i.options.length) it.options = i.options.map((text, k) => ({ id: LETTERS[k], text }));
+        // RR-481b: a live CCSE question corrected with the owner's GREEN (wrong, outdated or too close to the official manual) is
+        // laid over the pinned factory text here, so a rebuild of the whole tests cannot bring the old text back
+        const fix = exam.key === "ccse" ? testCorrection(testId(exam.key, module, test.n), it.id) : undefined;
+        if (fix) {
+          it.stem = fix.stem;
+          it.options = fix.options.map((o) => ({ id: o.id, text: o.text }));
+          it.answer = fix.answer;
+          if (fix.why !== undefined) it.why = fix.why;
+        }
         return it;
       }),
     };

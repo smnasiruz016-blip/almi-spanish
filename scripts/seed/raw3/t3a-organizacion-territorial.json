@@ -19,7 +19,7 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuántas comunidades autónomas tiene España?",
+          "stem": "Además de Ceuta y Melilla, el mapa autonómico de España tiene un número fijo de comunidades. ¿Cuántas?",
           "options": [
             { "id": "a", "text": "15 comunidades autónomas" },
             { "id": "b", "text": "17 comunidades autónomas" },
@@ -81,9 +81,9 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es la capital de la comunidad autónoma de Andalucía?",
+          "stem": "El Parlamento de Andalucía y la Junta tienen su sede en la capital andaluza. ¿Qué ciudad es?",
           "options": [
-            { "id": "a", "text": "Málaga" },
+            { "id": "a", "text": "Almería" },
             { "id": "b", "text": "Sevilla" },
             { "id": "c", "text": "Granada" }
           ],
@@ -190,7 +190,7 @@
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — Capital del País Vasco",
+    "title": "CCSE — Sede de las instituciones vascas",
     "prompt": "Conocimientos de geografía y organización territorial de España. Elige la respuesta correcta.",
     "difficulty": "CORE",
     "topicTag": "ccse-capital-pais-vasco",
@@ -205,7 +205,7 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad tiene su sede el Parlamento Vasco, capital de la comunidad?",
+          "stem": "El Estatuto vasco no fija una capital. ¿En qué ciudad se reúnen el Parlamento y el Gobierno Vasco?",
           "options": [
             { "id": "a", "text": "Bilbao" },
             { "id": "b", "text": "Vitoria-Gasteiz" },
@@ -236,10 +236,10 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es la capital de la Comunidad Valenciana?",
+          "stem": "¿Qué ciudad mediterránea es la capital de la Comunitat Valenciana y la sede de la Generalitat?",
           "options": [
-            { "id": "a", "text": "Alicante" },
-            { "id": "b", "text": "Castellón de la Plana" },
+            { "id": "a", "text": "Elche" },
+            { "id": "b", "text": "Murcia" },
             { "id": "c", "text": "Valencia" }
           ],
           "answer": "c"
@@ -314,7 +314,7 @@
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — Capital de Castilla y León",
+    "title": "CCSE — Sede de las instituciones de Castilla y León",
     "prompt": "Conocimientos de geografía y organización territorial de España. Elige la respuesta correcta.",
     "difficulty": "STRETCH",
     "topicTag": "ccse-capital-castilla-y-leon",
@@ -329,7 +329,7 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué ciudad tienen su sede las Cortes de Castilla y León, capital de la comunidad?",
+          "stem": "Castilla y León no tiene capital oficial, pero una ley fija dónde están sus Cortes y su Junta. ¿En qué ciudad?",
           "options": [
             { "id": "a", "text": "Valladolid" },
             { "id": "b", "text": "Salamanca" },
@@ -422,11 +422,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿Cuál es la capital de la comunidad autónoma de Extremadura?",
+          "stem": "Las instituciones de Extremadura están en una ciudad famosa por su teatro romano. ¿Cuál?",
           "options": [
-            { "id": "a", "text": "Badajoz" },
+            { "id": "a", "text": "Plasencia" },
             { "id": "b", "text": "Mérida" },
-            { "id": "c", "text": "Cáceres" }
+            { "id": "c", "text": "Trujillo" }
           ],
           "answer": "b"
         }

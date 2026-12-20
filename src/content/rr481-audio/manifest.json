@@ -1,18 +1,4 @@
 {
- "009977bd7b153620d356712a": {
-  "file": "audio/spanish/009977bd7b153620d356712a.mp3",
-  "sha256": "a429d811f794dfa04d92fb176fbf68f1751b236b410e136756b476b37a24e004",
-  "bytes": 74828,
-  "durationSec": 12,
-  "textSha256": "cc50f833714d77dccf312bbb7e36dd64697df5426b828b421221a307ec3945ac",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.952
-  }
- },
  "0140cd63d54938151d7cee8e": {
   "file": "audio/spanish/0140cd63d54938151d7cee8e.mp3",
   "sha256": "13984c62b37a14990881235664fb020eb1db57e2a3f2c74222db51143b458bdc",
@@ -41,6 +27,20 @@
    "recall": 0.962
   }
  },
+ "033590ed4a92a4616b5da3fa": {
+  "file": "audio/spanish/033590ed4a92a4616b5da3fa.mp3",
+  "sha256": "909c1afa975a86778f1de47e939806ccae1e71b42598cbaff2aa76588a749caa",
+  "bytes": 81596,
+  "durationSec": 13,
+  "textSha256": "1224d659c439e7e47698c0e959b8cd9b0f6b1a302818279bfe6e48db341fefbc",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.95
+  }
+ },
  "0378be3b054a33455100b757": {
   "file": "audio/spanish/0378be3b054a33455100b757.mp3",
   "sha256": "06e7d20ea2cb832a9b495c295e5d3a6be2ab8a7306ede8416b661400b3745156",
@@ -67,20 +67,6 @@
   "listen": {
    "ok": true,
    "recall": 1
-  }
- },
- "0475c2eb5b68ea039230e47f": {
-  "file": "audio/spanish/0475c2eb5b68ea039230e47f.mp3",
-  "sha256": "255e1b151efb2b834d7cb83e57096bcc666dcdef6f814013a5b5a09c5f264305",
-  "bytes": 78284,
-  "durationSec": 13,
-  "textSha256": "047e25035f8d97504589fb6376bc9cd688cc53ca633e9938678b03a0d17cd7b2",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.882
   }
  },
  "04dd9ff80f486bb5b3bb0f23": {
@@ -221,6 +207,20 @@
   "listen": {
    "ok": true,
    "recall": 0.917
+  }
+ },
+ "0874cb5c4ca63a7ca2cf0141": {
+  "file": "audio/spanish/0874cb5c4ca63a7ca2cf0141.mp3",
+  "sha256": "3e9a12b7b77fb43c743b58159133c530f769e0dad3da09e4208c3c82f3dc67ef",
+  "bytes": 82316,
+  "durationSec": 14,
+  "textSha256": "10af8e12a0cebfea9cbec32188c38ff965bc34b84ca9bb68c5368a3358a753ee",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.913
   }
  },
  "087a95c00c1531d1eb8c5002": {
@@ -672,6 +672,20 @@
    "recall": 1
   }
  },
+ "159f2d38269fd3e0ead7065e": {
+  "file": "audio/spanish/159f2d38269fd3e0ead7065e.mp3",
+  "sha256": "95c449cd21a91a82bce8b794985f992a7cb0190b9d3275dea3119f4fc1737dd2",
+  "bytes": 96284,
+  "durationSec": 16,
+  "textSha256": "0ab5dd3ff571b1aea3f57ccfca73eb218d33ef8aa3ce334a94f4bc017f72b268",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.966
+  }
+ },
  "165385fd43c71ab691334549": {
   "file": "audio/spanish/165385fd43c71ab691334549.mp3",
   "sha256": "9682d071b83a4ec726c1aa3f1e4507e1d4340bdfed42fcf1effeabf3e1c214c9",
@@ -720,6 +734,20 @@
   "bytes": 85052,
   "durationSec": 14,
   "textSha256": "4f58c4fd5c0b6849e5db1b001dfa27ab80ab9dc58994b47a2cc1e7700e11c033",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
+ "175c21ad43adb64dca7719a1": {
+  "file": "audio/spanish/175c21ad43adb64dca7719a1.mp3",
+  "sha256": "e966c54f66a831829ef2111c37a816469f120c1a6a54b14dc9b2f43f3e16d6f8",
+  "bytes": 95420,
+  "durationSec": 16,
+  "textSha256": "831902923a0eb63716b058f90862dc94aef850cac1ca1d38523d834451e82310",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -939,20 +967,6 @@
    "recall": 0.943
   }
  },
- "1c75d445041e685b5de2b7fc": {
-  "file": "audio/spanish/1c75d445041e685b5de2b7fc.mp3",
-  "sha256": "7707c57e4f7714fb0c7b45985ecf10e559b0e96dcc88d8c4e6308e7b3de922fb",
-  "bytes": 92972,
-  "durationSec": 15,
-  "textSha256": "e53657a06abae6f9f92600175984c95fc7dcef5d3b7325d89ec38e8dab8f8f07",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "1cee7520ac0f33dcbe7517bb": {
   "file": "audio/spanish/1cee7520ac0f33dcbe7517bb.mp3",
   "sha256": "1c535d4887438b97f1ba63459fcd1bae54e9260122ac7d8db4fa74a5148d2778",
@@ -1105,20 +1119,6 @@
   "listen": {
    "ok": true,
    "recall": 0.931
-  }
- },
- "23a821915d1b0f80ac3223a9": {
-  "file": "audio/spanish/23a821915d1b0f80ac3223a9.mp3",
-  "sha256": "16b3d016462ac87360be27e8334fa65f2b8c27d69ea9e43f057a4e922cd42eff",
-  "bytes": 89660,
-  "durationSec": 15,
-  "textSha256": "4ecb6968a00d5efc19f47ddee746b1635d35d19eecfcd25e956a5fc9af9f3b80",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.96
   }
  },
  "24ddfa98122e264a531f6894": {
@@ -1319,20 +1319,6 @@
    "recall": 1
   }
  },
- "2a790c48c70e3e795f7df3b6": {
-  "file": "audio/spanish/2a790c48c70e3e795f7df3b6.mp3",
-  "sha256": "682590e46f778772af4f94a7c18c2630778d6b1bcd2ba25bb037954a8cb40428",
-  "bytes": 76124,
-  "durationSec": 13,
-  "textSha256": "aa7345e35e97d461434d6b5bb2efa293b344318be0a634c9e4234412a4f4c9ec",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.909
-  }
- },
  "2a88dcca38dde8d03557156a": {
   "file": "audio/spanish/2a88dcca38dde8d03557156a.mp3",
   "sha256": "7e6fb0322e93a04e4a36e2c07f97f46c9290fbe76a7c72c8baa0cbfc7fefbac5",
@@ -1381,20 +1367,6 @@
   "bytes": 88508,
   "durationSec": 15,
   "textSha256": "94df9f3c3076ec5178832da1fffc62d52222fba485a71acd407fc236ba5d4e8f",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
- "2c67396d20a4e2b739faf2b2": {
-  "file": "audio/spanish/2c67396d20a4e2b739faf2b2.mp3",
-  "sha256": "d455fe0304f2355179faac2f75c84e1a62299acaedb79fca15ef1fa5a57d1038",
-  "bytes": 67340,
-  "durationSec": 11,
-  "textSha256": "4747fad0337b8defb31cbb477eadccc63362cc10f3b5a5b26a0507d391d522e6",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -1486,6 +1458,20 @@
   "listen": {
    "ok": true,
    "recall": 0.895
+  }
+ },
+ "2fb8765d4c11f572c845f91c": {
+  "file": "audio/spanish/2fb8765d4c11f572c845f91c.mp3",
+  "sha256": "3fc20a8d77bc140bdc9abe110d04b17b91759394cc536b8acbe837707c9bab87",
+  "bytes": 91532,
+  "durationSec": 15,
+  "textSha256": "9a51a041c18a4d4557909c94d1ff77269c3a842c67e353ecbe833158b9f17837",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
   }
  },
  "30018dfb42c7f5c47d9e13fb": {
@@ -1728,6 +1714,20 @@
    "recall": 0.897
   }
  },
+ "353e4644733a6796bbd9b12c": {
+  "file": "audio/spanish/353e4644733a6796bbd9b12c.mp3",
+  "sha256": "1311a4a5c9365ae708fbd09eeefbda7cd12ad7cf18d541c4a2b2cb6416e11473",
+  "bytes": 106364,
+  "durationSec": 18,
+  "textSha256": "c4c19fd6f38ff36879d20754a13343ab5641014629e97afb64a2575ffe868f65",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "3562b2c4ee5b182f0b8a633e": {
   "file": "audio/spanish/3562b2c4ee5b182f0b8a633e.mp3",
   "sha256": "9ea00efcc5389ea6aa2d4a6410fff033ca19248e735bfa2f482a39d340c604af",
@@ -1810,6 +1810,20 @@
   "listen": {
    "ok": true,
    "recall": 0.92
+  }
+ },
+ "36e60455a39480eff18cd08b": {
+  "file": "audio/spanish/36e60455a39480eff18cd08b.mp3",
+  "sha256": "7e4ac89662dadeb2ca6720926f9b9e4b1c7b84c1349158b738338e2d86cc3f79",
+  "bytes": 114572,
+  "durationSec": 19,
+  "textSha256": "63a98178a29b5562658ebd4a7586dc7a039315cb585bef2c55e82610e5fb9b7f",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
   }
  },
  "37146f7a43b3ced8f0f52f96": {
@@ -1938,26 +1952,26 @@
    "recall": 0.923
   }
  },
- "3b0d623c1f9d7f6dad07589b": {
-  "file": "audio/spanish/3b0d623c1f9d7f6dad07589b.mp3",
-  "sha256": "97a8e93fb18e3c388dcbd7d6619f63b76ad570533c3c63531e559eb77ee0913d",
-  "bytes": 126524,
-  "durationSec": 21,
-  "textSha256": "068ab945d1724ed3bcd3582ceb3a4cd3bf9c1137506f9ad60c40bb3ab773f1c5",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.977
-  }
- },
  "3c13b47be47ef1b7a71ec8fd": {
   "file": "audio/spanish/3c13b47be47ef1b7a71ec8fd.mp3",
   "sha256": "23b483b5ec68641cce70165865ee632d8ef0cc3c42a347c4f742021f092e3e70",
   "bytes": 94988,
   "durationSec": 16,
   "textSha256": "24b9e995ebbc7c711c7b31b4e099f5118fefada97f7e7a82edf2a0a86917fc0b",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.957
+  }
+ },
+ "3cfea183221cea120f423621": {
+  "file": "audio/spanish/3cfea183221cea120f423621.mp3",
+  "sha256": "b212321b5bf26e1b5533476299eec29302377d0217cc5e0b6fa05b381cc642b7",
+  "bytes": 65180,
+  "durationSec": 11,
+  "textSha256": "ae88b912f4b9849de97a997aaac2b831062a6b7c412582fe79b6c729da798c27",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -2419,6 +2433,20 @@
    "recall": 0.95
   }
  },
+ "47c509c434a7ac1a10b3661c": {
+  "file": "audio/spanish/47c509c434a7ac1a10b3661c.mp3",
+  "sha256": "53bb81c19a0df6a4052bc4a8fd7893c194765ee8bcacc775083b5e4eb14af69f",
+  "bytes": 88364,
+  "durationSec": 15,
+  "textSha256": "9c15dac92fda05765f0ec7324e132fd534c23b63275de773c6ae310c81bf09cb",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "47e5b3d6162955f43a88c103": {
   "file": "audio/spanish/47e5b3d6162955f43a88c103.mp3",
   "sha256": "106992589dec604489d43193d5314615f22b7d9a2ad5f8f7c2d1ef6d8092fea2",
@@ -2727,6 +2755,20 @@
    "recall": 0.941
   }
  },
+ "521651ed84c98bc5ae4e7a0e": {
+  "file": "audio/spanish/521651ed84c98bc5ae4e7a0e.mp3",
+  "sha256": "ea337284102d412475fa53063d577aeae2c8531bfb23097a854563717090d9ca",
+  "bytes": 80156,
+  "durationSec": 13,
+  "textSha256": "9e418d2d4b9a035c73ebad3c45d28d94104c425999b7428e0448e32436415387",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.952
+  }
+ },
  "53b805fc1f184b31d96f2de6": {
   "file": "audio/spanish/53b805fc1f184b31d96f2de6.mp3",
   "sha256": "a97eb6d918872c5a852c2f3961b8e6128b1a17f4a2060b9f7d8988de90d46533",
@@ -2753,6 +2795,20 @@
   "listen": {
    "ok": true,
    "recall": 0.972
+  }
+ },
+ "548647fd2a7bb0ed40cfe772": {
+  "file": "audio/spanish/548647fd2a7bb0ed40cfe772.mp3",
+  "sha256": "d1a1a2974a4e64750c039590389c367f77f4d63b8add32d927c44246878d29ff",
+  "bytes": 102332,
+  "durationSec": 17,
+  "textSha256": "5769890cf15ff7abff67800bfe0b2dcfff2d168540bb55ff2732097bc2073656",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.933
   }
  },
  "54a58b52f1ae9ee390f496c4": {
@@ -2845,6 +2901,20 @@
   "bytes": 102764,
   "durationSec": 17,
   "textSha256": "a0fe17967dc3b9a4a469c13e2545818680247173da52bf9464a2e7018eac6bf4",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
+ "55ec6ee20374314005b55359": {
+  "file": "audio/spanish/55ec6ee20374314005b55359.mp3",
+  "sha256": "1f7fcb494361acf3f0cbfd31451ba37713befedb4ad12611ece213a5058ee698",
+  "bytes": 92828,
+  "durationSec": 15,
+  "textSha256": "baa3fa34190ad40869c2b779e9a8f4baeaa5aed4537645c94c7d51fbc87f58f9",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -3006,20 +3076,6 @@
   "listen": {
    "ok": true,
    "recall": 0.947
-  }
- },
- "5d583ffcaaf3c6c7a40b85f7": {
-  "file": "audio/spanish/5d583ffcaaf3c6c7a40b85f7.mp3",
-  "sha256": "d8172085f782024998d4f28f5e652ce5fd659f01f0e819550e8862399c8fdf85",
-  "bytes": 93836,
-  "durationSec": 16,
-  "textSha256": "a4624c4d1072627daa117f35e6a4a84267b63460d7c1b1d40342cfdc14d6a279",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.857
   }
  },
  "5dce8bf8be7d515d7bbe51a6": {
@@ -3400,18 +3456,18 @@
    "recall": 1
   }
  },
- "69ac76862a98fe5b479316dc": {
-  "file": "audio/spanish/69ac76862a98fe5b479316dc.mp3",
-  "sha256": "d52f8b2a6319432bb672ef81acf4f66855de6228fc73531a67c72156d0e61502",
-  "bytes": 77564,
-  "durationSec": 13,
-  "textSha256": "9808aba82856adb5245ea86aaccda893ad99103358272a96923fbbee7e9bf1d6",
+ "69dbf230d89a53826ee9b88d": {
+  "file": "audio/spanish/69dbf230d89a53826ee9b88d.mp3",
+  "sha256": "9fec49c7bf8bb49fa2ddf7764fe81dabbcdcdd75c7c2fced16bf2397384196c5",
+  "bytes": 100748,
+  "durationSec": 17,
+  "textSha256": "04d864b3e035da6de494b98c00bdbdeb8f2339400205f988f946677b3a325dbc",
   "voices": [
    "es-ES-ElviraNeural"
   ],
   "listen": {
    "ok": true,
-   "recall": 0.941
+   "recall": 0.955
   }
  },
  "6a1e0d6e3be888bc549b36d7": {
@@ -3498,6 +3554,20 @@
    "recall": 0.963
   }
  },
+ "6cb567271cd7c234f8fe8567": {
+  "file": "audio/spanish/6cb567271cd7c234f8fe8567.mp3",
+  "sha256": "26749aba05b6b69273a82e3a8e51a1e4dadca414e0e6ad38e86e530092aa6391",
+  "bytes": 97868,
+  "durationSec": 16,
+  "textSha256": "e95a7e52b69f0a4af4f8e5a44e3701a53b2b99cc588bb503f1dc487fd21bfa84",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "6d07b27c3c1fff997296a7e1": {
   "file": "audio/spanish/6d07b27c3c1fff997296a7e1.mp3",
   "sha256": "84bd82e93fb1938400350266d8d0a184fdca3488d6f5a7ec24e129373f6f3613",
@@ -3524,20 +3594,6 @@
   "listen": {
    "ok": true,
    "recall": 0.944
-  }
- },
- "6d25d8dc9b9548e2371f5668": {
-  "file": "audio/spanish/6d25d8dc9b9548e2371f5668.mp3",
-  "sha256": "5f8d393a864345e2ad0fc8e55f0a774fbb6126824f8f42c7ebe6fd9ce56aa198",
-  "bytes": 101036,
-  "durationSec": 17,
-  "textSha256": "ddbc7e816d2b68fc11809b4abe2631c69945eafb8e01ae19a0a26cebe6f92a4f",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.88
   }
  },
  "6dc1a7708a9f3fc7791246e7": {
@@ -3737,20 +3793,6 @@
    "recall": 0.926
   }
  },
- "74bdbe1af29350bbb5b0a0f9": {
-  "file": "audio/spanish/74bdbe1af29350bbb5b0a0f9.mp3",
-  "sha256": "bac49d4fc27352bcb1306348e21e197c33d5babe20a05779220788f81a4aae95",
-  "bytes": 77564,
-  "durationSec": 13,
-  "textSha256": "2a8f952dd2ee2e6b6e73f5ed65e94da10a1a2c7388971110d306fd46ce9851e5",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "74c918d7a970742f39d5ba96": {
   "file": "audio/spanish/74c918d7a970742f39d5ba96.mp3",
   "sha256": "4c8642e3fb480cdbff551fb4d5ba6555eaaf07a255367d08a9c605fd81afc714",
@@ -3891,18 +3933,18 @@
    "recall": 1
   }
  },
- "7af73cfcda78a333ec08283d": {
-  "file": "audio/spanish/7af73cfcda78a333ec08283d.mp3",
-  "sha256": "251308057726d628bdb7cbeb03160105501b39f0edcf9ab5ede32bae41430f92",
-  "bytes": 86636,
+ "7af1b41072b70070e1c822b2": {
+  "file": "audio/spanish/7af1b41072b70070e1c822b2.mp3",
+  "sha256": "6bd98d7088d17a62079382986014072b3fe8f5ac781926ecfd66c9247ffb9569",
+  "bytes": 82460,
   "durationSec": 14,
-  "textSha256": "8444e165aa76ef0cc358fa27eecce2fb86b436a9593816881729bc129be8713c",
+  "textSha256": "825a7d97ea63575695ab6a8e17f64e464770781babcbcc7a26e85c328319bafa",
   "voices": [
    "es-ES-ElviraNeural"
   ],
   "listen": {
    "ok": true,
-   "recall": 0.941
+   "recall": 1
   }
  },
  "7b4e985ca73b692624bbe722": {
@@ -3939,20 +3981,6 @@
   "bytes": 79148,
   "durationSec": 13,
   "textSha256": "50b0e628e4adf2fc808a5808d3f15a42f3c3eda73b8244cadae09d5ac2ab8192",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
- "7bc92976b9b7efc0f6b9dad0": {
-  "file": "audio/spanish/7bc92976b9b7efc0f6b9dad0.mp3",
-  "sha256": "abe5560a0a0b1abc72735acc2d6bb5d6679d236d10caf122f2ef6788f3541931",
-  "bytes": 104348,
-  "durationSec": 17,
-  "textSha256": "1540e6a0eb54fd2167674dd9df20fc939269fffae616b45883ced6b93bf75722",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -4157,6 +4185,20 @@
    "recall": 0.889
   }
  },
+ "8108cce83470e0fe06157ff2": {
+  "file": "audio/spanish/8108cce83470e0fe06157ff2.mp3",
+  "sha256": "8d5c055bf7f4234e73440166f350482afad2ac8516ef3a2ad1d9fdfa73c319b0",
+  "bytes": 115292,
+  "durationSec": 19,
+  "textSha256": "341bcd736ee77d068c33c5f05e59d56172358a49ee58db7f340b19271df648a1",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.975
+  }
+ },
  "813bbde3c312f2b7af0e0351": {
   "file": "audio/spanish/813bbde3c312f2b7af0e0351.mp3",
   "sha256": "a733d6a84663c84f4c2b053c0746cc323808515453b950bbbbf90eba65a843da",
@@ -4312,20 +4354,6 @@
    "recall": 1
   }
  },
- "841b655d775adbe652473013": {
-  "file": "audio/spanish/841b655d775adbe652473013.mp3",
-  "sha256": "8bda7190ed700b1176a54b569559943023eb62c170719898e09e66e16ea1a345",
-  "bytes": 87644,
-  "durationSec": 15,
-  "textSha256": "52fa3dcabc884b93c5a37908a1332a45398e26b85826b961231ec7437de189fb",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.857
-  }
- },
  "8454e321bafb6e1ba6f06e65": {
   "file": "audio/spanish/8454e321bafb6e1ba6f06e65.mp3",
   "sha256": "86b55133decd672528331a89444dba069aeeedafb3fb0c8c3ffcf31d58bcc6ff",
@@ -4346,6 +4374,20 @@
   "bytes": 99884,
   "durationSec": 17,
   "textSha256": "c5d60ef5e5542afa3eaaced28c842ce42e9c7e260438fb41b89e1ebfeee02179",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
+ "848ba6c01710a6b044ba67b8": {
+  "file": "audio/spanish/848ba6c01710a6b044ba67b8.mp3",
+  "sha256": "4a906d6f49181b697a2a147f9ef183f33aae152213ad1bda734c9fd2dbe7366b",
+  "bytes": 103772,
+  "durationSec": 17,
+  "textSha256": "f6892d917a409843d077be539bff4da5f29615c8274ea009649aa6a8df8a7ded",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -4506,20 +4548,6 @@
   "listen": {
    "ok": true,
    "recall": 1
-  }
- },
- "8a1a3f6cc86a4f5b87c36a09": {
-  "file": "audio/spanish/8a1a3f6cc86a4f5b87c36a09.mp3",
-  "sha256": "b4149d3ae43418ec5734188b001588b2a5ff0086a5bcd2726af6cb0448dad219",
-  "bytes": 83180,
-  "durationSec": 14,
-  "textSha256": "560857fa122e554a9813509d5c3866e266f833e4efb122b9e4e9b4c998fb4db2",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.905
   }
  },
  "8a2dba999e76a224f0dd143c": {
@@ -4692,26 +4720,26 @@
    "recall": 1
   }
  },
- "8e86200d3546f7897886fcf5": {
-  "file": "audio/spanish/8e86200d3546f7897886fcf5.mp3",
-  "sha256": "436e1e984c6273cb93a90cab70e493a26578d7c8ce4a58398271b02d1ca29cae",
-  "bytes": 99164,
-  "durationSec": 16,
-  "textSha256": "5a5348d55ce331026e6cec8eee47f17635889181a90eca5a0d05a700ba610880",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "8f24badc2c46e4cd7cde03c5": {
   "file": "audio/spanish/8f24badc2c46e4cd7cde03c5.mp3",
   "sha256": "df45e4b3343d4e0f6cf19e23a0931c8514a9be27ba98d91d32c59efa576f7d1e",
   "bytes": 96572,
   "durationSec": 16,
   "textSha256": "6aea5db148e0167bcfb8dbc75eccaab63d32f328011b882593d478d634f71556",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.962
+  }
+ },
+ "8f2a992189404fa274a2c44d": {
+  "file": "audio/spanish/8f2a992189404fa274a2c44d.mp3",
+  "sha256": "5adcb3469af2db295b89d2010a094845e5caa6a511a0ba477fd9bddf779000c5",
+  "bytes": 94268,
+  "durationSec": 16,
+  "textSha256": "0c637abc3d07fcacab4e21706bab2eb0be5a228d143e23679cfdf351e33022f0",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -4863,6 +4891,20 @@
    "recall": 1
   }
  },
+ "948fbbfae6ce10676e0f2746": {
+  "file": "audio/spanish/948fbbfae6ce10676e0f2746.mp3",
+  "sha256": "b6d453c8b1299d823a462d2e68d07243954c1528e758a68e96d77002ce716193",
+  "bytes": 133580,
+  "durationSec": 22,
+  "textSha256": "72990056bf85b55c0283325025ad512029a4a581f6472a83649c5faaa700f2dd",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "9659a15d86a64894dff85f60": {
   "file": "audio/spanish/9659a15d86a64894dff85f60.mp3",
   "sha256": "310f27ef0cc51f175d8912c39fcbca51d68381096483ba120a8c490c79088781",
@@ -4947,20 +4989,6 @@
    "recall": 0.882
   }
  },
- "9816be8b7e8b607dc09ee68b": {
-  "file": "audio/spanish/9816be8b7e8b607dc09ee68b.mp3",
-  "sha256": "e9b7b0c1470ef29aab85574c5a576122b663d24504ef4a574553dcab0eca1f10",
-  "bytes": 92396,
-  "durationSec": 15,
-  "textSha256": "aca031eb8bc5177e4e1e45386a8970af9943958147254377204ff6746626f6dd",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.96
-  }
- },
  "981ea81fd23a4be00640cd50": {
   "file": "audio/spanish/981ea81fd23a4be00640cd50.mp3",
   "sha256": "d4ce7d602d500989b3e9845acd205072cd9224f95194bb384d51aa6fac55ba57",
@@ -4973,6 +5001,20 @@
   "listen": {
    "ok": true,
    "recall": 0.909
+  }
+ },
+ "98597d2c2712048aef622c83": {
+  "file": "audio/spanish/98597d2c2712048aef622c83.mp3",
+  "sha256": "a79c6a30630b724d341a2b1855d005fb3cf7d6b891ec61797f427f2929455726",
+  "bytes": 89660,
+  "durationSec": 15,
+  "textSha256": "1e1a42c1b6197f7633de1a4e2294810aab866a48cb92072f43a114b3e58297e1",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.852
   }
  },
  "98876b7f5a3102b710f0b30c": {
@@ -5200,6 +5242,20 @@
    "recall": 0.912
   }
  },
+ "a02ed80849e617ea5b74bf58": {
+  "file": "audio/spanish/a02ed80849e617ea5b74bf58.mp3",
+  "sha256": "c977897f89f9c1075aad3e3864cd154e7c6f1797d348c187f432214f9456ad4f",
+  "bytes": 76124,
+  "durationSec": 13,
+  "textSha256": "fec59c0c77f7b0db9f053d87319966b6a4f858e5eadc2ea34659a9b28778db3f",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.955
+  }
+ },
  "a1d374225de455f912d125e0": {
   "file": "audio/spanish/a1d374225de455f912d125e0.mp3",
   "sha256": "81cb5bf71f67af0459ea6fe4dcc6b56e0fa38667836bfc7c7e5cc5461a55b033",
@@ -5234,20 +5290,6 @@
   "bytes": 97292,
   "durationSec": 16,
   "textSha256": "4d175da217bd66191f08592f9330212e92075740a9243e7dd66da46b6eb4853f",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
- "a259bfb543b38a730169fdab": {
-  "file": "audio/spanish/a259bfb543b38a730169fdab.mp3",
-  "sha256": "298f4a0e34fe429390c3559d654079e1921a58fad7e4dda37c659548e1ba56ed",
-  "bytes": 86348,
-  "durationSec": 14,
-  "textSha256": "752352fb34370c296d6c671b81ed345b157185d860d8481e55dd482424f098c6",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -5312,6 +5354,20 @@
    "recall": 1
   }
  },
+ "a48533387588f236cead79c2": {
+  "file": "audio/spanish/a48533387588f236cead79c2.mp3",
+  "sha256": "8ff63c48b6b873d3579d1dcd5edaba59bd077fd8f0d801415a217abd6625646a",
+  "bytes": 103916,
+  "durationSec": 17,
+  "textSha256": "f00f3db52250c84169461f21a64cadd73bbcabf13d21596a1ff029f96b8998fb",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "a4ea02de20954b595b53d7c1": {
   "file": "audio/spanish/a4ea02de20954b595b53d7c1.mp3",
   "sha256": "b12a1b4797629e330d6229684b739aaa9a9291bd211299af195cc51b95002be3",
@@ -5340,18 +5396,18 @@
    "recall": 0.926
   }
  },
- "a66505b6896340375529200d": {
-  "file": "audio/spanish/a66505b6896340375529200d.mp3",
-  "sha256": "aa84303656b0967f0b8c71db46ee48c306cf536a2f32ab5b14a6c2b06a9a63e3",
-  "bytes": 69500,
-  "durationSec": 11,
-  "textSha256": "100ab3bc03be7fbf66df9509e90056330530b4df5454ae4ba469fb75a476f832",
+ "a6b3c19363b3721770471dad": {
+  "file": "audio/spanish/a6b3c19363b3721770471dad.mp3",
+  "sha256": "4949357da6fff71cfe6b1a28d02943f6f51c8f7c845db0f317766237cd677d9d",
+  "bytes": 98732,
+  "durationSec": 16,
+  "textSha256": "382039d3457b78c48bdc1001325744a1eb377c3d4e69a78a1413f52e9f2fd9e2",
   "voices": [
    "es-ES-ElviraNeural"
   ],
   "listen": {
    "ok": true,
-   "recall": 0.917
+   "recall": 0.867
   }
  },
  "a7cb2b66342606fd3949fcdd": {
@@ -5366,20 +5422,6 @@
   "listen": {
    "ok": true,
    "recall": 0.941
-  }
- },
- "a7dbcd4caa367ad50bcc94da": {
-  "file": "audio/spanish/a7dbcd4caa367ad50bcc94da.mp3",
-  "sha256": "ad9cbdbc63fdf89ed261c085cecf054bdc8c8df84be12182ba9130af5d5c9b56",
-  "bytes": 85628,
-  "durationSec": 14,
-  "textSha256": "034aed9af87a0a3551a58f044722c650ee5f19a7a328a6893cd4922d898163d3",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.958
   }
  },
  "a8754446270412b1429fd84e": {
@@ -5408,6 +5450,20 @@
   "listen": {
    "ok": true,
    "recall": 1
+  }
+ },
+ "a8b480d4c397dd2baaf1dc81": {
+  "file": "audio/spanish/a8b480d4c397dd2baaf1dc81.mp3",
+  "sha256": "3db1c8e7db1479142b2a7c5cf2bc9d2e75328f72b2382a4778801d91daa2135c",
+  "bytes": 112556,
+  "durationSec": 19,
+  "textSha256": "411bfe322a59fca50809034664b6e4df8fd61332abd5bd6609fa40663e5b1f3b",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.966
   }
  },
  "a90722c4edc6f73e4a6da362": {
@@ -5465,20 +5521,6 @@
   "listen": {
    "ok": true,
    "recall": 1
-  }
- },
- "aac2d30f8a011b6980d77ad6": {
-  "file": "audio/spanish/aac2d30f8a011b6980d77ad6.mp3",
-  "sha256": "223a8ed2eac8452998a0608b7a76024c7c4d82eb8b111baa7b5a32e0c1d290e3",
-  "bytes": 87068,
-  "durationSec": 14,
-  "textSha256": "6a1c2adc5cedf2815bd4b7f9d17a9d4f997ea69e6b246e6526f085adb1edbc01",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.955
   }
  },
  "aad97c545b97c31a2ac4ee2b": {
@@ -5763,6 +5805,20 @@
    "recall": 1
   }
  },
+ "b114750968be213b6ea5e7c7": {
+  "file": "audio/spanish/b114750968be213b6ea5e7c7.mp3",
+  "sha256": "f3e937c18c00306739be7f859759e2b4a676572d87b2787f6c9d924a889a4e1b",
+  "bytes": 85340,
+  "durationSec": 14,
+  "textSha256": "29f3bfdd72814f0d770a8788db0c4a9e0a388e58507ad4f6a58d076d2a6fac34",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "b13494052275e079a12772f0": {
   "file": "audio/spanish/b13494052275e079a12772f0.mp3",
   "sha256": "25ea3da7561af4ca89e462fc5ddd552e666c72300dbfac0a1eb31f833a3546ff",
@@ -5789,6 +5845,20 @@
   "listen": {
    "ok": true,
    "recall": 0.912
+  }
+ },
+ "b1b137ec17c7c04ce0eda06f": {
+  "file": "audio/spanish/b1b137ec17c7c04ce0eda06f.mp3",
+  "sha256": "e99724b02fd79f8aef76049e75ae2c5efc628553ded7a723189d83b2fe7f411c",
+  "bytes": 72380,
+  "durationSec": 12,
+  "textSha256": "c3bc4ced5a5562305931c19ab0bc10dd8e1cb2833dd46ff5d210a70bacff16cc",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
   }
  },
  "b1e1526b2477f64daa1bff63": {
@@ -5845,6 +5915,20 @@
   "listen": {
    "ok": true,
    "recall": 0.97
+  }
+ },
+ "b2e6dffc002e45a3acfbf7f7": {
+  "file": "audio/spanish/b2e6dffc002e45a3acfbf7f7.mp3",
+  "sha256": "336afe8d5ebc7e99adab8e3ca97266432562e540992904a83a5c1a52e477f48e",
+  "bytes": 80300,
+  "durationSec": 13,
+  "textSha256": "372b78ac6bf5fc409d820dcef186f543cfe60081360be5a5d8746df41140ab48",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.955
   }
  },
  "b3b11b8032f8629b13f6f422": {
@@ -6044,20 +6128,6 @@
    "recall": 1
   }
  },
- "b9be47079ba0cac14e38f993": {
-  "file": "audio/spanish/b9be47079ba0cac14e38f993.mp3",
-  "sha256": "92cf6e1df368740a17a7b14aefd9826e59a680fdabc261d2035803f4233ef9c3",
-  "bytes": 66188,
-  "durationSec": 11,
-  "textSha256": "8938ffcaba23db68c959debe366acf8fe61723197cfee424c978b07af168f0eb",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.875
-  }
- },
  "baa8dda9f610d5a66f76391c": {
   "file": "audio/spanish/baa8dda9f610d5a66f76391c.mp3",
   "sha256": "831dbaf6c1dcd116b916dfd2bb94fccab5ea5db41d43ba3a799cf4bac497c14b",
@@ -6070,6 +6140,20 @@
   "listen": {
    "ok": true,
    "recall": 1
+  }
+ },
+ "bac0824e6567bfda0770df30": {
+  "file": "audio/spanish/bac0824e6567bfda0770df30.mp3",
+  "sha256": "1e395f75bb93d7a44d18aa28d34dc09b73953d6783b04f21be7e5ecd2449060d",
+  "bytes": 99884,
+  "durationSec": 17,
+  "textSha256": "157b2964054142931ec6604b6af70f234fd5262bc905bb1e32ffae503ebd919f",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.947
   }
  },
  "bb0046eac34728e87720964a": {
@@ -6169,20 +6253,6 @@
   "listen": {
    "ok": true,
    "recall": 1
-  }
- },
- "bcfa70364a7e3ace0ba1b279": {
-  "file": "audio/spanish/bcfa70364a7e3ace0ba1b279.mp3",
-  "sha256": "da3a4ddcd10a3a46566d20a335457adeb4f08a825039e4363cb83f0dce6c69d5",
-  "bytes": 91676,
-  "durationSec": 15,
-  "textSha256": "de6fa96da75ae4aa73564aec2fbcb34bd825e1790e0daa40c8a8d6ff6a942b6b",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.923
   }
  },
  "bd67478e4a3e886a1cd1ffc2": {
@@ -6312,20 +6382,6 @@
    "recall": 0.9
   }
  },
- "c12e27bf0a62d89910d194d7": {
-  "file": "audio/spanish/c12e27bf0a62d89910d194d7.mp3",
-  "sha256": "525abcbbcf5261d6251717b91d9d5068be3f81c3458324f16f939d92ceeb7737",
-  "bytes": 88364,
-  "durationSec": 15,
-  "textSha256": "1bef63a462b81a3a9787d5465845b8f2f92822fae2041201359b819e929682da",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "c139df319b459f10cf4e00b1": {
   "file": "audio/spanish/c139df319b459f10cf4e00b1.mp3",
   "sha256": "4339b43a374d28c54f2f29a08c9033e369bf6f057afe7deae1543bd9077d9371",
@@ -6368,20 +6424,6 @@
    "recall": 0.909
   }
  },
- "c1d47f628faa7f149d8e1778": {
-  "file": "audio/spanish/c1d47f628faa7f149d8e1778.mp3",
-  "sha256": "f0ce9211f8bdd63c022f5b9119e39ccbde7d90f48422fb07ecb5979f011e6881",
-  "bytes": 82892,
-  "durationSec": 14,
-  "textSha256": "38ff0eda67f77d99babf153b9eb06e50f074d375463e0460b34be12ee7989aaf",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "c217a27d76b4c409265eb871": {
   "file": "audio/spanish/c217a27d76b4c409265eb871.mp3",
   "sha256": "26b91dbe91b44fba47443fed6b7a1692e2cfa278ca9388f91d0056cd9078834b",
@@ -6422,20 +6464,6 @@
   "listen": {
    "ok": true,
    "recall": 1
-  }
- },
- "c49e97c194026dc7e98a7529": {
-  "file": "audio/spanish/c49e97c194026dc7e98a7529.mp3",
-  "sha256": "a55a652c242212685a615a0d5ec518b2590062a0ff4a5b08b3f38efbddbf7ced",
-  "bytes": 76844,
-  "durationSec": 13,
-  "textSha256": "6a4e90311d3f82f40ad5921a438dc872faf67afbe8390982a1c3de3908227fef",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.95
   }
  },
  "c4e152d974a3d0206bf41037": {
@@ -6506,20 +6534,6 @@
   "listen": {
    "ok": true,
    "recall": 0.98
-  }
- },
- "c7347d9b0ab2e0bd43c40d5d": {
-  "file": "audio/spanish/c7347d9b0ab2e0bd43c40d5d.mp3",
-  "sha256": "c7edd967acde8e135aa2aa42fab562de4838840dab7b366e1edac56745002279",
-  "bytes": 75548,
-  "durationSec": 12,
-  "textSha256": "bb965fb95cbb431e46e50303327fc8a07428a7c462d2a3168956711596f2c377",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
   }
  },
  "c7999fb2b4cbc24fe6c6e0b3": {
@@ -6664,20 +6678,6 @@
    "recall": 0.98
   }
  },
- "ca130cae9803d3f05b1ab4d8": {
-  "file": "audio/spanish/ca130cae9803d3f05b1ab4d8.mp3",
-  "sha256": "af3d6164d2f9701faae7681adffb868d0d92145c041625c557616c902144f382",
-  "bytes": 92684,
-  "durationSec": 15,
-  "textSha256": "739f084cb7a9b667317470340b2556ecebacc62ecb74d698c6b65c642d4d6cde",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "ca1831a25783eb336daf3b57": {
   "file": "audio/spanish/ca1831a25783eb336daf3b57.mp3",
   "sha256": "dd72eeaa34e441f56c44261702f6266995d746cd3fb4cd44ded0b9eba847f2fb",
@@ -6777,20 +6777,6 @@
    "recall": 0.947
   }
  },
- "d1a678393476cca68495c714": {
-  "file": "audio/spanish/d1a678393476cca68495c714.mp3",
-  "sha256": "2246e1824f32a48f4ba19c82b2e844de16e2bd4f3ca44b1da271f4d8bc2f5ada",
-  "bytes": 72236,
-  "durationSec": 12,
-  "textSha256": "18ab3fd08f7496a86c7101cbb02c8b083756e9ca366a349d1ac20a372d726920",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "d1e73db2b8bf8c600b2cfaf5": {
   "file": "audio/spanish/d1e73db2b8bf8c600b2cfaf5.mp3",
   "sha256": "dc5f1ec640fade05be8533b0a43a64f1c79833c71c19d16c9ab45c96b268988c",
@@ -6833,20 +6819,6 @@
    "recall": 1
   }
  },
- "d2e061137ae40dd7bfd03ddc": {
-  "file": "audio/spanish/d2e061137ae40dd7bfd03ddc.mp3",
-  "sha256": "d0dad5c69f4728b84bd47a91399c9b750c09be20609410e16e38d5cf7dbf9618",
-  "bytes": 77708,
-  "durationSec": 13,
-  "textSha256": "71a4002b63c77116ae7c3fe885e775754578f934e877c915555f990aa92796b6",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "d2fe729cf845b32dba8440f8": {
   "file": "audio/spanish/d2fe729cf845b32dba8440f8.mp3",
   "sha256": "37ae93212d54b5cc4cdca6603c60b3b42ad4792e15e03c16738aed85aa073138",
@@ -6874,6 +6846,20 @@
   "listen": {
    "ok": true,
    "recall": 0.992
+  }
+ },
+ "d4de27e9589b906e8bc99996": {
+  "file": "audio/spanish/d4de27e9589b906e8bc99996.mp3",
+  "sha256": "b1381cc615a8b29b2d7ec22fd0a228f1bed9304d4430acc75d0134961db9d234",
+  "bytes": 84620,
+  "durationSec": 14,
+  "textSha256": "f9ad9b5274da70af9e29d85d3f564e95f343f6cf1536f778b15afd6340b33210",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.917
   }
  },
  "d5a9767f97f0e8b5c3d4b517": {
@@ -6918,20 +6904,6 @@
    "recall": 1
   }
  },
- "d6faa9c51d10b18cc4bdafca": {
-  "file": "audio/spanish/d6faa9c51d10b18cc4bdafca.mp3",
-  "sha256": "4b46f3a2dcab842ebc41c5420ca91789cfce6ec71aa28c8833990499a64133f5",
-  "bytes": 101180,
-  "durationSec": 17,
-  "textSha256": "3cd0e55adb4a53a6d5f42840144b7ff057656c76a394e56684bff4f3b89252d2",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.926
-  }
- },
  "d70867c95b888e054e925adc": {
   "file": "audio/spanish/d70867c95b888e054e925adc.mp3",
   "sha256": "d984b95be9c85d559f86ed65a0d6617a2e693d4d9e41e5f87344135aaf92b683",
@@ -6960,18 +6932,18 @@
    "recall": 0.952
   }
  },
- "d81219d110c27e41ad3f3cb7": {
-  "file": "audio/spanish/d81219d110c27e41ad3f3cb7.mp3",
-  "sha256": "389c1cff234a7c13cac218ebed2c954c947bf560abf2f1e3fc8cdc3e2de7c20d",
-  "bytes": 93692,
-  "durationSec": 16,
-  "textSha256": "996dbccec6d3ab656c1fa2deeb33f83494f18e89e8c4d37829544a20fe4ea383",
+ "d88f072f2f99ecbf0bfb37b5": {
+  "file": "audio/spanish/d88f072f2f99ecbf0bfb37b5.mp3",
+  "sha256": "97ecaa2a5d65058f099f0d11cac7e5bb0ded798843f037f52e06983e3d025ee4",
+  "bytes": 75260,
+  "durationSec": 12,
+  "textSha256": "2ac8d52f3c21e0f966ee20c30b08b5f85f4a8887db70d34cfc940b21a6b77b78",
   "voices": [
    "es-ES-ElviraNeural"
   ],
   "listen": {
    "ok": true,
-   "recall": 0.964
+   "recall": 0.895
   }
  },
  "d8e3906d12d1eafd57addba6": {
@@ -6988,26 +6960,26 @@
    "recall": 0.929
   }
  },
- "d9453f34994a603aa65e43fa": {
-  "file": "audio/spanish/d9453f34994a603aa65e43fa.mp3",
-  "sha256": "8ee20d0f5af1cf84525d129b8e52d0f9b7588ec25ccead372b6b553b8e5493e9",
-  "bytes": 65180,
-  "durationSec": 11,
-  "textSha256": "ec4cfb8000c51464e455e4a5696f9596dbefdddfdacc1ffc3747dd18f1124c62",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.867
-  }
- },
  "d94dc5025ccd45da9e681e64": {
   "file": "audio/spanish/d94dc5025ccd45da9e681e64.mp3",
   "sha256": "3c555a50c692691a6c14d9a95b5e8cb3366f311d33c1030128de7be0564e3404",
   "bytes": 76556,
   "durationSec": 13,
   "textSha256": "efbb572d7da4100e7a4917136a8fd710dcbcad18a90d67c295dfaff08a109c8b",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
+ "d9bb789ff126011c51f16b55": {
+  "file": "audio/spanish/d9bb789ff126011c51f16b55.mp3",
+  "sha256": "464477f336610bd733a5b1795846a7d21911746bfae315877ae0e68ed0370185",
+  "bytes": 107948,
+  "durationSec": 18,
+  "textSha256": "96805279234da68d27b78c6c34449f6a9ffd32dffa1ac0605472da51aa6596d1",
   "voices": [
    "es-ES-ElviraNeural"
   ],
@@ -7070,6 +7042,20 @@
   "listen": {
    "ok": true,
    "recall": 1
+  }
+ },
+ "da86810b3109cdc12ba0a3bb": {
+  "file": "audio/spanish/da86810b3109cdc12ba0a3bb.mp3",
+  "sha256": "707fcb7c718a01836a0e956e8d6890f5d7e91afc571c87854fbb6422f84acb58",
+  "bytes": 80876,
+  "durationSec": 13,
+  "textSha256": "877335986219b094a115cb2d5a28b35667fdd87fed0ebd76d83cdc000af0544b",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.923
   }
  },
  "daf544623ae43944a7e76364": {
@@ -7254,6 +7240,20 @@
    "recall": 1
   }
  },
+ "df2b8f37ecb3363db478ebe8": {
+  "file": "audio/spanish/df2b8f37ecb3363db478ebe8.mp3",
+  "sha256": "f6f097d1878edc10b3ea85de595023f64ca32025a38aaba72aa8aef1614d0a6b",
+  "bytes": 108956,
+  "durationSec": 18,
+  "textSha256": "89ad822f4ed50e687e7068c8f981ad5c1d4269ec9b0f41843509b3a1fd2ee7a9",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "df75bd3b318b7237ee1f49c7": {
   "file": "audio/spanish/df75bd3b318b7237ee1f49c7.mp3",
   "sha256": "f7ea85b00aec0c3e7e4401d3b62ce5c245b181ee10b9cc6921f6582325445340",
@@ -7366,20 +7366,6 @@
    "recall": 0.765
   }
  },
- "e2d7cba1be1e2729609144da": {
-  "file": "audio/spanish/e2d7cba1be1e2729609144da.mp3",
-  "sha256": "f456416b14fc5363d963d95a2762e85c7f873bbed0daf9db74412babf0aa01fc",
-  "bytes": 96428,
-  "durationSec": 16,
-  "textSha256": "b4be8b7123ad3807251ddbcb51288b1beefb2798dec129f31c9f4396c4e2808f",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "e2fe4a48253361280e10eb1f": {
   "file": "audio/spanish/e2fe4a48253361280e10eb1f.mp3",
   "sha256": "57406141ff5fd8b3cc92741e81423496394aed329b5a7f9db1c75f3abb9b1d2e",
@@ -7478,6 +7464,20 @@
    "recall": 0.921
   }
  },
+ "e5b36e07ca8135e877eb91e6": {
+  "file": "audio/spanish/e5b36e07ca8135e877eb91e6.mp3",
+  "sha256": "987855aa2d5cc72bd8efce2d25436c1c8e5b91a53ac797b3ce8860625b251b0e",
+  "bytes": 109532,
+  "durationSec": 18,
+  "textSha256": "072bba95d4b7ce58bee1590ccb44fd8c1825e9cc1178d8f8c56045a782194d04",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "e67fb0cd258694812ab1c69d": {
   "file": "audio/spanish/e67fb0cd258694812ab1c69d.mp3",
   "sha256": "77571535eed6fdbc3d3527687bfeed64cafc802190b05ce76447f2d458f9dc8e",
@@ -7563,6 +7563,20 @@
    "recall": 0.931
   }
  },
+ "e8c0ffeb876a98d3402778ea": {
+  "file": "audio/spanish/e8c0ffeb876a98d3402778ea.mp3",
+  "sha256": "aa3a3f994d0392ecb504e40c554921447f3b7499ffcad6a1ee80c4c4cc3b8c2c",
+  "bytes": 92252,
+  "durationSec": 15,
+  "textSha256": "4e2441b32ffd054c7e1a0a48e72727cb9f47828f2f53e204bd0433421e57bbdb",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 1
+  }
+ },
  "e8fce80227f48da4736b969c": {
   "file": "audio/spanish/e8fce80227f48da4736b969c.mp3",
   "sha256": "93efd9e9103f9efb49b3b5d7f8cef99939eb13dcfc53e7aa49dec63bff81bc2a",
@@ -7633,32 +7647,18 @@
    "recall": 1
   }
  },
- "eb17f9ef2e4d32009807ce39": {
-  "file": "audio/spanish/eb17f9ef2e4d32009807ce39.mp3",
-  "sha256": "9c2fdae7ce9cc1315a51abbdc54dfe0e79d2a60966bb8da40998edebad02b78b",
-  "bytes": 87500,
-  "durationSec": 14,
-  "textSha256": "a784f6dc8e80af5060c9a9d85535ee0f86b74f0719c8129943390d86a96f9b46",
+ "eb22e9a03cc587f3305a0e67": {
+  "file": "audio/spanish/eb22e9a03cc587f3305a0e67.mp3",
+  "sha256": "97f45cc64cc13a75f99ebd3bcd5bccf10b97cdf4d6c8f086e47a384f4a2acb7f",
+  "bytes": 76988,
+  "durationSec": 13,
+  "textSha256": "3492819effe2c19b2f29a2eda547e835c530f662f78e9ab16e960288f46696ab",
   "voices": [
    "es-ES-ElviraNeural"
   ],
   "listen": {
    "ok": true,
-   "recall": 0.929
-  }
- },
- "eb92d115cae0e1c975544af4": {
-  "file": "audio/spanish/eb92d115cae0e1c975544af4.mp3",
-  "sha256": "ec7cbbf13a255d76ea636b1eb356eb33ac2770454c942791c226585639aaa173",
-  "bytes": 84764,
-  "durationSec": 14,
-  "textSha256": "5fda6a1937f99638dbe8f783c2f17f91c625c6df1e1a5130eeafa5bbdd68c8a5",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.926
+   "recall": 0.905
   }
  },
  "ebc12ab73a152f66bcd3092a": {
@@ -7701,6 +7701,20 @@
   "listen": {
    "ok": true,
    "recall": 0.9
+  }
+ },
+ "ec90d41505d40b9714c38b79": {
+  "file": "audio/spanish/ec90d41505d40b9714c38b79.mp3",
+  "sha256": "c794e60511c2c9c0a277e7eb277cdbcb674418d70360386dbd964af37a22b587",
+  "bytes": 73820,
+  "durationSec": 12,
+  "textSha256": "15f30053ed02396bcd75fd6a1a64d78dc26c84c92ffbe61a80ac767cb69d2a22",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.95
   }
  },
  "ec9d2e47c2a430029926bad0": {
@@ -8082,20 +8096,6 @@
    "recall": 0.96
   }
  },
- "f708e302c726d9477598a06d": {
-  "file": "audio/spanish/f708e302c726d9477598a06d.mp3",
-  "sha256": "8701ce8f9d890a89400cff9048d18b7ba4272d016c616069dbd0186fe66dc8cb",
-  "bytes": 69068,
-  "durationSec": 11,
-  "textSha256": "9b8022776526cfd841a08a5946b4b639fc3f23868ef7b992f3220001a971392e",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 1
-  }
- },
  "f865102d1fd421222bcc27e9": {
   "file": "audio/spanish/f865102d1fd421222bcc27e9.mp3",
   "sha256": "f689c70144e784752504e1170e432a35d6afa9fc2bf601a62595c6cc2ea59298",
@@ -8194,6 +8194,20 @@
    "recall": 0.982
   }
  },
+ "fc7c16f697c8accd451478ca": {
+  "file": "audio/spanish/fc7c16f697c8accd451478ca.mp3",
+  "sha256": "862bd57124a9eba1591b641589c96bf83935c9ba172b132d372b9477a8f07b58",
+  "bytes": 90524,
+  "durationSec": 15,
+  "textSha256": "0b6ecfad791135cdaac6749049e858fae6d30c5a18f7c4d4a741894154407f56",
+  "voices": [
+   "es-ES-ElviraNeural"
+  ],
+  "listen": {
+   "ok": true,
+   "recall": 0.962
+  }
+ },
  "fceb166f0c3cdae02b4f8117": {
   "file": "audio/spanish/fceb166f0c3cdae02b4f8117.mp3",
   "sha256": "9b9de52d6e9585bfa3894f5d8db6fdd211e64346fcebccac252b12f80afa7cef",
@@ -8206,20 +8220,6 @@
   "listen": {
    "ok": true,
    "recall": 0.867
-  }
- },
- "fd54033eadaf6c30869beeaa": {
-  "file": "audio/spanish/fd54033eadaf6c30869beeaa.mp3",
-  "sha256": "d5eeff426d8d360579c30e860d9aa37dad7f15fcd537eae39dadc94ad3efcd7d",
-  "bytes": 76124,
-  "durationSec": 13,
-  "textSha256": "c849b3e417679d771be08cbb23eb3d3230cabf8da6c10604eeb0ff2e3e677a37",
-  "voices": [
-   "es-ES-ElviraNeural"
-  ],
-  "listen": {
-   "ok": true,
-   "recall": 0.864
   }
  },
  "fda7d64093d2e8338cb8a4a5": {

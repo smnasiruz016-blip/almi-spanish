@@ -761,11 +761,11 @@
         {
           "id": "q1",
           "kind": "mcq",
-          "stem": "¿En qué año se aprobó la Constitución española que está actualmente vigente?",
+          "stem": "Las constituciones de 1812 y de 1931 ya no rigen. ¿De qué año es la Constitución que está en vigor?",
           "options": [
             { "id": "a", "text": "1978" },
-            { "id": "b", "text": "1812" },
-            { "id": "c", "text": "1931" }
+            { "id": "b", "text": "1876" },
+            { "id": "c", "text": "1869" }
           ],
           "answer": "a"
         }

@@ -223,8 +223,8 @@
 "timeSensitive": false,
 "passages": [{ "id": "p1", "body": "El Gobierno elabora las cuentas, pero otro órgano las aprueba." }],
 "questions": [
-{ "id": "q1", "kind": "mcq", "stem": "¿Quién examina, enmienda y aprueba los Presupuestos Generales del Estado?",
-"options": [{"id":"a","text":"Las Cortes Generales"},{"id":"b","text":"El Consejo General del Poder Judicial"},{"id":"c","text":"La Audiencia Nacional"}],
+{ "id": "q1", "kind": "mcq", "stem": "El Gobierno prepara los Presupuestos Generales del Estado, pero ¿qué órgano los debate y les da su aprobación?",
+"options": [{"id":"a","text":"Las Cortes Generales"},{"id":"b","text":"El Banco de España"},{"id":"c","text":"La Audiencia Nacional"}],
 "answer": "a" }
 ]
 }

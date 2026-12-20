@@ -10,13 +10,6 @@
  "passed": 586,
  "failed": 5,
  "clips": {
-  "009977bd7b153620d356712a": {
-   "key": "live cmr2lbntl003hqoasjfcvj848 read-aloud",
-   "ok": true,
-   "recall": 0.952,
-   "longestGap": 1,
-   "ear": "third"
-  },
   "0140cd63d54938151d7cee8e": {
    "key": "live cmr2lezc00077qoasl4fwjmtn read-aloud",
    "ok": true,
@@ -28,6 +21,13 @@
    "key": "rr481-dele-b1-m1-co tarea 1 audio 6",
    "ok": true,
    "recall": 0.962,
+   "longestGap": 1,
+   "ear": "first"
+  },
+  "033590ed4a92a4616b5da3fa": {
+   "key": "live cmr2lbu0g003oqoas8h99r73t read-aloud",
+   "ok": true,
+   "recall": 0.95,
    "longestGap": 1,
    "ear": "first"
   },
@@ -44,13 +44,6 @@
    "recall": 1,
    "longestGap": 0,
    "ear": "second"
-  },
-  "0475c2eb5b68ea039230e47f": {
-   "key": "live cmr2le4g70069qoasi8lwgctr read-aloud",
-   "ok": true,
-   "recall": 0.882,
-   "longestGap": 2,
-   "ear": "first"
   },
   "04dd9ff80f486bb5b3bb0f23": {
    "key": "rr481-ccse-n13 read-aloud",
@@ -121,6 +114,13 @@
    "recall": 0.917,
    "longestGap": 2,
    "ear": "second"
+  },
+  "0874cb5c4ca63a7ca2cf0141": {
+   "key": "live cmr2lbkbi003dqoasi3mo503a read-aloud",
+   "ok": true,
+   "recall": 0.913,
+   "longestGap": 2,
+   "ear": "third"
   },
   "087a95c00c1531d1eb8c5002": {
    "key": "rr481-dele-b1-m2-co tarea 4 audio 4",
@@ -346,6 +346,13 @@
    "longestGap": 0,
    "ear": "first"
   },
+  "159f2d38269fd3e0ead7065e": {
+   "key": "live cmr2lffz8007qqoasey1zwwj3 read-aloud",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "first"
+  },
   "165385fd43c71ab691334549": {
    "key": "live cmr2ldc2g005dqoashlstzh3f read-aloud",
    "ok": true,
@@ -369,6 +376,13 @@
   },
   "175a97eb3127e9997a477162": {
    "key": "rr481-dele-a2-m1-co tarea 4 audio 7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
+  "175c21ad43adb64dca7719a1": {
+   "key": "live rr425-ccse-t3-ccse#1#t1-2 read-aloud",
    "ok": true,
    "recall": 1,
    "longestGap": 0,
@@ -479,13 +493,6 @@
    "longestGap": 2,
    "ear": "second"
   },
-  "1c75d445041e685b5de2b7fc": {
-   "key": "live rr425-ccse-t3-ccse#1#t1-7 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "1cee7520ac0f33dcbe7517bb": {
    "key": "live cmr2le8zv006eqoasqglwad9w read-aloud",
    "ok": true,
@@ -560,13 +567,6 @@
    "key": "live cmr2lauji002qqoas4daw7b1u read-aloud",
    "ok": true,
    "recall": 0.931,
-   "longestGap": 1,
-   "ear": "second"
-  },
-  "23a821915d1b0f80ac3223a9": {
-   "key": "live cmr2la8an0021qoas0r6yl15m read-aloud",
-   "ok": true,
-   "recall": 0.96,
    "longestGap": 1,
    "ear": "second"
   },
@@ -668,13 +668,6 @@
    "longestGap": 0,
    "ear": "first"
   },
-  "2a790c48c70e3e795f7df3b6": {
-   "key": "live cmr2lbre7003lqoaswecmezn3 read-aloud",
-   "ok": true,
-   "recall": 0.909,
-   "longestGap": 2,
-   "ear": "fourth"
-  },
   "2a88dcca38dde8d03557156a": {
    "key": "rr481-dele-a2-m1-co tarea 2 audio 6",
    "ok": true,
@@ -702,13 +695,6 @@
    "recall": 1,
    "longestGap": 0,
    "ear": "second"
-  },
-  "2c67396d20a4e2b739faf2b2": {
-   "key": "live cmr2lbu0g003oqoas8h99r73t read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "third"
   },
   "2d03e6a9ee38e2197ab68b8e": {
    "key": "live cmr2l9s80001jqoas4lqc59sv read-aloud",
@@ -750,6 +736,13 @@
    "ok": true,
    "recall": 0.895,
    "longestGap": 2,
+   "ear": "first"
+  },
+  "2fb8765d4c11f572c845f91c": {
+   "key": "live rr425-ccse-t3-ccse#1#t1-5 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
    "ear": "first"
   },
   "30018dfb42c7f5c47d9e13fb": {
@@ -871,6 +864,13 @@
    "longestGap": 2,
    "ear": "second"
   },
+  "353e4644733a6796bbd9b12c": {
+   "key": "live cmr2l9dr10013qoass5c6vztm read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "3562b2c4ee5b182f0b8a633e": {
    "key": "rr481-ccse-n30 read-aloud",
    "ok": true,
@@ -912,6 +912,13 @@
    "recall": 0.92,
    "longestGap": 1,
    "ear": "second"
+  },
+  "36e60455a39480eff18cd08b": {
+   "key": "live cmr2ldl3e005nqoaszduwby7s read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
   },
   "37146f7a43b3ced8f0f52f96": {
    "key": "live cmr2lepog006xqoasbhiioxwn read-aloud",
@@ -976,19 +983,19 @@
    "longestGap": 1,
    "ear": "second"
   },
-  "3b0d623c1f9d7f6dad07589b": {
-   "key": "live cmr2laoz5002kqoasl1v71rf4 read-aloud",
-   "ok": true,
-   "recall": 0.977,
-   "longestGap": 1,
-   "ear": "second"
-  },
   "3c13b47be47ef1b7a71ec8fd": {
    "key": "live rr425-ccse-t4-ccse#5#t5-3 read-aloud",
    "ok": true,
    "recall": 0.957,
    "longestGap": 1,
    "ear": "second"
+  },
+  "3cfea183221cea120f423621": {
+   "key": "live rr425-ccse-t4-ccse#2#t2-2 read-aloud",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "first"
   },
   "3d284a72ca51b5b49d6c25ac": {
    "key": "rr481-ccse-n36 read-aloud",
@@ -1214,6 +1221,13 @@
    "longestGap": 1,
    "ear": "first"
   },
+  "47c509c434a7ac1a10b3661c": {
+   "key": "live rr425-ccse-t2-ccse#5#t5-3 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "47e5b3d6162955f43a88c103": {
    "key": "rr481-dele-b1-m2-co tarea 2 audio 1",
    "ok": true,
@@ -1368,6 +1382,13 @@
    "longestGap": 1,
    "ear": "second"
   },
+  "521651ed84c98bc5ae4e7a0e": {
+   "key": "live rr425-ccse-t4-ccse#5#t5-5 read-aloud",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "first"
+  },
   "53b805fc1f184b31d96f2de6": {
    "key": "live cmr2lfchk007mqoasfuhlzg2d read-aloud",
    "ok": true,
@@ -1379,6 +1400,13 @@
    "key": "rr481-dele-a2-m2-co tarea 4 audio 4",
    "ok": true,
    "recall": 0.972,
+   "longestGap": 1,
+   "ear": "first"
+  },
+  "548647fd2a7bb0ed40cfe772": {
+   "key": "live rr425-ccse-t1-ccse#5#t5-1 read-aloud",
+   "ok": true,
+   "recall": 0.933,
    "longestGap": 1,
    "ear": "first"
   },
@@ -1430,6 +1458,13 @@
    "recall": 1,
    "longestGap": 0,
    "ear": "second"
+  },
+  "55ec6ee20374314005b55359": {
+   "key": "live rr425-ccse-t3-ccse#1#t1-7 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
   },
   "55fd636d56d4029f0f3dd303": {
    "key": "live cmr2l924w000qqoashmoepor7 read-aloud",
@@ -1507,13 +1542,6 @@
    "recall": 0.947,
    "longestGap": 1,
    "ear": "second"
-  },
-  "5d583ffcaaf3c6c7a40b85f7": {
-   "key": "live cmr2lfn8u007yqoas5n042yyr read-aloud",
-   "ok": true,
-   "recall": 0.857,
-   "longestGap": 2,
-   "ear": "first"
   },
   "5dce8bf8be7d515d7bbe51a6": {
    "key": "rr481-dele-b2-m1-co tarea 5 audio 1",
@@ -1704,12 +1732,12 @@
    "longestGap": 0,
    "ear": "second"
   },
-  "69ac76862a98fe5b479316dc": {
-   "key": "live cmr2le2pk0067qoasyhjw8ui3 read-aloud",
+  "69dbf230d89a53826ee9b88d": {
+   "key": "live rr425-ccse-t4-ccse#3#t3-1 read-aloud",
    "ok": true,
-   "recall": 0.941,
+   "recall": 0.955,
    "longestGap": 1,
-   "ear": "second"
+   "ear": "first"
   },
   "6a1e0d6e3be888bc549b36d7": {
    "key": "rr481-ccse-n43 read-aloud",
@@ -1753,6 +1781,13 @@
    "longestGap": 1,
    "ear": "second"
   },
+  "6cb567271cd7c234f8fe8567": {
+   "key": "live cmr2l9wm5001oqoasgewhp489 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "6d07b27c3c1fff997296a7e1": {
    "key": "live cmr2ldrab005uqoas8p8ulajl read-aloud",
    "ok": true,
@@ -1765,13 +1800,6 @@
    "ok": true,
    "recall": 0.944,
    "longestGap": 1,
-   "ear": "second"
-  },
-  "6d25d8dc9b9548e2371f5668": {
-   "key": "live cmr2l9dr10013qoass5c6vztm read-aloud",
-   "ok": true,
-   "recall": 0.88,
-   "longestGap": 3,
    "ear": "second"
   },
   "6dc1a7708a9f3fc7791246e7": {
@@ -1872,13 +1900,6 @@
    "longestGap": 1,
    "ear": "second"
   },
-  "74bdbe1af29350bbb5b0a0f9": {
-   "key": "live rr425-ccse-t1-ccse#3#t3-1 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "74c918d7a970742f39d5ba96": {
    "key": "rr481-dele-b2-m1-co tarea 4 audio 1",
    "ok": true,
@@ -1949,12 +1970,12 @@
    "longestGap": 0,
    "ear": "first"
   },
-  "7af73cfcda78a333ec08283d": {
-   "key": "live cmr2lbikd003bqoas09bqmyze read-aloud",
+  "7af1b41072b70070e1c822b2": {
+   "key": "live cmr2le4g70069qoasi8lwgctr read-aloud",
    "ok": true,
-   "recall": 0.941,
-   "longestGap": 1,
-   "ear": "second"
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "third"
   },
   "7b4e985ca73b692624bbe722": {
    "key": "live cmr2lccm40049qoasbr19lk0n read-aloud",
@@ -1972,13 +1993,6 @@
   },
   "7bbc8817333097fa0b330f2a": {
    "key": "rr481-ccse-n05 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
-  "7bc92976b9b7efc0f6b9dad0": {
-   "key": "live rr425-ccse-t4-ccse#5#t5-2 read-aloud",
    "ok": true,
    "recall": 1,
    "longestGap": 0,
@@ -2082,6 +2096,13 @@
    "longestGap": 3,
    "ear": "second"
   },
+  "8108cce83470e0fe06157ff2": {
+   "key": "live cmr2laoz5002kqoasl1v71rf4 read-aloud",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 1,
+   "ear": "first"
+  },
   "813bbde3c312f2b7af0e0351": {
    "key": "live cmr2lf5fn007eqoasqoj2rkbo read-aloud",
    "ok": true,
@@ -2159,13 +2180,6 @@
    "longestGap": 0,
    "ear": "first"
   },
-  "841b655d775adbe652473013": {
-   "key": "live cmr2l8w0v000jqoasnlybwmxn read-aloud",
-   "ok": true,
-   "recall": 0.857,
-   "longestGap": 3,
-   "ear": "second"
-  },
   "8454e321bafb6e1ba6f06e65": {
    "key": "live cmr2lbxih003sqoasu36wvrsf read-aloud",
    "ok": true,
@@ -2179,6 +2193,13 @@
    "recall": 1,
    "longestGap": 0,
    "ear": "second"
+  },
+  "848ba6c01710a6b044ba67b8": {
+   "key": "live cmr2l8w0v000jqoasnlybwmxn read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
   },
   "84d2caf3ac61c181bfed1f7a": {
    "key": "live cmr2le72f006cqoasqi3zzl7g read-aloud",
@@ -2255,13 +2276,6 @@
    "ok": true,
    "recall": 1,
    "longestGap": 0,
-   "ear": "second"
-  },
-  "8a1a3f6cc86a4f5b87c36a09": {
-   "key": "live rr425-ccse-t1-ccse#1#t1-5 read-aloud",
-   "ok": true,
-   "recall": 0.905,
-   "longestGap": 2,
    "ear": "second"
   },
   "8a2dba999e76a224f0dd143c": {
@@ -2348,15 +2362,15 @@
    "longestGap": 0,
    "ear": "second"
   },
-  "8e86200d3546f7897886fcf5": {
-   "key": "live cmr2laco20026qoasuhjlzshj read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "8f24badc2c46e4cd7cde03c5": {
    "key": "live cmr2lf07c0078qoasv6ukh6gg read-aloud",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "second"
+  },
+  "8f2a992189404fa274a2c44d": {
+   "key": "live rr425-ccse-t4-ccse#1#t1-9 read-aloud",
    "ok": true,
    "recall": 0.962,
    "longestGap": 1,
@@ -2432,6 +2446,13 @@
    "longestGap": 0,
    "ear": "first"
   },
+  "948fbbfae6ce10676e0f2746": {
+   "key": "live rr425-ccse-t4-ccse#5#t5-2 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "9659a15d86a64894dff85f60": {
    "key": "live cmr2lf84o007hqoas7yn2okl4 read-aloud",
    "ok": true,
@@ -2474,19 +2495,19 @@
    "longestGap": 2,
    "ear": "second"
   },
-  "9816be8b7e8b607dc09ee68b": {
-   "key": "live rr425-ccse-t1-ccse#5#t5-1 read-aloud",
-   "ok": true,
-   "recall": 0.96,
-   "longestGap": 1,
-   "ear": "second"
-  },
   "981ea81fd23a4be00640cd50": {
    "key": "live rr425-ccse-t4-ccse#1#t1-6 read-aloud",
    "ok": true,
    "recall": 0.909,
    "longestGap": 2,
    "ear": "second"
+  },
+  "98597d2c2712048aef622c83": {
+   "key": "live cmr2lbre7003lqoaswecmezn3 read-aloud",
+   "ok": true,
+   "recall": 0.852,
+   "longestGap": 4,
+   "ear": "first"
   },
   "98876b7f5a3102b710f0b30c": {
    "key": "live cmr2ldcxv005eqoas3snjkanj read-aloud",
@@ -2600,6 +2621,13 @@
    "longestGap": 1,
    "ear": "second"
   },
+  "a02ed80849e617ea5b74bf58": {
+   "key": "live cmr2lboox003iqoaso60etbij read-aloud",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "first"
+  },
   "a1d374225de455f912d125e0": {
    "key": "live rr425-ccse-t1-ccse#1#t1-8 read-aloud",
    "ok": true,
@@ -2616,13 +2644,6 @@
   },
   "a23fa89fe4c485b04ecd90ea": {
    "key": "live rr425-ccse-t4-ccse#4#t4-1 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
-  "a259bfb543b38a730169fdab": {
-   "key": "live rr425-ccse-t3-ccse#1#t1-2 read-aloud",
    "ok": true,
    "recall": 1,
    "longestGap": 0,
@@ -2656,6 +2677,13 @@
    "longestGap": 0,
    "ear": "first"
   },
+  "a48533387588f236cead79c2": {
+   "key": "live rr425-ccse-t1-ccse#1#t1-5 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "a4ea02de20954b595b53d7c1": {
    "key": "live cmr2l8v5d000iqoasdbtdh8cd read-aloud",
    "ok": true,
@@ -2670,12 +2698,12 @@
    "longestGap": 1,
    "ear": "second"
   },
-  "a66505b6896340375529200d": {
-   "key": "live rr425-ccse-t4-ccse#2#t2-2 read-aloud",
+  "a6b3c19363b3721770471dad": {
+   "key": "live cmr2lfn8u007yqoas5n042yyr read-aloud",
    "ok": true,
-   "recall": 0.917,
-   "longestGap": 1,
-   "ear": "second"
+   "recall": 0.867,
+   "longestGap": 2,
+   "ear": "third"
   },
   "a7cb2b66342606fd3949fcdd": {
    "key": "live cmr2lclfi004jqoasg3y2vvv5 read-aloud",
@@ -2683,13 +2711,6 @@
    "recall": 0.941,
    "longestGap": 1,
    "ear": "first"
-  },
-  "a7dbcd4caa367ad50bcc94da": {
-   "key": "live cmr2lffz8007qqoasey1zwwj3 read-aloud",
-   "ok": true,
-   "recall": 0.958,
-   "longestGap": 1,
-   "ear": "second"
   },
   "a8754446270412b1429fd84e": {
    "key": "rr481-dele-b1-m2-co tarea 1 audio 6",
@@ -2704,6 +2725,13 @@
    "recall": 1,
    "longestGap": 0,
    "ear": "fourth"
+  },
+  "a8b480d4c397dd2baaf1dc81": {
+   "key": "live cmr2lbikd003bqoas09bqmyze read-aloud",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "first"
   },
   "a90722c4edc6f73e4a6da362": {
    "key": "live rr425-ccse-t5-ccse#2#t2-2 read-aloud",
@@ -2732,13 +2760,6 @@
    "recall": 1,
    "longestGap": 0,
    "ear": "first"
-  },
-  "aac2d30f8a011b6980d77ad6": {
-   "key": "live rr425-ccse-t2-ccse#3#t3-2 read-aloud",
-   "ok": true,
-   "recall": 0.955,
-   "longestGap": 1,
-   "ear": "second"
   },
   "aad97c545b97c31a2ac4ee2b": {
    "key": "rr481-ccse-n35 read-aloud",
@@ -2880,6 +2901,13 @@
    "longestGap": 0,
    "ear": "first"
   },
+  "b114750968be213b6ea5e7c7": {
+   "key": "live cmr2l8rn8000eqoas3000kp7x read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "fourth"
+  },
   "b13494052275e079a12772f0": {
    "key": "live cmr2la96e0022qoasmbx4itg1 read-aloud",
    "ok": true,
@@ -2893,6 +2921,13 @@
    "recall": 0.912,
    "longestGap": 2,
    "ear": "second"
+  },
+  "b1b137ec17c7c04ce0eda06f": {
+   "key": "live cmr2le2pk0067qoasyhjw8ui3 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "fourth"
   },
   "b1e1526b2477f64daa1bff63": {
    "key": "rr481-ccse-n26 read-aloud",
@@ -2921,6 +2956,13 @@
    "recall": 0.97,
    "longestGap": 1,
    "ear": "second"
+  },
+  "b2e6dffc002e45a3acfbf7f7": {
+   "key": "live cmr2laco20026qoasuhjlzshj read-aloud",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "fourth"
   },
   "b3b11b8032f8629b13f6f422": {
    "key": "live rr425-ccse-t1-ccse#2#t2-3 read-aloud",
@@ -3020,19 +3062,19 @@
    "longestGap": 0,
    "ear": "second"
   },
-  "b9be47079ba0cac14e38f993": {
-   "key": "live cmr2lbkbi003dqoasi3mo503a read-aloud",
-   "ok": true,
-   "recall": 0.875,
-   "longestGap": 2,
-   "ear": "third"
-  },
   "baa8dda9f610d5a66f76391c": {
    "key": "live cmr2lem6d006tqoas2c643rtc read-aloud",
    "ok": true,
    "recall": 1,
    "longestGap": 0,
    "ear": "first"
+  },
+  "bac0824e6567bfda0770df30": {
+   "key": "live rr425-ccse-t1-ccse#3#t3-1 read-aloud",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 1,
+   "ear": "second"
   },
   "bb0046eac34728e87720964a": {
    "key": "live rr425-ccse-t2-ccse#5#t5-1 read-aloud",
@@ -3081,13 +3123,6 @@
    "ok": true,
    "recall": 1,
    "longestGap": 0,
-   "ear": "second"
-  },
-  "bcfa70364a7e3ace0ba1b279": {
-   "key": "live rr425-ccse-t3-ccse#4#t4-2 read-aloud",
-   "ok": true,
-   "recall": 0.923,
-   "longestGap": 1,
    "ear": "second"
   },
   "bd67478e4a3e886a1cd1ffc2": {
@@ -3153,13 +3188,6 @@
    "longestGap": 2,
    "ear": "second"
   },
-  "c12e27bf0a62d89910d194d7": {
-   "key": "live rr425-ccse-t3-ccse#1#t1-5 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "c139df319b459f10cf4e00b1": {
    "key": "rr481-ccse-n21 read-aloud",
    "ok": true,
@@ -3181,13 +3209,6 @@
    "longestGap": 1,
    "ear": "second"
   },
-  "c1d47f628faa7f149d8e1778": {
-   "key": "live cmr2l8g290001qoas0dcaebe7 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "c217a27d76b4c409265eb871": {
    "key": "live cmr2lc4kr0040qoas4852w0rq read-aloud",
    "ok": true,
@@ -3207,13 +3228,6 @@
    "ok": true,
    "recall": 1,
    "longestGap": 0,
-   "ear": "second"
-  },
-  "c49e97c194026dc7e98a7529": {
-   "key": "live rr425-ccse-t4-ccse#5#t5-5 read-aloud",
-   "ok": true,
-   "recall": 0.95,
-   "longestGap": 1,
    "ear": "second"
   },
   "c4e152d974a3d0206bf41037": {
@@ -3250,13 +3264,6 @@
    "recall": 0.98,
    "longestGap": 1,
    "ear": "first"
-  },
-  "c7347d9b0ab2e0bd43c40d5d": {
-   "key": "live rr425-ccse-t4-ccse#3#t3-1 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
   },
   "c7999fb2b4cbc24fe6c6e0b3": {
    "key": "live cmr2lazs5002wqoasxcm2mi18 read-aloud",
@@ -3328,13 +3335,6 @@
    "longestGap": 1,
    "ear": "first"
   },
-  "ca130cae9803d3f05b1ab4d8": {
-   "key": "live rr425-ccse-t2-ccse#5#t5-3 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "ca1831a25783eb336daf3b57": {
    "key": "rr481-ccse-n57 read-aloud",
    "ok": true,
@@ -3384,13 +3384,6 @@
    "longestGap": 1,
    "ear": "third"
   },
-  "d1a678393476cca68495c714": {
-   "key": "live cmr2lboox003iqoaso60etbij read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "d1e73db2b8bf8c600b2cfaf5": {
    "key": "live cmr2ladjf0027qoask43gkkik read-aloud",
    "ok": true,
@@ -3412,13 +3405,6 @@
    "longestGap": 0,
    "ear": "second"
   },
-  "d2e061137ae40dd7bfd03ddc": {
-   "key": "live rr425-ccse-t4-ccse#1#t1-9 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "d2fe729cf845b32dba8440f8": {
    "key": "live cmr2l933w000rqoasoqx8dkx4 read-aloud",
    "ok": true,
@@ -3432,6 +3418,13 @@
    "recall": 0.992,
    "longestGap": 2,
    "ear": "second"
+  },
+  "d4de27e9589b906e8bc99996": {
+   "key": "live cmr2l8g290001qoas0dcaebe7 read-aloud",
+   "ok": true,
+   "recall": 0.917,
+   "longestGap": 1,
+   "ear": "first"
   },
   "d5a9767f97f0e8b5c3d4b517": {
    "key": "live cmr2lc5g50041qoasc93dxncn read-aloud",
@@ -3454,13 +3447,6 @@
    "longestGap": 0,
    "ear": "third"
   },
-  "d6faa9c51d10b18cc4bdafca": {
-   "key": "live rr425-ccse-t2-ccse#1#t1-2 read-aloud",
-   "ok": true,
-   "recall": 0.926,
-   "longestGap": 2,
-   "ear": "second"
-  },
   "d70867c95b888e054e925adc": {
    "key": "live cmr2l96lf000vqoas47mj3391 read-aloud",
    "ok": true,
@@ -3475,12 +3461,12 @@
    "longestGap": 1,
    "ear": "second"
   },
-  "d81219d110c27e41ad3f3cb7": {
-   "key": "live cmr2le00d0064qoas2maytlo6 read-aloud",
+  "d88f072f2f99ecbf0bfb37b5": {
+   "key": "live cmr2la8an0021qoas0r6yl15m read-aloud",
    "ok": true,
-   "recall": 0.964,
+   "recall": 0.895,
    "longestGap": 1,
-   "ear": "second"
+   "ear": "first"
   },
   "d8e3906d12d1eafd57addba6": {
    "key": "live cmr2lcbqa0048qoasv9reqzux read-aloud",
@@ -3489,19 +3475,19 @@
    "longestGap": 2,
    "ear": "second"
   },
-  "d9453f34994a603aa65e43fa": {
-   "key": "live rr425-ccse-t4-ccse#1#t1-10 read-aloud",
-   "ok": true,
-   "recall": 0.867,
-   "longestGap": 1,
-   "ear": "second"
-  },
   "d94dc5025ccd45da9e681e64": {
    "key": "live cmr2l8jjs0005qoass1bdahxu read-aloud",
    "ok": true,
    "recall": 1,
    "longestGap": 0,
    "ear": "third"
+  },
+  "d9bb789ff126011c51f16b55": {
+   "key": "live rr425-ccse-t3-ccse#4#t4-2 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
   },
   "d9c0069c9406d57583a3e2db": {
    "key": "live cmr2l9i7m0018qoas2gt1gv5f read-aloud",
@@ -3529,6 +3515,13 @@
    "ok": true,
    "recall": 1,
    "longestGap": 0,
+   "ear": "first"
+  },
+  "da86810b3109cdc12ba0a3bb": {
+   "key": "live rr425-ccse-t2-ccse#1#t1-2 read-aloud",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 1,
    "ear": "first"
   },
   "daf544623ae43944a7e76364": {
@@ -3622,6 +3615,13 @@
    "longestGap": 0,
    "ear": "second"
   },
+  "df2b8f37ecb3363db478ebe8": {
+   "key": "live cmr2le00d0064qoas2maytlo6 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "df75bd3b318b7237ee1f49c7": {
    "key": "live rr425-ccse-t5-ccse#1#t1-1 read-aloud",
    "ok": true,
@@ -3678,13 +3678,6 @@
    "longestGap": 3,
    "ear": "first"
   },
-  "e2d7cba1be1e2729609144da": {
-   "key": "live rr425-ccse-t1-ccse#1#t1-6 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "e2fe4a48253361280e10eb1f": {
    "key": "rr481-dele-b1-m1-co tarea 1 audio 1",
    "ok": true,
@@ -3734,6 +3727,13 @@
    "longestGap": 1,
    "ear": "first"
   },
+  "e5b36e07ca8135e877eb91e6": {
+   "key": "live rr425-ccse-t1-ccse#1#t1-6 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "e67fb0cd258694812ab1c69d": {
    "key": "live cmr2lflhw007wqoaschqcnq42 read-aloud",
    "ok": true,
@@ -3776,6 +3776,13 @@
    "longestGap": 2,
    "ear": "second"
   },
+  "e8c0ffeb876a98d3402778ea": {
+   "key": "live rr425-ccse-t4-ccse#1#t1-10 read-aloud",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "first"
+  },
   "e8fce80227f48da4736b969c": {
    "key": "live cmr2lb2hb002zqoas5elfum4j read-aloud",
    "ok": true,
@@ -3811,19 +3818,12 @@
    "longestGap": 0,
    "ear": "second"
   },
-  "eb17f9ef2e4d32009807ce39": {
-   "key": "live cmr2ldl3e005nqoaszduwby7s read-aloud",
+  "eb22e9a03cc587f3305a0e67": {
+   "key": "live rr425-ccse-t2-ccse#3#t3-2 read-aloud",
    "ok": true,
-   "recall": 0.929,
+   "recall": 0.905,
    "longestGap": 1,
-   "ear": "second"
-  },
-  "eb92d115cae0e1c975544af4": {
-   "key": "live cmr2l9wm5001oqoasgewhp489 read-aloud",
-   "ok": true,
-   "recall": 0.926,
-   "longestGap": 1,
-   "ear": "second"
+   "ear": "first"
   },
   "ebc12ab73a152f66bcd3092a": {
    "key": "rr481-ccse-n19 read-aloud",
@@ -3845,6 +3845,13 @@
    "recall": 0.9,
    "longestGap": 1,
    "ear": "second"
+  },
+  "ec90d41505d40b9714c38b79": {
+   "key": "live cmr2l8gxn0002qoasf0xk1cp4 read-aloud",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "first"
   },
   "ec9d2e47c2a430029926bad0": {
    "key": "live rr425-ccse-t1-ccse#1#t1-10 read-aloud",
@@ -4035,13 +4042,6 @@
    "longestGap": 1,
    "ear": "second"
   },
-  "f708e302c726d9477598a06d": {
-   "key": "live cmr2l8gxn0002qoasf0xk1cp4 read-aloud",
-   "ok": true,
-   "recall": 1,
-   "longestGap": 0,
-   "ear": "second"
-  },
   "f865102d1fd421222bcc27e9": {
    "key": "live rr425-ccse-t5-ccse#3#t3-2 read-aloud",
    "ok": true,
@@ -4091,18 +4091,18 @@
    "longestGap": 1,
    "ear": "first"
   },
+  "fc7c16f697c8accd451478ca": {
+   "key": "live cmr2lbntl003hqoasjfcvj848 read-aloud",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "third"
+  },
   "fceb166f0c3cdae02b4f8117": {
    "key": "live cmr2lg3wk008hqoasehidecgj read-aloud",
    "ok": true,
    "recall": 0.867,
    "longestGap": 1,
-   "ear": "second"
-  },
-  "fd54033eadaf6c30869beeaa": {
-   "key": "live cmr2l8rn8000eqoas3000kp7x read-aloud",
-   "ok": true,
-   "recall": 0.864,
-   "longestGap": 2,
    "ear": "second"
   },
   "fda7d64093d2e8338cb8a4a5": {

@@ -22,29 +22,29 @@
   },
   {
    "where": "cmr2l8g290001qoas0dcaebe7",
-   "stem": "¿Quién es el Jefe del Estado en España?",
+   "stem": "La Jefatura del Estado español corresponde, según la Constitución, a…",
    "options": [
     {
      "id": "a",
-     "text": "El presidente del Gobierno"
+     "text": "quien gane las elecciones generales"
     },
     {
      "id": "b",
-     "text": "El Rey"
+     "text": "el Rey"
     },
     {
      "id": "c",
-     "text": "El presidente del Congreso"
+     "text": "la presidencia del Congreso"
     }
    ]
   },
   {
    "where": "cmr2l8gxn0002qoasf0xk1cp4",
-   "stem": "¿Cómo se llama el Rey de España en la actualidad?",
+   "stem": "¿Qué rey ocupa el trono de España desde 2014?",
    "options": [
     {
      "id": "a",
-     "text": "Juan Carlos I"
+     "text": "Carlos III"
     },
     {
      "id": "b",
@@ -52,7 +52,7 @@
     },
     {
      "id": "c",
-     "text": "Alfonso XIII"
+     "text": "Fernando VII"
     }
    ]
   },
@@ -252,7 +252,7 @@
   },
   {
    "where": "cmr2l8rn8000eqoas3000kp7x",
-   "stem": "¿Quién es el presidente del Gobierno de España en la actualidad?",
+   "stem": "¿Quién llegó a la presidencia del Gobierno en 2018, después de una moción de censura?",
    "options": [
     {
      "id": "a",
@@ -264,7 +264,7 @@
     },
     {
      "id": "c",
-     "text": "José Luis Rodríguez Zapatero"
+     "text": "Felipe González"
     }
    ]
   },
@@ -342,7 +342,7 @@
   },
   {
    "where": "cmr2l8w0v000jqoasnlybwmxn",
-   "stem": "¿Qué día de la semana se reúne habitualmente el Consejo de Ministros?",
+   "stem": "En la legislatura que empezó en 2023, ¿qué día de la semana se reunía normalmente el Consejo de Ministros?",
    "options": [
     {
      "id": "a",
@@ -690,7 +690,7 @@
   },
   {
    "where": "cmr2l9dr10013qoass5c6vztm",
-   "stem": "¿Quién examina, enmienda y aprueba los Presupuestos Generales del Estado?",
+   "stem": "El Gobierno prepara los Presupuestos Generales del Estado, pero ¿qué órgano los debate y les da su aprobación?",
    "options": [
     {
      "id": "a",
@@ -698,7 +698,7 @@
     },
     {
      "id": "b",
-     "text": "El Consejo General del Poder Judicial"
+     "text": "El Banco de España"
     },
     {
      "id": "c",
@@ -1052,7 +1052,7 @@
   },
   {
    "where": "cmr2l9wm5001oqoasgewhp489",
-   "stem": "¿En qué año se aprobó la Constitución Española vigente?",
+   "stem": "La Constitución actual entró en vigor un 29 de diciembre. ¿De qué año?",
    "options": [
     {
      "id": "a",
@@ -1286,19 +1286,19 @@
   },
   {
    "where": "cmr2la8an0021qoas0r6yl15m",
-   "stem": "¿A partir de qué edad se puede votar en España?",
+   "stem": "Un joven español podrá votar por primera vez cuando cumpla…",
    "options": [
     {
      "id": "a",
-     "text": "A los 16 años"
+     "text": "17 años"
     },
     {
      "id": "b",
-     "text": "A los 18 años"
+     "text": "18 años"
     },
     {
      "id": "c",
-     "text": "A los 21 años"
+     "text": "30 años"
     }
    ]
   },
@@ -1376,19 +1376,19 @@
   },
   {
    "where": "cmr2laco20026qoasuhjlzshj",
-   "stem": "¿A quiénes se elige en las elecciones europeas?",
+   "stem": "En las elecciones europeas, los votantes españoles eligen…",
    "options": [
     {
      "id": "a",
-     "text": "A los diputados del Parlamento Europeo"
+     "text": "a miembros del Parlamento Europeo"
     },
     {
      "id": "b",
-     "text": "A los concejales de los municipios"
+     "text": "a los alcaldes"
     },
     {
      "id": "c",
-     "text": "A los senadores españoles"
+     "text": "a los senadores"
     }
    ]
   },
@@ -1612,11 +1612,11 @@
   },
   {
    "where": "cmr2laoz5002kqoasl1v71rf4",
-   "stem": "¿Qué establece la Constitución española sobre la pena de muerte?",
+   "stem": "¿Qué dice hoy la ley española sobre la pena de muerte?",
    "options": [
     {
      "id": "a",
-     "text": "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra"
+     "text": "Está abolida en todos los casos, también en tiempo de guerra"
     },
     {
      "id": "b",
@@ -2086,7 +2086,7 @@
   },
   {
    "where": "cmr2lbikd003bqoas09bqmyze",
-   "stem": "¿Cuántas comunidades autónomas tiene España?",
+   "stem": "Además de Ceuta y Melilla, el mapa autonómico de España tiene un número fijo de comunidades. ¿Cuántas?",
    "options": [
     {
      "id": "a",
@@ -2122,11 +2122,11 @@
   },
   {
    "where": "cmr2lbkbi003dqoasi3mo503a",
-   "stem": "¿Cuál es la capital de la comunidad autónoma de Andalucía?",
+   "stem": "El Parlamento de Andalucía y la Junta tienen su sede en la capital andaluza. ¿Qué ciudad es?",
    "options": [
     {
      "id": "a",
-     "text": "Málaga"
+     "text": "Almería"
     },
     {
      "id": "b",
@@ -2194,7 +2194,7 @@
   },
   {
    "where": "cmr2lbntl003hqoasjfcvj848",
-   "stem": "¿En qué ciudad tiene su sede el Parlamento Vasco, capital de la comunidad?",
+   "stem": "El Estatuto vasco no fija una capital. ¿En qué ciudad se reúnen el Parlamento y el Gobierno Vasco?",
    "options": [
     {
      "id": "a",
@@ -2212,15 +2212,15 @@
   },
   {
    "where": "cmr2lboox003iqoaso60etbij",
-   "stem": "¿Cuál es la capital de la Comunidad Valenciana?",
+   "stem": "¿Qué ciudad mediterránea es la capital de la Comunitat Valenciana y la sede de la Generalitat?",
    "options": [
     {
      "id": "a",
-     "text": "Alicante"
+     "text": "Elche"
     },
     {
      "id": "b",
-     "text": "Castellón de la Plana"
+     "text": "Murcia"
     },
     {
      "id": "c",
@@ -2266,7 +2266,7 @@
   },
   {
    "where": "cmr2lbre7003lqoaswecmezn3",
-   "stem": "¿En qué ciudad tienen su sede las Cortes de Castilla y León, capital de la comunidad?",
+   "stem": "Castilla y León no tiene capital oficial, pero una ley fija dónde están sus Cortes y su Junta. ¿En qué ciudad?",
    "options": [
     {
      "id": "a",
@@ -2320,11 +2320,11 @@
   },
   {
    "where": "cmr2lbu0g003oqoas8h99r73t",
-   "stem": "¿Cuál es la capital de la comunidad autónoma de Extremadura?",
+   "stem": "Las instituciones de Extremadura están en una ciudad famosa por su teatro romano. ¿Cuál?",
    "options": [
     {
      "id": "a",
-     "text": "Badajoz"
+     "text": "Plasencia"
     },
     {
      "id": "b",
@@ -2332,7 +2332,7 @@
     },
     {
      "id": "c",
-     "text": "Cáceres"
+     "text": "Trujillo"
     }
    ]
   },
@@ -3558,7 +3558,7 @@
   },
   {
    "where": "cmr2ldl3e005nqoaszduwby7s",
-   "stem": "¿En qué año se aprobó la Constitución española que está actualmente vigente?",
+   "stem": "Las constituciones de 1812 y de 1931 ya no rigen. ¿De qué año es la Constitución que está en vigor?",
    "options": [
     {
      "id": "a",
@@ -3566,11 +3566,11 @@
     },
     {
      "id": "b",
-     "text": "1812"
+     "text": "1876"
     },
     {
      "id": "c",
-     "text": "1931"
+     "text": "1869"
     }
    ]
   },
@@ -3860,7 +3860,7 @@
   },
   {
    "where": "cmr2le00d0064qoas2maytlo6",
-   "stem": "¿En qué museo de Madrid se expone el 'Guernica' de Picasso?",
+   "stem": "El cuadro de Picasso sobre el bombardeo de Guernica se puede ver en Madrid. ¿En qué museo?",
    "options": [
     {
      "id": "a",
@@ -3868,11 +3868,11 @@
     },
     {
      "id": "b",
-     "text": "En el Museo del Prado"
+     "text": "En el Museo Sorolla"
     },
     {
      "id": "c",
-     "text": "En el Museo Guggenheim"
+     "text": "En el Museo Lázaro Galdiano"
     }
    ]
   },
@@ -3914,19 +3914,19 @@
   },
   {
    "where": "cmr2le2pk0067qoasyhjw8ui3",
-   "stem": "¿En qué ciudad española está el Museo Guggenheim?",
+   "stem": "El edificio de titanio de Frank Gehry que alberga el Museo Guggenheim está en…",
    "options": [
     {
      "id": "a",
-     "text": "En Bilbao"
+     "text": "Bilbao"
     },
     {
      "id": "b",
-     "text": "En Sevilla"
+     "text": "Zaragoza"
     },
     {
      "id": "c",
-     "text": "En Málaga"
+     "text": "Salamanca"
     }
    ]
   },
@@ -3950,19 +3950,19 @@
   },
   {
    "where": "cmr2le4g70069qoasi8lwgctr",
-   "stem": "¿En qué ciudad española se encuentra la Alhambra?",
+   "stem": "Los palacios nazaríes de la Alhambra son la visita más famosa de una ciudad andaluza. ¿Cuál?",
    "options": [
     {
      "id": "a",
-     "text": "En Granada"
+     "text": "Granada"
     },
     {
      "id": "b",
-     "text": "En Córdoba"
+     "text": "Cádiz"
     },
     {
      "id": "c",
-     "text": "En Segovia"
+     "text": "Huelva"
     }
    ]
   },
@@ -4872,7 +4872,7 @@
   },
   {
    "where": "cmr2lffz8007qqoasey1zwwj3",
-   "stem": "¿Qué día se celebra la Fiesta Nacional de España?",
+   "stem": "¿En qué fecha celebra España su Fiesta Nacional, con un desfile militar en Madrid?",
    "options": [
     {
      "id": "a",
@@ -4880,11 +4880,11 @@
     },
     {
      "id": "b",
-     "text": "El 6 de diciembre"
+     "text": "El 2 de mayo"
     },
     {
      "id": "c",
-     "text": "El 1 de mayo"
+     "text": "El 25 de julio"
     }
    ]
   },
@@ -5016,11 +5016,11 @@
   },
   {
    "where": "cmr2lfn8u007yqoas5n042yyr",
-   "stem": "¿Cuál es el límite general de velocidad para un coche en autopista o autovía?",
+   "stem": "En una autovía, si ninguna señal indica otra cosa, un turismo puede circular como máximo a…",
    "options": [
     {
      "id": "a",
-     "text": "90 km/h"
+     "text": "100 km/h"
     },
     {
      "id": "b",
@@ -5028,7 +5028,7 @@
     },
     {
      "id": "c",
-     "text": "150 km/h"
+     "text": "140 km/h"
     }
    ]
   },
@@ -5450,15 +5450,15 @@
   },
   {
    "where": "rr425-ccse-t1-ccse#1#t1-5",
-   "stem": "¿Quién es el jefe del Estado en España?",
+   "stem": "Según el artículo 56 de la Constitución, ¿quién es el jefe del Estado español?",
    "options": [
     {
      "id": "a",
-     "text": "El presidente del Congreso."
+     "text": "La presidencia del Congreso."
     },
     {
      "id": "b",
-     "text": "El presidente del Gobierno."
+     "text": "La presidencia del Tribunal Supremo."
     },
     {
      "id": "c",
@@ -5468,11 +5468,11 @@
   },
   {
    "where": "rr425-ccse-t1-ccse#1#t1-6",
-   "stem": "¿Quién elige al presidente del Gobierno mediante la votación de investidura?",
+   "stem": "En la votación de investidura, ¿qué cámara da su confianza al candidato a presidente del Gobierno?",
    "options": [
     {
      "id": "a",
-     "text": "El Senado."
+     "text": "El Consejo de Ministros."
     },
     {
      "id": "b",
@@ -5480,7 +5480,7 @@
     },
     {
      "id": "c",
-     "text": "Los presidentes autonómicos."
+     "text": "Los parlamentos autonómicos."
     }
    ]
   },
@@ -5582,7 +5582,7 @@
   },
   {
    "where": "rr425-ccse-t1-ccse#3#t3-1",
-   "stem": "¿Cuántas comunidades autónomas hay en España?",
+   "stem": "España tiene dos ciudades autónomas, Ceuta y Melilla. ¿Y cuántas comunidades autónomas tiene?",
    "options": [
     {
      "id": "a",
@@ -5672,19 +5672,19 @@
   },
   {
    "where": "rr425-ccse-t1-ccse#5#t5-1",
-   "stem": "¿Cuál es el número de teléfono único de emergencias en España?",
+   "stem": "Si hay un incendio o un accidente grave, ¿a qué número gratuito de emergencias se llama?",
    "options": [
     {
      "id": "a",
-     "text": "El 112."
+     "text": "Al 112."
     },
     {
      "id": "b",
-     "text": "El 911."
+     "text": "Al 911."
     },
     {
      "id": "c",
-     "text": "El 999."
+     "text": "Al 999."
     }
    ]
   },
@@ -5834,19 +5834,19 @@
   },
   {
    "where": "rr425-ccse-t2-ccse#1#t1-2",
-   "stem": "¿Qué institución aprueba las leyes y los Presupuestos Generales del Estado?",
+   "stem": "Las leyes del Estado y sus cuentas anuales necesitan la aprobación de…",
    "options": [
     {
      "id": "a",
-     "text": "Las Cortes Generales."
+     "text": "las Cortes Generales."
     },
     {
      "id": "b",
-     "text": "El Consejo General del Poder Judicial."
+     "text": "el Defensor del Pueblo."
     },
     {
      "id": "c",
-     "text": "El Tribunal de Cuentas."
+     "text": "el Banco de España."
     }
    ]
   },
@@ -6038,19 +6038,19 @@
   },
   {
    "where": "rr425-ccse-t2-ccse#3#t3-2",
-   "stem": "¿En qué mar están las islas Baleares?",
+   "stem": "Mallorca, Menorca, Ibiza y Formentera están rodeadas por…",
    "options": [
     {
      "id": "a",
-     "text": "En el mar Mediterráneo."
+     "text": "el mar Mediterráneo."
     },
     {
      "id": "b",
-     "text": "En el océano Atlántico."
+     "text": "el océano Índico."
     },
     {
      "id": "c",
-     "text": "En el mar Cantábrico."
+     "text": "el mar del Norte."
     }
    ]
   },
@@ -6146,19 +6146,19 @@
   },
   {
    "where": "rr425-ccse-t2-ccse#5#t5-3",
-   "stem": "¿Qué documento permite recibir atención en la sanidad pública?",
+   "stem": "Para pedir cita con tu médico de cabecera en la sanidad pública, normalmente necesitas…",
    "options": [
     {
      "id": "a",
-     "text": "El permiso de conducir."
+     "text": "el permiso de conducir."
     },
     {
      "id": "b",
-     "text": "La tarjeta sanitaria."
+     "text": "la tarjeta sanitaria."
     },
     {
      "id": "c",
-     "text": "El libro de familia."
+     "text": "el carné de la biblioteca."
     }
    ]
   },
@@ -6272,19 +6272,19 @@
   },
   {
    "where": "rr425-ccse-t3-ccse#1#t1-2",
-   "stem": "¿Quién tiene el mando supremo de las Fuerzas Armadas?",
+   "stem": "¿A quién atribuye la Constitución el mando supremo de los ejércitos españoles?",
    "options": [
     {
      "id": "a",
-     "text": "El presidente del Senado."
+     "text": "A la presidencia del Senado."
     },
     {
      "id": "b",
-     "text": "El ministro del Interior."
+     "text": "Al ministro del Interior."
     },
     {
      "id": "c",
-     "text": "El Rey."
+     "text": "Al Rey."
     }
    ]
   },
@@ -6326,7 +6326,7 @@
   },
   {
    "where": "rr425-ccse-t3-ccse#1#t1-5",
-   "stem": "¿Quién dirige la política interior y exterior del país?",
+   "stem": "¿Qué órgano dirige la política del país, dentro y fuera de España?",
    "options": [
     {
      "id": "a",
@@ -6362,11 +6362,11 @@
   },
   {
    "where": "rr425-ccse-t3-ccse#1#t1-7",
-   "stem": "¿Qué cámara se define como la cámara de representación territorial?",
+   "stem": "¿Qué cámara de las Cortes Generales tiene como función propia representar a los territorios?",
    "options": [
     {
      "id": "a",
-     "text": "El Congreso de los Diputados."
+     "text": "El Congreso."
     },
     {
      "id": "b",
@@ -6374,7 +6374,7 @@
     },
     {
      "id": "c",
-     "text": "El Parlamento Europeo."
+     "text": "Las dos por igual."
     }
    ]
   },
@@ -6512,19 +6512,19 @@
   },
   {
    "where": "rr425-ccse-t3-ccse#4#t4-2",
-   "stem": "¿En qué museo se expone el «Guernica» de Picasso?",
+   "stem": "¿Qué museo madrileño conserva el «Guernica», pintado por Picasso en 1937?",
    "options": [
     {
      "id": "a",
-     "text": "En el Museo Guggenheim."
+     "text": "El Museo Sorolla."
     },
     {
      "id": "b",
-     "text": "En el Museo del Prado."
+     "text": "El Museo Arqueológico Nacional."
     },
     {
      "id": "c",
-     "text": "En el Museo Reina Sofía."
+     "text": "El Museo Reina Sofía."
     }
    ]
   },
@@ -6692,19 +6692,19 @@
   },
   {
    "where": "rr425-ccse-t4-ccse#1#t1-10",
-   "stem": "¿Cómo se llama el gobierno de un municipio?",
+   "stem": "¿Qué institución gobierna y administra cada municipio?",
    "options": [
     {
      "id": "a",
-     "text": "Ayuntamiento."
+     "text": "El ayuntamiento."
     },
     {
      "id": "b",
-     "text": "Diputación."
+     "text": "La oficina de Correos."
     },
     {
      "id": "c",
-     "text": "Cabildo insular."
+     "text": "El Tribunal Superior de Justicia."
     }
    ]
   },
@@ -6836,15 +6836,15 @@
   },
   {
    "where": "rr425-ccse-t4-ccse#1#t1-9",
-   "stem": "¿Cuántos diputados tiene actualmente el Congreso de los Diputados?",
+   "stem": "La ley electoral fija el número de escaños del Congreso de los Diputados. ¿Cuántos son?",
    "options": [
     {
      "id": "a",
-     "text": "400."
+     "text": "250."
     },
     {
      "id": "b",
-     "text": "300."
+     "text": "266."
     },
     {
      "id": "c",
@@ -6868,7 +6868,7 @@
   },
   {
    "where": "rr425-ccse-t4-ccse#2#t2-2",
-   "stem": "La Constitución prohíbe la pena de muerte, salvo lo que puedan disponer las leyes penales militares en tiempos de guerra.",
+   "stem": "Hoy en España no existe la pena de muerte, ni siquiera en las leyes militares para tiempo de guerra.",
    "options": [
     {
      "id": "a",
@@ -6896,7 +6896,7 @@
   },
   {
    "where": "rr425-ccse-t4-ccse#3#t3-1",
-   "stem": "¿Cuántas provincias hay en España?",
+   "stem": "Madrid, Sevilla o Lugo son ejemplos de provincias. ¿Cuántas provincias tiene España en total?",
    "options": [
     {
      "id": "a",
@@ -7004,19 +7004,19 @@
   },
   {
    "where": "rr425-ccse-t4-ccse#5#t5-2",
-   "stem": "¿Qué es el «libro de familia»?",
+   "stem": "Desde 2021, el Registro Civil ya no hace libros de familia nuevos. ¿Qué tiene ahora cada persona en el Registro Civil?",
    "options": [
     {
      "id": "a",
-     "text": "Un libro escolar sobre la historia de España."
+     "text": "Un registro individual electrónico."
     },
     {
      "id": "b",
-     "text": "Un documento que registra matrimonios y nacimientos."
+     "text": "Una tarjeta del padrón municipal."
     },
     {
      "id": "c",
-     "text": "Un registro de los vecinos de un edificio."
+     "text": "Un certificado de la Seguridad Social."
     }
    ]
   },
@@ -7058,15 +7058,15 @@
   },
   {
    "where": "rr425-ccse-t4-ccse#5#t5-5",
-   "stem": "¿Cuál es la edad mínima para votar en las elecciones generales?",
+   "stem": "Un ciudadano español puede votar en las elecciones generales desde que cumple…",
    "options": [
     {
      "id": "a",
-     "text": "21 años."
+     "text": "30 años."
     },
     {
      "id": "b",
-     "text": "16 años."
+     "text": "17 años."
     },
     {
      "id": "c",

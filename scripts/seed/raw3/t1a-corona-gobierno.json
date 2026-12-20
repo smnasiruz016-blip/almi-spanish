@@ -39,8 +39,8 @@
       "timeSensitive": false,
       "passages": [{ "id": "p1", "body": "La Constitución atribuye la Jefatura del Estado a una institución concreta." }],
       "questions": [
-        { "id": "q1", "kind": "mcq", "stem": "¿Quién es el Jefe del Estado en España?",
-          "options": [{"id":"a","text":"El presidente del Gobierno"},{"id":"b","text":"El Rey"},{"id":"c","text":"El presidente del Congreso"}],
+        { "id": "q1", "kind": "mcq", "stem": "La Jefatura del Estado español corresponde, según la Constitución, a…",
+          "options": [{"id":"a","text":"quien gane las elecciones generales"},{"id":"b","text":"el Rey"},{"id":"c","text":"la presidencia del Congreso"}],
           "answer": "b" }
       ]
     }
@@ -62,8 +62,8 @@
       "timeSensitive": true,
       "passages": [{ "id": "p1", "body": "En la actualidad España tiene un rey que ejerce la Jefatura del Estado." }],
       "questions": [
-        { "id": "q1", "kind": "mcq", "stem": "¿Cómo se llama el Rey de España en la actualidad?",
-          "options": [{"id":"a","text":"Juan Carlos I"},{"id":"b","text":"Felipe VI"},{"id":"c","text":"Alfonso XIII"}],
+        { "id": "q1", "kind": "mcq", "stem": "¿Qué rey ocupa el trono de España desde 2014?",
+          "options": [{"id":"a","text":"Carlos III"},{"id":"b","text":"Felipe VI"},{"id":"c","text":"Fernando VII"}],
           "answer": "b" }
       ]
     }
@@ -326,7 +326,7 @@
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — presidente del Gobierno actual",
+    "title": "CCSE — presidente del Gobierno desde 2018",
     "prompt": "Conocimientos constitucionales de España. Elige la respuesta correcta.",
     "difficulty": "FOUNDATION",
     "topicTag": "ccse-presidente-gobierno-actual",
@@ -335,11 +335,11 @@
       "tarea": 1,
       "referenceYear": 2026,
       "sourceRef": "lamoncloa.gob.es",
-      "timeSensitive": true,
-      "passages": [{ "id": "p1", "body": "El presidente del Gobierno dirige la acción del ejecutivo en la actualidad." }],
+      "timeSensitive": false,
+      "passages": [{ "id": "p1", "body": "En 2018 una moción de censura cambió al presidente del Gobierno." }],
       "questions": [
-        { "id": "q1", "kind": "mcq", "stem": "¿Quién es el presidente del Gobierno de España en la actualidad?",
-          "options": [{"id":"a","text":"Pedro Sánchez"},{"id":"b","text":"Mariano Rajoy"},{"id":"c","text":"José Luis Rodríguez Zapatero"}],
+        { "id": "q1", "kind": "mcq", "stem": "¿Quién llegó a la presidencia del Gobierno en 2018, después de una moción de censura?",
+          "options": [{"id":"a","text":"Pedro Sánchez"},{"id":"b","text":"Mariano Rajoy"},{"id":"c","text":"Felipe González"}],
           "answer": "a" }
       ]
     }
@@ -441,7 +441,7 @@
     "skill": "COMPRENSION_LECTORA",
     "taskType": "MCQ",
     "examFamily": "CCSE",
-    "title": "CCSE — día habitual del Consejo de Ministros",
+    "title": "CCSE — día del Consejo de Ministros (legislatura 2023-2026)",
     "prompt": "Conocimientos constitucionales de España. Elige la respuesta correcta.",
     "difficulty": "STRETCH",
     "topicTag": "ccse-consejo-ministros-martes",
@@ -451,9 +451,9 @@
       "referenceYear": 2026,
       "sourceRef": "lamoncloa.gob.es",
       "timeSensitive": false,
-      "passages": [{ "id": "p1", "body": "El Consejo de Ministros suele reunirse un día concreto de la semana." }],
+      "passages": [{ "id": "p1", "body": "El día de reunión del Consejo de Ministros no lo fija la ley: lo decide cada Gobierno." }],
       "questions": [
-        { "id": "q1", "kind": "mcq", "stem": "¿Qué día de la semana se reúne habitualmente el Consejo de Ministros?",
+        { "id": "q1", "kind": "mcq", "stem": "En la legislatura que empezó en 2023, ¿qué día de la semana se reunía normalmente el Consejo de Ministros?",
           "options": [{"id":"a","text":"Los martes"},{"id":"b","text":"Los domingos"},{"id":"c","text":"Los sábados"}],
           "answer": "a" }
       ]
