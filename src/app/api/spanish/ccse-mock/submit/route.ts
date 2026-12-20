@@ -37,20 +37,26 @@ export async function POST(req: Request): Promise<NextResponse> {
 
   let correct = 0;
   const perTarea: Record<number, { correct: number; total: number }> = {};
+  // RR-481: after submit (only then) the learner sees each right answer and its explanation
+  const review: { id: string; ok: boolean; correct: string; explanation: string }[] = [];
   for (const it of items) {
-    const payload = it.payload as { tarea?: number; questions?: { answer?: string }[] } | null;
-    const key = payload?.questions?.[0]?.answer;
+    const payload = it.payload as { tarea?: number; questions?: { answer?: string; explanation?: string; options?: { id: string; text: string }[] }[] } | null;
+    const q = payload?.questions?.[0];
+    const key = q?.answer;
     const tarea = Number(payload?.tarea) || 0;
     perTarea[tarea] ??= { correct: 0, total: 0 };
     perTarea[tarea].total += 1;
-    if (key != null && answers[it.id] === key) {
+    const ok = key != null && answers[it.id] === key;
+    if (ok) {
       correct += 1;
       perTarea[tarea].correct += 1;
     }
+    const shown = q?.options ?? [{ id: "true", text: "Verdadero" }, { id: "false", text: "Falso" }];
+    review.push({ id: it.id, ok, correct: shown.find((o) => o.id === key)?.text ?? String(key ?? ""), explanation: typeof q?.explanation === "string" ? q.explanation : "" });
   }
 
   const total = items.length;
   const result = scoreCcse(correct, total);
 
-  return NextResponse.json({ result, correct, total, perTarea });
+  return NextResponse.json({ result, correct, total, perTarea, review });
 }

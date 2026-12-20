@@ -11,7 +11,9 @@ export const SIGNED_IN_NAV = [
   { label: "Account", href: "/account" },
 ] as const;
 
-export const navFor = (signedIn: boolean) => (signedIn ? SIGNED_IN_NAV : SIGNED_OUT_NAV);
+/** RR-481: null = sign-in state not known yet → only the links both states share (never "Log in") */
+export const UNKNOWN_NAV = [{ label: "Practice", href: "/practice" }] as const;
+export const navFor = (signedIn: boolean | null) => (signedIn === null ? UNKNOWN_NAV : signedIn ? SIGNED_IN_NAV : SIGNED_OUT_NAV);
 
 // Primary CTA (signed out only) → create an account and start practising.
 export const GET_STARTED_HREF = "/signup";

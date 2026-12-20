@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
+import { HeroAuth } from "@/components/HeroAuth";
+import { liveCounts } from "@/lib/rr481/counts";
 
 export const metadata: Metadata = {
   // Homepage self-brands; absolute opts out of the layout's "%s · AlmiSpanish" template.
@@ -20,7 +22,7 @@ const SKILLS = [
     es: "Comprensión auditiva",
     en: "Listening",
     tier: "Auto-marked · Free",
-    blurb: "Listen to authentic pan-Hispanic audio and answer real comprehension tasks, with accents from across the Spanish-speaking world.",
+    blurb: "Listen to original recordings and answer real comprehension tasks. The audio is computer-generated speech, recorded once: mostly Spain and Mexico voices, with a few other varieties in older tasks.",
   },
   {
     es: "Comprensión de lectura",
@@ -72,25 +74,26 @@ const VALUE_PROPS = [
 
 // Illustrative sample DELE report shown in the hero. DELE is APTO/NO APTO — there
 // is NO overall band. Each skill is /25; the two level-dependent groups each total
-// /50 with a 30/50 floor (this sample uses the B1–C1 comprensión/expresión
-// pairing). These numbers are an example only; the card is clearly labelled a
-// sample — never a real candidate, never a real DELE score.
+// /50 with a 30/50 floor. RR-481: the groups follow the DELE A1–B2 guides — Grupo 1 = Comprensión de lectura + Expresión e
+// interacción escritas, Grupo 2 = Comprensión auditiva + Expresión e interacción orales (before RR-481 this card wrongly grouped the
+// two comprehension papers together). These numbers are an example only; the card is clearly labelled a sample — never a real
+// candidate, never a real DELE score.
 const DELE_GROUPS: { name: string; channel: string; total: number; skills: { name: string; score: number }[] }[] = [
   {
     name: "Grupo 1",
-    channel: "Comprensión",
-    total: 38,
+    channel: "Lectura + escritas",
+    total: 36,
     skills: [
       { name: "Comprensión de lectura", score: 20 },
-      { name: "Comprensión auditiva", score: 18 },
+      { name: "Expresión escrita", score: 16 },
     ],
   },
   {
     name: "Grupo 2",
-    channel: "Expresión",
-    total: 33,
+    channel: "Auditiva + orales",
+    total: 35,
     skills: [
-      { name: "Expresión escrita", score: 16 },
+      { name: "Comprensión auditiva", score: 18 },
       { name: "Expresión oral", score: 17 },
     ],
   },
@@ -154,7 +157,10 @@ function DeleCardMockup() {
   );
 }
 
-export default function HomePage() {
+export const revalidate = 3600; // RR-481: the live counts below are read from the database at most once an hour
+
+export default async function HomePage() {
+  const counts = await liveCounts();
   return (
     <main>
       {/* Hero */}
@@ -179,17 +185,18 @@ export default function HomePage() {
               >
                 Practise free
               </Link>
-              <span className="text-sm text-almi-text-muted">
-                Already have an account?{" "}
-                <Link href="/login" className="font-semibold text-almi-ink hover:underline">
-                  Log in →
-                </Link>
-              </span>
+              <HeroAuth />
             </div>
             <p className="mt-5 text-xs text-almi-text-muted">
               Try free for 48 hours, no card. Then $12/month · cancel anytime · Listening &amp; Reading free · Original
-              pan-Hispanic material, never copied
+              material, never copied
             </p>
+            {counts && (
+              <p className="mt-2 text-xs text-almi-text-muted" data-testid="live-counts">
+                Live now: {counts.practiceItems.toLocaleString("en")} practice items · {counts.ccseQuestions} CCSE questions · {counts.wholeTests} whole tests
+                {counts.fullMocks > 0 ? ` · ${counts.fullMocks} full mock exams` : ""}
+              </p>
+            )}
           </div>
 
           {/* Illustrative DELE sample card */}
@@ -314,7 +321,7 @@ export default function HomePage() {
               "Full access to the Expresión escrita & Expresión oral AI feedback engines",
               "Unlimited auto-marked Comprensión auditiva & Comprensión de lectura, free",
               "Full practice for DELE and CCSE",
-              "100% original pan-Hispanic material across all six CEFR levels",
+              "100% original material across all six CEFR levels; audio in Spain and Mexico voices (a few older tasks use other varieties)",
               "$12/month, one-click cancel from your dashboard",
             ].map((f) => (
               <li key={f} className="flex items-start gap-2">

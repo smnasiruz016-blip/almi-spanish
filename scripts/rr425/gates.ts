@@ -233,7 +233,8 @@ export function gateSeedPath(): string[] {
   if (/almispanish_content|buildTest|rr425|targetRows/.test(a)) out.push("append.ts reads RR-425 content: a seed run could write it");
   if (/updateMany|deleteMany|\.delete\(|\.update\(|active:\s*false/.test(a)) out.push("append.ts can change or deactivate rows (a reconcile would touch the owner's rows)");
   const session = read("src", "lib", "spanish", "session.ts");
-  if ((session.match(/topicTag: \{ not: TEST_TOPIC \}/g) ?? []).length < 2) out.push("the practice pools / the CCSE mock do not exclude the whole tests");
+  // RR-481: the practice pools exclude the whole tests AND the full-mock tareas (notIn: [TEST_TOPIC, MOCK_TOPIC]); still both places
+  if ((session.match(/topicTag: \{ (?:not: TEST_TOPIC|notIn: \[TEST_TOPIC, MOCK_TOPIC\]) \}/g) ?? []).length < 2) out.push("the practice pools / the CCSE mock do not exclude the whole tests");
   if (!/topicTag: \{ not: TEST_TOPIC \}/.test(read("src", "app", "api", "spanish", "ccse-mock", "submit", "route.ts"))) out.push("the CCSE mock submit would mark a whole test");
   if (!/if \(isEsTest\(item\.payload\)\) return NextResponse\.json/.test(read("src", "app", "api", "spanish", "submit", "route.ts"))) out.push("the per-item submit route would score a whole test");
   return out;

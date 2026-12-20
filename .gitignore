@@ -20,3 +20,4 @@ dist/
 
 # RR-425: render / transcription scratch (jobs, partial transcripts, logs)
 scripts/rr425/_work/
+scripts/rr481/_work/

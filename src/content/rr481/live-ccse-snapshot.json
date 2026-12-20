@@ -1,0 +1,7552 @@
+{
+ "takenOn": "2026-12-20",
+ "note": "read-only export of the live CCSE questions (active rows), for the read-aloud clips; no answer keys",
+ "questions": [
+  {
+   "where": "cmr2l8f6k0000qoas5jnjcn7m",
+   "stem": "¿Cuál es la forma política del Estado español según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La monarquía parlamentaria"
+    },
+    {
+     "id": "b",
+     "text": "La república federal"
+    },
+    {
+     "id": "c",
+     "text": "La república presidencialista"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8g290001qoas0dcaebe7",
+   "stem": "¿Quién es el Jefe del Estado en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Gobierno"
+    },
+    {
+     "id": "b",
+     "text": "El Rey"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Congreso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8gxn0002qoasf0xk1cp4",
+   "stem": "¿Cómo se llama el Rey de España en la actualidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Juan Carlos I"
+    },
+    {
+     "id": "b",
+     "text": "Felipe VI"
+    },
+    {
+     "id": "c",
+     "text": "Alfonso XIII"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8ht10003qoasbrvekhyl",
+   "stem": "¿Qué corresponde al Rey respecto de las leyes aprobadas por las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Redactarlas y votarlas"
+    },
+    {
+     "id": "b",
+     "text": "Sancionarlas y promulgarlas"
+    },
+    {
+     "id": "c",
+     "text": "Anularlas cuando no le gustan"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8ioe0004qoasaarifk5g",
+   "stem": "¿Cómo se transmite la Corona de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por elección del pueblo cada cinco años"
+    },
+    {
+     "id": "b",
+     "text": "Por sucesión hereditaria en los sucesores de Juan Carlos I de Borbón"
+    },
+    {
+     "id": "c",
+     "text": "Por decisión del presidente del Gobierno"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8jjs0005qoass1bdahxu",
+   "stem": "¿Qué título ostenta el heredero de la Corona de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Príncipe o Princesa de Asturias"
+    },
+    {
+     "id": "b",
+     "text": "Duque de Madrid"
+    },
+    {
+     "id": "c",
+     "text": "Regente del Reino"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8kf80006qoasovxi3jkr",
+   "stem": "¿Quién es la actual heredera de la Corona de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La infanta Sofía"
+    },
+    {
+     "id": "b",
+     "text": "La princesa Leonor"
+    },
+    {
+     "id": "c",
+     "text": "La reina Letizia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8lan0007qoasdrw08x22",
+   "stem": "¿Qué papel tiene el Rey respecto de las Fuerzas Armadas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ejerce el mando supremo de las Fuerzas Armadas"
+    },
+    {
+     "id": "b",
+     "text": "No tiene ninguna relación con ellas"
+    },
+    {
+     "id": "c",
+     "text": "Dirige personalmente cada operación militar"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8m6l0008qoas6mxwmwwr",
+   "stem": "¿Qué función ejerce el Rey en las relaciones internacionales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acredita a los embajadores y otros representantes diplomáticos"
+    },
+    {
+     "id": "b",
+     "text": "Aprueba los presupuestos de la Unión Europea"
+    },
+    {
+     "id": "c",
+     "text": "Nombra a los jueces del Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8n270009qoaszk714o93",
+   "stem": "¿Qué corresponde al Rey respecto de las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Convocarlas y disolverlas en los términos previstos en la Constitución"
+    },
+    {
+     "id": "b",
+     "text": "Aprobar todas sus leyes en su lugar"
+    },
+    {
+     "id": "c",
+     "text": "Presidir sus sesiones cada semana"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8nxk000aqoasnxvybe0x",
+   "stem": "¿Qué función tiene el Rey en relación con el presidente del Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Proponer al candidato y nombrarlo tras la investidura"
+    },
+    {
+     "id": "b",
+     "text": "Elegirlo libremente sin intervención del Congreso"
+    },
+    {
+     "id": "c",
+     "text": "No interviene de ninguna manera"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8oxr000bqoas8w6y70e6",
+   "stem": "La persona del Rey es inviolable y no está sujeta a responsabilidad.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8ptg000cqoaskrz8kanp",
+   "stem": "¿Qué poder del Estado dirige el Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El poder legislativo"
+    },
+    {
+     "id": "b",
+     "text": "El poder judicial"
+    },
+    {
+     "id": "c",
+     "text": "El poder ejecutivo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8qrx000dqoas4ehk6yvi",
+   "stem": "¿Por quiénes se compone el Gobierno de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente, los vicepresidentes, los ministros y los demás miembros que establezca la ley"
+    },
+    {
+     "id": "b",
+     "text": "Únicamente por el Rey y el presidente"
+    },
+    {
+     "id": "c",
+     "text": "Por los diputados y senadores de las Cortes"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8rn8000eqoas3000kp7x",
+   "stem": "¿Quién es el presidente del Gobierno de España en la actualidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pedro Sánchez"
+    },
+    {
+     "id": "b",
+     "text": "Mariano Rajoy"
+    },
+    {
+     "id": "c",
+     "text": "José Luis Rodríguez Zapatero"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8sim000fqoas0rzbuotr",
+   "stem": "¿Cómo se llama el complejo que es sede de la Presidencia del Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Palacio de la Zarzuela"
+    },
+    {
+     "id": "b",
+     "text": "El Palacio de la Moncloa"
+    },
+    {
+     "id": "c",
+     "text": "El Palacio de las Cortes"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8te0000gqoasxsd6avai",
+   "stem": "¿Qué cámara otorga su confianza al candidato en la sesión de investidura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Senado"
+    },
+    {
+     "id": "b",
+     "text": "El Congreso de los Diputados"
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8u9n000hqoasaw9fji77",
+   "stem": "¿Quién nombra y separa a los ministros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Rey, a propuesta del presidente del Gobierno"
+    },
+    {
+     "id": "b",
+     "text": "El Congreso de los Diputados por votación"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Senado"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8v5d000iqoasdbtdh8cd",
+   "stem": "¿Cómo se llama la reunión colegiada del presidente y los ministros del Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Pleno del Congreso"
+    },
+    {
+     "id": "b",
+     "text": "El Consejo de Ministros"
+    },
+    {
+     "id": "c",
+     "text": "La Diputación Permanente"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8w0v000jqoasnlybwmxn",
+   "stem": "¿Qué día de la semana se reúne habitualmente el Consejo de Ministros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los martes"
+    },
+    {
+     "id": "b",
+     "text": "Los domingos"
+    },
+    {
+     "id": "c",
+     "text": "Los sábados"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8wwf000kqoasifesq3k7",
+   "stem": "¿Quién preside habitualmente el Consejo de Ministros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Congreso"
+    },
+    {
+     "id": "b",
+     "text": "El presidente del Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Tribunal Supremo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8xrw000lqoasv6kbct4g",
+   "stem": "¿Qué cargo del Gobierno puede sustituir al presidente en sus funciones cuando este lo delega?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El vicepresidente o vicepresidenta del Gobierno"
+    },
+    {
+     "id": "b",
+     "text": "El presidente del Senado"
+    },
+    {
+     "id": "c",
+     "text": "El Defensor del Pueblo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8ynb000mqoasxdiy15kv",
+   "stem": "¿Qué instrumento permite al Congreso exigir la responsabilidad política del Gobierno y forzar su cese?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La moción de censura"
+    },
+    {
+     "id": "b",
+     "text": "El referéndum consultivo"
+    },
+    {
+     "id": "c",
+     "text": "La iniciativa legislativa popular"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l8zis000nqoasg4obls7t",
+   "stem": "¿Qué debe incluir obligatoriamente una moción de censura en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un candidato alternativo a la Presidencia del Gobierno"
+    },
+    {
+     "id": "b",
+     "text": "La disolución inmediata del Senado"
+    },
+    {
+     "id": "c",
+     "text": "La convocatoria de un referéndum"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l90e3000oqoas37bwji4w",
+   "stem": "¿Quién puede plantear la cuestión de confianza ante el Congreso de los Diputados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Gobierno, previa deliberación del Consejo de Ministros"
+    },
+    {
+     "id": "b",
+     "text": "Cualquier diputado de la oposición"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l919h000pqoas4izzrq30",
+   "stem": "El Gobierno responde solidariamente de su gestión política ante el Congreso de los Diputados.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l924w000qqoashmoepor7",
+   "stem": "¿A quién corresponde elaborar el proyecto de los Presupuestos Generales del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al Gobierno"
+    },
+    {
+     "id": "b",
+     "text": "Al Rey"
+    },
+    {
+     "id": "c",
+     "text": "Al Tribunal de Cuentas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l933w000rqoasoqx8dkx4",
+   "stem": "Además de la política interior y exterior, ¿qué dirige el Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Administración civil y militar y la defensa del Estado"
+    },
+    {
+     "id": "b",
+     "text": "Los tribunales de justicia"
+    },
+    {
+     "id": "c",
+     "text": "Las elecciones al Congreso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l93zb000sqoasi4bhnzql",
+   "stem": "La Administración pública sirve con objetividad los intereses generales.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l94uq000tqoassjk7mgaz",
+   "stem": "El Gobierno cesa tras la celebración de elecciones generales.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l95q2000uqoashhzv7fnf",
+   "stem": "¿Por qué dos cámaras están formadas las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Congreso de los Diputados y el Senado"
+    },
+    {
+     "id": "b",
+     "text": "El Congreso y el Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "El Senado y el Tribunal Supremo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l96lf000vqoas47mj3391",
+   "stem": "¿Cuántos diputados hay en el Congreso de los Diputados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "350"
+    },
+    {
+     "id": "b",
+     "text": "250"
+    },
+    {
+     "id": "c",
+     "text": "500"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l97gu000wqoasgvv85gy3",
+   "stem": "¿Qué es el Senado según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La cámara de representación territorial"
+    },
+    {
+     "id": "b",
+     "text": "El órgano de gobierno de los jueces"
+    },
+    {
+     "id": "c",
+     "text": "El tribunal que interpreta la Constitución"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l98c7000xqoas5v7pg5ci",
+   "stem": "¿Qué institución ejerce el poder legislativo del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las Cortes Generales"
+    },
+    {
+     "id": "b",
+     "text": "El Consejo de Ministros"
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l997i000yqoass19u224k",
+   "stem": "¿Cuál es una función de las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aprobar las leyes del Estado"
+    },
+    {
+     "id": "b",
+     "text": "Juzgar los delitos más graves"
+    },
+    {
+     "id": "c",
+     "text": "Nombrar a los embajadores"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9a2u000zqoasd0csxsbn",
+   "stem": "¿Cada cuántos años se eligen, como norma, los diputados del Congreso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada cuatro años"
+    },
+    {
+     "id": "b",
+     "text": "Cada dos años"
+    },
+    {
+     "id": "c",
+     "text": "Cada seis años"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9aym0010qoasxp4srs0o",
+   "stem": "¿Cómo se llama una iniciativa legislativa que presenta el Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Proyecto de ley"
+    },
+    {
+     "id": "b",
+     "text": "Proposición de ley"
+    },
+    {
+     "id": "c",
+     "text": "Decreto del Rey"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9bu60011qoasow0ezef7",
+   "stem": "¿Cómo se llama la iniciativa legislativa que presentan los grupos parlamentarios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Proposición de ley"
+    },
+    {
+     "id": "b",
+     "text": "Proyecto de ley"
+    },
+    {
+     "id": "c",
+     "text": "Sentencia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9cpl0012qoass3z3nzw2",
+   "stem": "¿Quién elabora los Presupuestos Generales del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Gobierno"
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal Supremo"
+    },
+    {
+     "id": "c",
+     "text": "El Rey"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9dr10013qoass5c6vztm",
+   "stem": "¿Quién examina, enmienda y aprueba los Presupuestos Generales del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las Cortes Generales"
+    },
+    {
+     "id": "b",
+     "text": "El Consejo General del Poder Judicial"
+    },
+    {
+     "id": "c",
+     "text": "La Audiencia Nacional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9eq30014qoas80p4uooo",
+   "stem": "¿Cómo se llama la ley que regula derechos fundamentales y necesita mayoría absoluta del Congreso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ley orgánica"
+    },
+    {
+     "id": "b",
+     "text": "Ley ordinaria"
+    },
+    {
+     "id": "c",
+     "text": "Decreto ley"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9flg0015qoas74hxup0v",
+   "stem": "¿En qué cámara se debaten primero los proyectos de ley del Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el Congreso de los Diputados"
+    },
+    {
+     "id": "b",
+     "text": "En el Tribunal Constitucional"
+    },
+    {
+     "id": "c",
+     "text": "En el Consejo de Estado"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9ggw0016qoasi87qq9gn",
+   "stem": "¿En qué publicación oficial se publican las leyes aprobadas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el Boletín Oficial del Estado (BOE)"
+    },
+    {
+     "id": "b",
+     "text": "En el registro civil"
+    },
+    {
+     "id": "c",
+     "text": "En la Gaceta del Congreso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9hc90017qoasf1fp9p1o",
+   "stem": "¿Quién sanciona y promulga las leyes aprobadas por las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Rey"
+    },
+    {
+     "id": "b",
+     "text": "El Fiscal General del Estado"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Congreso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9i7m0018qoas2gt1gv5f",
+   "stem": "¿En nombre de quién administran justicia los jueces y magistrados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Del Rey"
+    },
+    {
+     "id": "b",
+     "text": "Del presidente del Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "Del Fiscal General"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9j350019qoasdgecipve",
+   "stem": "¿Cómo deben ser los jueces y magistrados en el ejercicio de su función?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Independientes y sometidos únicamente a la ley"
+    },
+    {
+     "id": "b",
+     "text": "Dependientes del Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "Elegidos por los ciudadanos en las urnas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9jyt001aqoassigzgczh",
+   "stem": "¿Cuál es el órgano judicial superior en todos los órdenes, salvo en materia constitucional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Tribunal Supremo"
+    },
+    {
+     "id": "b",
+     "text": "El Congreso de los Diputados"
+    },
+    {
+     "id": "c",
+     "text": "El Consejo de Estado"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9ku8001bqoasuri46gx8",
+   "stem": "¿Cuál es la función principal del Tribunal Constitucional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Interpretar y garantizar la Constitución"
+    },
+    {
+     "id": "b",
+     "text": "Aprobar los Presupuestos del Estado"
+    },
+    {
+     "id": "c",
+     "text": "Nombrar al presidente del Gobierno"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9lpm001cqoasmkeb9l1h",
+   "stem": "¿Cuántos magistrados componen el Tribunal Constitucional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "12"
+    },
+    {
+     "id": "b",
+     "text": "20"
+    },
+    {
+     "id": "c",
+     "text": "9"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9mky001dqoasketk2gok",
+   "stem": "¿Cuál es el órgano de gobierno del poder judicial?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Consejo General del Poder Judicial"
+    },
+    {
+     "id": "b",
+     "text": "El Ministerio de Justicia"
+    },
+    {
+     "id": "c",
+     "text": "El Senado"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9ng9001eqoasghupeni8",
+   "stem": "¿Qué tribunal, con sede en Madrid, juzga delitos como el terrorismo o el narcotráfico a gran escala?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Audiencia Nacional"
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal de Cuentas"
+    },
+    {
+     "id": "c",
+     "text": "El Defensor del Pueblo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9obm001fqoasprzdndvf",
+   "stem": "¿A través de qué institución participan los ciudadanos directamente en la justicia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El tribunal del jurado"
+    },
+    {
+     "id": "b",
+     "text": "El Consejo de Estado"
+    },
+    {
+     "id": "c",
+     "text": "La Junta Electoral"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9p6w001gqoas147t1531",
+   "stem": "¿Cuál es una misión del Ministerio Fiscal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Promover la acción de la justicia en defensa de la legalidad"
+    },
+    {
+     "id": "b",
+     "text": "Aprobar las leyes del Estado"
+    },
+    {
+     "id": "c",
+     "text": "Dirigir la política exterior"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9q2d001hqoaslnnne1n0",
+   "stem": "¿Quién dirige el Ministerio Fiscal en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Fiscal General del Estado"
+    },
+    {
+     "id": "b",
+     "text": "El presidente del Tribunal Supremo"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Congreso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9r1k001iqoasst5hpw84",
+   "stem": "Además de los senadores elegidos por los ciudadanos, ¿quién designa a otros senadores?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las Comunidades Autónomas"
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal Supremo"
+    },
+    {
+     "id": "c",
+     "text": "El Banco de España"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9s80001jqoas4lqc59sv",
+   "stem": "¿Quién dirige los debates y ordena los trabajos del Congreso de los Diputados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Congreso"
+    },
+    {
+     "id": "b",
+     "text": "El Fiscal General del Estado"
+    },
+    {
+     "id": "c",
+     "text": "El presidente del Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9t4i001kqoas9q5d1yqq",
+   "stem": "El Congreso de los Diputados está formado por 350 diputados.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9u01001lqoasrlt9m28h",
+   "stem": "El Tribunal Supremo es el órgano judicial superior en todos los órdenes, salvo en materia de garantías constitucionales.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9uvf001mqoasiazvcxua",
+   "stem": "El Tribunal Constitucional es el órgano encargado de aprobar las leyes del Estado.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9vqs001nqoastqga5rk9",
+   "stem": "Los ciudadanos pueden participar en la Administración de Justicia mediante la institución del jurado.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9wm5001oqoasgewhp489",
+   "stem": "¿En qué año se aprobó la Constitución Española vigente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1975"
+    },
+    {
+     "id": "b",
+     "text": "1978"
+    },
+    {
+     "id": "c",
+     "text": "1982"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9xhk001pqoasmemtdz5w",
+   "stem": "¿Cómo aprobó el pueblo español la Constitución de 1978?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mediante un referéndum"
+    },
+    {
+     "id": "b",
+     "text": "Por decreto del Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "Por decisión del Rey"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9ycz001qqoasv0pwuapm",
+   "stem": "¿En qué fecha se celebra el Día de la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 12 de octubre"
+    },
+    {
+     "id": "b",
+     "text": "El 6 de diciembre"
+    },
+    {
+     "id": "c",
+     "text": "El 1 de mayo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2l9z8f001rqoasp49ylbzc",
+   "stem": "¿Cuál es la forma política del Estado español según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La monarquía parlamentaria"
+    },
+    {
+     "id": "b",
+     "text": "La república federal"
+    },
+    {
+     "id": "c",
+     "text": "La monarquía absoluta"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la040001sqoasp34m0f0k",
+   "stem": "¿En quién reside la soberanía nacional según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el pueblo español"
+    },
+    {
+     "id": "b",
+     "text": "En el Rey"
+    },
+    {
+     "id": "c",
+     "text": "En el Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la0zl001tqoashqis4dj9",
+   "stem": "Según el artículo 1, España se constituye en un Estado...",
+   "options": [
+    {
+     "id": "a",
+     "text": "social y democrático de Derecho"
+    },
+    {
+     "id": "b",
+     "text": "confesional y autoritario"
+    },
+    {
+     "id": "c",
+     "text": "unitario y centralista"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la1xu001uqoasbm5esdei",
+   "stem": "¿De qué colores son las franjas de la bandera de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Roja, amarilla y roja"
+    },
+    {
+     "id": "b",
+     "text": "Roja, blanca y roja"
+    },
+    {
+     "id": "c",
+     "text": "Amarilla, roja y verde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la32c001vqoas0pd1l4v5",
+   "stem": "¿Cómo es la franja amarilla central respecto a cada franja roja?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De la misma anchura que cada franja roja"
+    },
+    {
+     "id": "b",
+     "text": "Del doble de anchura que cada franja roja"
+    },
+    {
+     "id": "c",
+     "text": "De la mitad de anchura que cada franja roja"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la3xy001wqoaspvwt1s0v",
+   "stem": "¿Cuál es la capital del Estado según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barcelona"
+    },
+    {
+     "id": "b",
+     "text": "Madrid"
+    },
+    {
+     "id": "c",
+     "text": "Sevilla"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la4ta001xqoasfjeixlhr",
+   "stem": "¿Cuál es la lengua española oficial del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El castellano"
+    },
+    {
+     "id": "b",
+     "text": "El catalán"
+    },
+    {
+     "id": "c",
+     "text": "El inglés"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la5ol001yqoasgr5wspjm",
+   "stem": "¿Cuál de estos es uno de los valores superiores del ordenamiento jurídico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La justicia"
+    },
+    {
+     "id": "b",
+     "text": "La obediencia"
+    },
+    {
+     "id": "c",
+     "text": "La riqueza"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la6jv001zqoasfh5f10ru",
+   "stem": "¿Qué poder del Estado ejerce las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El poder legislativo"
+    },
+    {
+     "id": "b",
+     "text": "El poder judicial"
+    },
+    {
+     "id": "c",
+     "text": "El poder ejecutivo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la7f80020qoaszyg5qece",
+   "stem": "¿Qué regula principalmente el Título I de la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los derechos y deberes fundamentales"
+    },
+    {
+     "id": "b",
+     "text": "La organización territorial"
+    },
+    {
+     "id": "c",
+     "text": "La reforma de la Constitución"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la8an0021qoas0r6yl15m",
+   "stem": "¿A partir de qué edad se puede votar en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A los 16 años"
+    },
+    {
+     "id": "b",
+     "text": "A los 18 años"
+    },
+    {
+     "id": "c",
+     "text": "A los 21 años"
+    }
+   ]
+  },
+  {
+   "where": "cmr2la96e0022qoasmbx4itg1",
+   "stem": "¿Cómo se caracteriza el sufragio en las elecciones españolas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Universal, libre, igual, directo y secreto"
+    },
+    {
+     "id": "b",
+     "text": "Restringido a los propietarios"
+    },
+    {
+     "id": "c",
+     "text": "Obligatorio y público"
+    }
+   ]
+  },
+  {
+   "where": "cmr2laa1s0023qoas9xx8kx0k",
+   "stem": "¿Qué dos cámaras se eligen en las elecciones generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Congreso de los Diputados y el Senado"
+    },
+    {
+     "id": "b",
+     "text": "El Gobierno y el Tribunal Supremo"
+    },
+    {
+     "id": "c",
+     "text": "Las Cortes y el Consejo de Ministros"
+    }
+   ]
+  },
+  {
+   "where": "cmr2laax90024qoasrw48kjud",
+   "stem": "¿A quiénes se elige en las elecciones municipales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A los concejales del Ayuntamiento"
+    },
+    {
+     "id": "b",
+     "text": "A los diputados del Congreso"
+    },
+    {
+     "id": "c",
+     "text": "A los eurodiputados"
+    }
+   ]
+  },
+  {
+   "where": "cmr2labsr0025qoas9izz7t3k",
+   "stem": "¿Qué se elige en las elecciones autonómicas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los miembros del parlamento de una comunidad autónoma"
+    },
+    {
+     "id": "b",
+     "text": "El presidente del Gobierno de España"
+    },
+    {
+     "id": "c",
+     "text": "Los magistrados del Tribunal Constitucional"
+    }
+   ]
+  },
+  {
+   "where": "cmr2laco20026qoasuhjlzshj",
+   "stem": "¿A quiénes se elige en las elecciones europeas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A los diputados del Parlamento Europeo"
+    },
+    {
+     "id": "b",
+     "text": "A los concejales de los municipios"
+    },
+    {
+     "id": "c",
+     "text": "A los senadores españoles"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ladjf0027qoask43gkkik",
+   "stem": "¿Qué expresan los partidos políticos según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El pluralismo político"
+    },
+    {
+     "id": "b",
+     "text": "La autoridad militar"
+    },
+    {
+     "id": "c",
+     "text": "La religión oficial"
+    }
+   ]
+  },
+  {
+   "where": "cmr2laehw0028qoasjfgf6jo6",
+   "stem": "¿Qué intereses defienden principalmente los sindicatos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los intereses económicos y sociales de los trabajadores"
+    },
+    {
+     "id": "b",
+     "text": "Los intereses de las empresas extranjeras"
+    },
+    {
+     "id": "c",
+     "text": "Los intereses del poder judicial"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lafd70029qoasn59etw1l",
+   "stem": "¿Qué es el censo electoral?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El registro de las personas con derecho a voto"
+    },
+    {
+     "id": "b",
+     "text": "La lista de partidos políticos"
+    },
+    {
+     "id": "c",
+     "text": "El recuento de votos de una elección"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lag8p002aqoasoakkr4nz",
+   "stem": "¿Cuántos diputados componen el Congreso de los Diputados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "250"
+    },
+    {
+     "id": "b",
+     "text": "350"
+    },
+    {
+     "id": "c",
+     "text": "500"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lah4i002bqoasdjutorh5",
+   "stem": "¿Qué significa que el voto es secreto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que nadie puede saber a quién vota cada persona"
+    },
+    {
+     "id": "b",
+     "text": "Que el voto se hace en voz alta"
+    },
+    {
+     "id": "c",
+     "text": "Que solo votan los cargos públicos"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lai05002cqoas2ugzl916",
+   "stem": "¿Qué derecho reconoce el artículo 22 de la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El derecho de asociación"
+    },
+    {
+     "id": "b",
+     "text": "El derecho a la propiedad privada"
+    },
+    {
+     "id": "c",
+     "text": "El derecho a la educación"
+    }
+   ]
+  },
+  {
+   "where": "cmr2laivn002dqoaskb2ksem7",
+   "stem": "¿Qué es un referéndum?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una consulta al pueblo para que decida sobre un asunto"
+    },
+    {
+     "id": "b",
+     "text": "Una reunión del Consejo de Ministros"
+    },
+    {
+     "id": "c",
+     "text": "Un juicio del Tribunal Supremo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lajr3002eqoas8ea8n0cg",
+   "stem": "La forma política del Estado español es la república.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lakmg002fqoasktjaxhd8",
+   "stem": "En España se puede votar a partir de los 18 años.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lalhs002gqoassb28vzv5",
+   "stem": "El pueblo español aprobó la Constitución de 1978 en un referéndum.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lamd2002hqoaspmn64p6t",
+   "stem": "La soberanía nacional reside en el pueblo español.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lan8e002iqoas6x2vcs66",
+   "stem": "Según el artículo 14 de la Constitución, ¿qué principio se garantiza a todos los españoles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La igualdad ante la ley, sin discriminación por nacimiento, raza, sexo, religión u opinión"
+    },
+    {
+     "id": "b",
+     "text": "El derecho a no pagar impuestos"
+    },
+    {
+     "id": "c",
+     "text": "El derecho a votar a partir de los 16 años"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lao3r002jqoas3lvabo7g",
+   "stem": "Además del derecho a la vida, ¿qué prohíbe expresamente el artículo 15 de la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La tortura y las penas o tratos inhumanos o degradantes"
+    },
+    {
+     "id": "b",
+     "text": "El derecho de huelga"
+    },
+    {
+     "id": "c",
+     "text": "La libertad de circulación"
+    }
+   ]
+  },
+  {
+   "where": "cmr2laoz5002kqoasl1v71rf4",
+   "stem": "¿Qué establece la Constitución española sobre la pena de muerte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra"
+    },
+    {
+     "id": "b",
+     "text": "Se aplica a los delitos más graves"
+    },
+    {
+     "id": "c",
+     "text": "La deciden los tribunales de cada comunidad autónoma"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lapus002lqoasq9ck5tb1",
+   "stem": "¿Qué garantiza el artículo 16 de la Constitución española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La libertad ideológica, religiosa y de culto de los individuos y las comunidades"
+    },
+    {
+     "id": "b",
+     "text": "Que todos los españoles deben tener la misma religión"
+    },
+    {
+     "id": "c",
+     "text": "El derecho a la propiedad privada"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lar1n002mqoasvqmswecy",
+   "stem": "Según la Constitución, ¿qué se afirma sobre la religión del Estado español?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguna confesión tendrá carácter estatal; los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad"
+    },
+    {
+     "id": "b",
+     "text": "La religión católica es la religión oficial del Estado"
+    },
+    {
+     "id": "c",
+     "text": "Está prohibido practicar cualquier religión"
+    }
+   ]
+  },
+  {
+   "where": "cmr2larx7002nqoasjy5p3e6c",
+   "stem": "¿Qué derecho reconoce el artículo 20 de la Constitución española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El derecho a expresar y difundir libremente pensamientos, ideas y opiniones"
+    },
+    {
+     "id": "b",
+     "text": "El derecho a la vivienda gratuita"
+    },
+    {
+     "id": "c",
+     "text": "El derecho a la nacionalidad automática"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lasso002oqoas0914pycv",
+   "stem": "Según el artículo 20 de la Constitución, ¿qué no puede existir sobre el ejercicio de la libertad de expresión?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La censura previa"
+    },
+    {
+     "id": "b",
+     "text": "El derecho de rectificación"
+    },
+    {
+     "id": "c",
+     "text": "El secreto profesional de los periodistas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lato3002pqoas8h3lsv0j",
+   "stem": "La Constitución española reconoce el derecho de reunión pacífica y sin armas.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lauji002qqoas4daw7b1u",
+   "stem": "Según la Constitución, para las manifestaciones en lugares de tránsito público se exige:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comunicación previa a la autoridad"
+    },
+    {
+     "id": "b",
+     "text": "Autorización del Rey"
+    },
+    {
+     "id": "c",
+     "text": "Un mínimo de mil participantes"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lavew002rqoasy8q4lgom",
+   "stem": "Según la Constitución, ¿qué tipo de asociaciones son ilegales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las que persigan fines o utilicen medios tipificados como delito"
+    },
+    {
+     "id": "b",
+     "text": "Las asociaciones culturales"
+    },
+    {
+     "id": "c",
+     "text": "Las asociaciones de vecinos"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lawa8002sqoasegzibo65",
+   "stem": "Según el artículo 27 de la Constitución, la enseñanza básica es:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Obligatoria y gratuita"
+    },
+    {
+     "id": "b",
+     "text": "Voluntaria y de pago"
+    },
+    {
+     "id": "c",
+     "text": "Solo para mayores de edad"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lax5q002tqoas29hpvn1x",
+   "stem": "Según el artículo 35, además de un derecho, el trabajo es para todos los españoles:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un deber"
+    },
+    {
+     "id": "b",
+     "text": "Un privilegio de los mayores de 50 años"
+    },
+    {
+     "id": "c",
+     "text": "Una opción reservada a los funcionarios"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lay1f002uqoas5s857h3h",
+   "stem": "¿Qué derecho reconoce el artículo 33 de la Constitución española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El derecho a la propiedad privada y a la herencia"
+    },
+    {
+     "id": "b",
+     "text": "El derecho a la asistencia sanitaria gratuita"
+    },
+    {
+     "id": "c",
+     "text": "El derecho a la objeción de conciencia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2layws002vqoasauqzywgh",
+   "stem": "Según el artículo 24 de la Constitución, toda persona tiene derecho a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "La tutela judicial efectiva de los jueces y tribunales"
+    },
+    {
+     "id": "b",
+     "text": "Elegir a su propio juez"
+    },
+    {
+     "id": "c",
+     "text": "No acudir nunca a los tribunales"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lazs5002wqoasxcm2mi18",
+   "stem": "Según la Constitución, mientras no se demuestre lo contrario, toda persona se considera:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Inocente (presunción de inocencia)"
+    },
+    {
+     "id": "b",
+     "text": "Culpable hasta el juicio"
+    },
+    {
+     "id": "c",
+     "text": "Responsable si la acusa la policía"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb0ni002xqoas4pyrdaeo",
+   "stem": "¿Para qué sirve el procedimiento de habeas corpus previsto en la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para poner a disposición judicial de forma inmediata a toda persona detenida ilegalmente"
+    },
+    {
+     "id": "b",
+     "text": "Para reclamar el pago de una deuda"
+    },
+    {
+     "id": "c",
+     "text": "Para solicitar la nacionalidad española"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb1is002yqoasp4xtel82",
+   "stem": "Según la Constitución, la detención preventiva no puede durar más de:",
+   "options": [
+    {
+     "id": "a",
+     "text": "72 horas"
+    },
+    {
+     "id": "b",
+     "text": "24 horas"
+    },
+    {
+     "id": "c",
+     "text": "10 días"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb2hb002zqoas5elfum4j",
+   "stem": "Según la Constitución, ¿en qué caso puede entrarse en el domicilio de una persona sin su consentimiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con resolución judicial o en caso de flagrante delito"
+    },
+    {
+     "id": "b",
+     "text": "Siempre que lo decida un vecino"
+    },
+    {
+     "id": "c",
+     "text": "Nunca, en ninguna circunstancia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb3cq0030qoasksd702o4",
+   "stem": "Según el artículo 18 de la Constitución, ¿qué se garantiza, salvo resolución judicial?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El secreto de las comunicaciones, en especial las postales, telegráficas y telefónicas"
+    },
+    {
+     "id": "b",
+     "text": "El derecho a no trabajar"
+    },
+    {
+     "id": "c",
+     "text": "La gratuidad del transporte público"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb4840031qoas967um69v",
+   "stem": "¿Qué derechos garantiza el artículo 18.1 de la Constitución española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El derecho al honor, a la intimidad personal y familiar y a la propia imagen"
+    },
+    {
+     "id": "b",
+     "text": "El derecho a la educación universitaria gratuita"
+    },
+    {
+     "id": "c",
+     "text": "El derecho al voto de los extranjeros"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb53m0032qoas2nxzf8ze",
+   "stem": "La Constitución española prevé que la ley limite el uso de la informática para garantizar el honor y la intimidad de los ciudadanos, lo que fundamenta la protección de datos personales.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb5z70033qoas6zvvwdvs",
+   "stem": "Según el artículo 31 de la Constitución, ¿cómo deben contribuir los ciudadanos al sostenimiento de los gastos públicos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De acuerdo con su capacidad económica, mediante un sistema tributario justo"
+    },
+    {
+     "id": "b",
+     "text": "Todos pagan la misma cantidad fija"
+    },
+    {
+     "id": "c",
+     "text": "Solo pagan impuestos los mayores de 65 años"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb6uw0034qoas6d0b3ln5",
+   "stem": "Según el artículo 30 de la Constitución, los españoles tienen el derecho y el deber de:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Defender a España"
+    },
+    {
+     "id": "b",
+     "text": "Aprender un segundo idioma extranjero"
+    },
+    {
+     "id": "c",
+     "text": "Comprar una vivienda"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb7q90035qoas7esh3sl4",
+   "stem": "Según el artículo 3 de la Constitución, respecto al castellano, todos los españoles tienen:",
+   "options": [
+    {
+     "id": "a",
+     "text": "El deber de conocerlo y el derecho a usarlo"
+    },
+    {
+     "id": "b",
+     "text": "La obligación de no usarlo en público"
+    },
+    {
+     "id": "c",
+     "text": "El derecho a sustituirlo por el inglés"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb8ll0036qoasr7ef4brx",
+   "stem": "En España la enseñanza básica es obligatoria y comprende, con carácter general, de los 6 a los 16 años.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lb9gy0037qoasqzujn0cc",
+   "stem": "¿Cuál es la función principal del Defensor del Pueblo según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Defender los derechos fundamentales de los ciudadanos, supervisando la actividad de la Administración"
+    },
+    {
+     "id": "b",
+     "text": "Aprobar los Presupuestos Generales del Estado"
+    },
+    {
+     "id": "c",
+     "text": "Nombrar al presidente del Gobierno"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbews0038qoasblckbl68",
+   "stem": "El Defensor del Pueblo es un alto comisionado designado por:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las Cortes Generales"
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal Constitucional"
+    },
+    {
+     "id": "c",
+     "text": "El Rey en solitario"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbfz00039qoascgc0c4ez",
+   "stem": "En España, respecto a mujeres y hombres, la ley garantiza:",
+   "options": [
+    {
+     "id": "a",
+     "text": "La igualdad de derechos y de trato, sin discriminación por razón de sexo"
+    },
+    {
+     "id": "b",
+     "text": "Que solo los hombres pueden votar"
+    },
+    {
+     "id": "c",
+     "text": "Que las mujeres no pueden ser funcionarias"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbh19003aqoassinrmakh",
+   "stem": "Según el artículo 14, ¿por cuál de estos motivos NO puede discriminarse a una persona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por su religión, raza, sexo, opinión o cualquier condición o circunstancia personal o social"
+    },
+    {
+     "id": "b",
+     "text": "Únicamente por su nacionalidad extranjera"
+    },
+    {
+     "id": "c",
+     "text": "La Constitución no prohíbe ninguna discriminación"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbikd003bqoas09bqmyze",
+   "stem": "¿Cuántas comunidades autónomas tiene España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "15 comunidades autónomas"
+    },
+    {
+     "id": "b",
+     "text": "17 comunidades autónomas"
+    },
+    {
+     "id": "c",
+     "text": "19 comunidades autónomas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbjg2003cqoas6rnawx8i",
+   "stem": "¿Cuáles son las dos ciudades autónomas de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ceuta y Melilla"
+    },
+    {
+     "id": "b",
+     "text": "Gibraltar y Tánger"
+    },
+    {
+     "id": "c",
+     "text": "Cádiz y Algeciras"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbkbi003dqoasi3mo503a",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de Andalucía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Málaga"
+    },
+    {
+     "id": "b",
+     "text": "Sevilla"
+    },
+    {
+     "id": "c",
+     "text": "Granada"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbl6v003eqoas0xwnqnvv",
+   "stem": "¿Cuál es la capital de la Comunidad de Madrid?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alcalá de Henares"
+    },
+    {
+     "id": "b",
+     "text": "Getafe"
+    },
+    {
+     "id": "c",
+     "text": "Madrid"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbm2a003fqoasq6312hnq",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de Cataluña?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barcelona"
+    },
+    {
+     "id": "b",
+     "text": "Tarragona"
+    },
+    {
+     "id": "c",
+     "text": "Girona"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbmxv003gqoasgqyavcvq",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de Galicia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A Coruña"
+    },
+    {
+     "id": "b",
+     "text": "Vigo"
+    },
+    {
+     "id": "c",
+     "text": "Santiago de Compostela"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbntl003hqoasjfcvj848",
+   "stem": "¿En qué ciudad tiene su sede el Parlamento Vasco, capital de la comunidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bilbao"
+    },
+    {
+     "id": "b",
+     "text": "Vitoria-Gasteiz"
+    },
+    {
+     "id": "c",
+     "text": "San Sebastián"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lboox003iqoaso60etbij",
+   "stem": "¿Cuál es la capital de la Comunidad Valenciana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alicante"
+    },
+    {
+     "id": "b",
+     "text": "Castellón de la Plana"
+    },
+    {
+     "id": "c",
+     "text": "Valencia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbpkd003jqoasfeq9tqyf",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de Aragón?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Huesca"
+    },
+    {
+     "id": "b",
+     "text": "Zaragoza"
+    },
+    {
+     "id": "c",
+     "text": "Teruel"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbqfs003kqoasq7rmolwp",
+   "stem": "¿Cuál es la capital del Principado de Asturias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gijón"
+    },
+    {
+     "id": "b",
+     "text": "Avilés"
+    },
+    {
+     "id": "c",
+     "text": "Oviedo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbre7003lqoaswecmezn3",
+   "stem": "¿En qué ciudad tienen su sede las Cortes de Castilla y León, capital de la comunidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Valladolid"
+    },
+    {
+     "id": "b",
+     "text": "Salamanca"
+    },
+    {
+     "id": "c",
+     "text": "Burgos"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbs9m003mqoaseaqdjq3c",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de Castilla-La Mancha?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Albacete"
+    },
+    {
+     "id": "b",
+     "text": "Toledo"
+    },
+    {
+     "id": "c",
+     "text": "Ciudad Real"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbt4z003nqoasz6hsrmxy",
+   "stem": "¿Qué dos ciudades comparten la capitalidad de la comunidad autónoma de Canarias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
+    },
+    {
+     "id": "b",
+     "text": "Arrecife y Puerto del Rosario"
+    },
+    {
+     "id": "c",
+     "text": "La Laguna y Telde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbu0g003oqoas8h99r73t",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de Extremadura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Badajoz"
+    },
+    {
+     "id": "b",
+     "text": "Mérida"
+    },
+    {
+     "id": "c",
+     "text": "Cáceres"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbuvr003pqoasc2zhp8ky",
+   "stem": "¿Cuál es la capital de la Comunidad Foral de Navarra?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tudela"
+    },
+    {
+     "id": "b",
+     "text": "Pamplona"
+    },
+    {
+     "id": "c",
+     "text": "Estella"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbvrm003qqoasa2ajvagv",
+   "stem": "¿En cuántas provincias se divide el territorio español?",
+   "options": [
+    {
+     "id": "a",
+     "text": "45 provincias"
+    },
+    {
+     "id": "b",
+     "text": "50 provincias"
+    },
+    {
+     "id": "c",
+     "text": "52 provincias"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbwn2003rqoas6cqk7v9b",
+   "stem": "¿Cómo se llama la persona que preside el ayuntamiento de un municipio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El alcalde"
+    },
+    {
+     "id": "b",
+     "text": "El presidente autonómico"
+    },
+    {
+     "id": "c",
+     "text": "El delegado del Gobierno"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbxih003sqoasu36wvrsf",
+   "stem": "¿Por quién está formado el pleno del ayuntamiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por los diputados provinciales"
+    },
+    {
+     "id": "b",
+     "text": "Por el alcalde y los concejales"
+    },
+    {
+     "id": "c",
+     "text": "Por los senadores de la provincia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbydv003tqoasvicvck95",
+   "stem": "¿Qué institución se encarga del gobierno y la administración de la provincia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La diputación provincial"
+    },
+    {
+     "id": "b",
+     "text": "El pleno municipal"
+    },
+    {
+     "id": "c",
+     "text": "El parlamento autonómico"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lbz9c003uqoasufu6t3xz",
+   "stem": "¿En qué administración se realiza el trámite de empadronamiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el ayuntamiento del municipio donde se reside"
+    },
+    {
+     "id": "b",
+     "text": "En el gobierno autonómico"
+    },
+    {
+     "id": "c",
+     "text": "En el Ministerio del Interior"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc04p003vqoas8xcv0r2q",
+   "stem": "¿Cómo se llama la norma institucional básica de cada comunidad autónoma?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El estatuto de autonomía"
+    },
+    {
+     "id": "b",
+     "text": "El código civil"
+    },
+    {
+     "id": "c",
+     "text": "El reglamento municipal"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc104003wqoas5wx9t2b3",
+   "stem": "¿Cuál de las siguientes es una competencia exclusiva del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La recogida de basuras de un municipio"
+    },
+    {
+     "id": "b",
+     "text": "Las relaciones internacionales y la defensa"
+    },
+    {
+     "id": "c",
+     "text": "El transporte urbano de una ciudad"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc1vf003xqoash1ser8v8",
+   "stem": "¿En qué comunidad autónoma es el catalán lengua cooficial junto al castellano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Cataluña"
+    },
+    {
+     "id": "b",
+     "text": "En Andalucía"
+    },
+    {
+     "id": "c",
+     "text": "En Extremadura"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc2tt003yqoast0xi9ffz",
+   "stem": "¿En qué comunidad autónoma es el euskera lengua cooficial junto al castellano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Galicia"
+    },
+    {
+     "id": "b",
+     "text": "En el País Vasco"
+    },
+    {
+     "id": "c",
+     "text": "En Cantabria"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc3pc003zqoaso3q2qtr5",
+   "stem": "¿Cuál es la lengua cooficial en la comunidad autónoma de Galicia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El gallego"
+    },
+    {
+     "id": "b",
+     "text": "El valenciano"
+    },
+    {
+     "id": "c",
+     "text": "El euskera"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc4kr0040qoas4852w0rq",
+   "stem": "¿En qué comunidad autónoma es el valenciano lengua cooficial junto al castellano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la Región de Murcia"
+    },
+    {
+     "id": "b",
+     "text": "En la Comunidad Valenciana"
+    },
+    {
+     "id": "c",
+     "text": "En las Islas Baleares"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc5g50041qoasc93dxncn",
+   "stem": "El modelo de organización territorial de España establecido por la Constitución de 1978 se conoce como Estado de las Autonomías.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc6bh0042qoas88hdnhez",
+   "stem": "El ayuntamiento es la institución encargada del gobierno y la administración del municipio.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc7d20043qoasrzjt2o2p",
+   "stem": "Ceuta y Melilla son ciudades autónomas de España.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc88w0044qoasw5p62xpx",
+   "stem": "La Comunidad de Madrid es una comunidad autónoma uniprovincial.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc9480045qoasfaq36ht0",
+   "stem": "¿En qué mar desemboca el río Ebro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el mar Mediterráneo"
+    },
+    {
+     "id": "b",
+     "text": "En el océano Atlántico"
+    },
+    {
+     "id": "c",
+     "text": "En el mar Cantábrico"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lc9zj0046qoasolm12gqg",
+   "stem": "¿Cuál es el río más largo de la Península Ibérica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Tajo"
+    },
+    {
+     "id": "b",
+     "text": "El Guadalquivir"
+    },
+    {
+     "id": "c",
+     "text": "El Miño"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcauu0047qoas5pr4rib0",
+   "stem": "¿Por qué comunidad autónoma discurre principalmente el río Guadalquivir?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Andalucía"
+    },
+    {
+     "id": "b",
+     "text": "Galicia"
+    },
+    {
+     "id": "c",
+     "text": "Cataluña"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcbqa0048qoasv9reqzux",
+   "stem": "¿En qué océano desemboca el río Duero, en la ciudad portuguesa de Oporto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el océano Atlántico"
+    },
+    {
+     "id": "b",
+     "text": "En el mar Mediterráneo"
+    },
+    {
+     "id": "c",
+     "text": "En el mar Cantábrico"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lccm40049qoasbr19lk0n",
+   "stem": "¿En qué comunidad autónoma se encuentra el nacimiento del río Miño?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Galicia"
+    },
+    {
+     "id": "b",
+     "text": "Aragón"
+    },
+    {
+     "id": "c",
+     "text": "Murcia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcdhg004aqoasxe25l8xj",
+   "stem": "El río Guadiana forma en un tramo la frontera entre España y...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Portugal"
+    },
+    {
+     "id": "b",
+     "text": "Francia"
+    },
+    {
+     "id": "c",
+     "text": "Andorra"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lced2004bqoasv2aliyjq",
+   "stem": "¿En qué isla se encuentra el Teide, la montaña más alta de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tenerife"
+    },
+    {
+     "id": "b",
+     "text": "Mallorca"
+    },
+    {
+     "id": "c",
+     "text": "Lanzarote"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcfbn004cqoasu1i6x2zd",
+   "stem": "¿En qué sistema montañoso se encuentra el pico Mulhacén?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sierra Nevada"
+    },
+    {
+     "id": "b",
+     "text": "Los Pirineos"
+    },
+    {
+     "id": "c",
+     "text": "Los Picos de Europa"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcg6z004dqoas8k7wqtq6",
+   "stem": "Los Pirineos forman la frontera natural entre España y...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Francia"
+    },
+    {
+     "id": "b",
+     "text": "Portugal"
+    },
+    {
+     "id": "c",
+     "text": "Italia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lch2e004eqoas8vyw0k3r",
+   "stem": "¿A qué gran cordillera pertenecen los Picos de Europa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A la Cordillera Cantábrica"
+    },
+    {
+     "id": "b",
+     "text": "Al Sistema Central"
+    },
+    {
+     "id": "c",
+     "text": "A los Pirineos"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lchxr004fqoasae4ry9yf",
+   "stem": "¿Cuál de estas sierras forma parte del Sistema Central?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Sierra de Guadarrama"
+    },
+    {
+     "id": "b",
+     "text": "La Sierra Nevada"
+    },
+    {
+     "id": "c",
+     "text": "Los Montes de Toledo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcit3004gqoasjfd0kw7i",
+   "stem": "¿Cuál de estas islas pertenece al archipiélago de las Islas Baleares?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menorca"
+    },
+    {
+     "id": "b",
+     "text": "El Hierro"
+    },
+    {
+     "id": "c",
+     "text": "La Gomera"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcjoh004hqoaskwjvbqau",
+   "stem": "¿Cuál es la capital de la comunidad autónoma de las Islas Baleares?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Palma"
+    },
+    {
+     "id": "b",
+     "text": "Ibiza"
+    },
+    {
+     "id": "c",
+     "text": "Mahón"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lckk6004iqoasuvitpet7",
+   "stem": "¿En qué océano se encuentran las Islas Canarias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el océano Atlántico"
+    },
+    {
+     "id": "b",
+     "text": "En el mar Mediterráneo"
+    },
+    {
+     "id": "c",
+     "text": "En el mar Cantábrico"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lclfi004jqoasg3y2vvv5",
+   "stem": "¿Cuál de estas islas pertenece al archipiélago de las Islas Canarias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fuerteventura"
+    },
+    {
+     "id": "b",
+     "text": "Formentera"
+    },
+    {
+     "id": "c",
+     "text": "Mallorca"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcmau004kqoas3llazk03",
+   "stem": "¿Cuáles son las dos capitales de la comunidad autónoma de Canarias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
+    },
+    {
+     "id": "b",
+     "text": "Arrecife y Puerto del Rosario"
+    },
+    {
+     "id": "c",
+     "text": "La Laguna y Telde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcn67004lqoas7ihz6tj8",
+   "stem": "¿Qué mar baña la costa norte de España, en Asturias y Cantabria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El mar Cantábrico"
+    },
+    {
+     "id": "b",
+     "text": "El mar Mediterráneo"
+    },
+    {
+     "id": "c",
+     "text": "El mar Báltico"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lco1l004mqoas4bis2laq",
+   "stem": "El estrecho de Gibraltar separa Europa del continente...",
+   "options": [
+    {
+     "id": "a",
+     "text": "africano"
+    },
+    {
+     "id": "b",
+     "text": "asiático"
+    },
+    {
+     "id": "c",
+     "text": "americano"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcox5004nqoaszmkb5h1w",
+   "stem": "¿Con cuál de estos países comparte España frontera terrestre en la Península?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Portugal"
+    },
+    {
+     "id": "b",
+     "text": "Italia"
+    },
+    {
+     "id": "c",
+     "text": "Alemania"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcpsj004oqoasavscdj13",
+   "stem": "¿Qué pequeño país, situado en los Pirineos, tiene frontera con España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Andorra"
+    },
+    {
+     "id": "b",
+     "text": "Mónaco"
+    },
+    {
+     "id": "c",
+     "text": "Luxemburgo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcqr0004pqoasw7je6tou",
+   "stem": "Las ciudades autónomas de Ceuta y Melilla tienen frontera terrestre con...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Marruecos"
+    },
+    {
+     "id": "b",
+     "text": "Argelia"
+    },
+    {
+     "id": "c",
+     "text": "Portugal"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcrme004qqoasrhp6k1zs",
+   "stem": "¿Qué es la Meseta Central?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una gran llanura elevada situada en el centro de la Península"
+    },
+    {
+     "id": "b",
+     "text": "Un archipiélago del mar Mediterráneo"
+    },
+    {
+     "id": "c",
+     "text": "Un río del sur de España"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcshw004rqoasfkby8jus",
+   "stem": "¿En qué comunidad autónoma se encuentra el cabo de Finisterre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Galicia"
+    },
+    {
+     "id": "b",
+     "text": "Andalucía"
+    },
+    {
+     "id": "c",
+     "text": "Cataluña"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lctde004sqoasxx04mlbh",
+   "stem": "En comparación con la Península, en las Islas Canarias el reloj marca...",
+   "options": [
+    {
+     "id": "a",
+     "text": "una hora menos"
+    },
+    {
+     "id": "b",
+     "text": "una hora más"
+    },
+    {
+     "id": "c",
+     "text": "la misma hora"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcu8s004tqoass3pfx0cr",
+   "stem": "La costa norte de España, con lluvias frecuentes y temperaturas suaves, tiene un clima...",
+   "options": [
+    {
+     "id": "a",
+     "text": "oceánico o atlántico"
+    },
+    {
+     "id": "b",
+     "text": "desértico"
+    },
+    {
+     "id": "c",
+     "text": "polar"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcvd9004uqoasdxjloxyg",
+   "stem": "¿En qué península se sitúa la mayor parte del territorio de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la Península Ibérica"
+    },
+    {
+     "id": "b",
+     "text": "En la Península Itálica"
+    },
+    {
+     "id": "c",
+     "text": "En la Península Balcánica"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcw93004vqoas5w0dtx19",
+   "stem": "El río Ebro desemboca en el mar Mediterráneo.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcx4j004wqoasozsz493b",
+   "stem": "Sierra Nevada se encuentra en la comunidad autónoma de Andalucía.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcxzz004xqoasjd65kvxs",
+   "stem": "Gibraltar es un territorio situado en el sur de la Península que está bajo administración del Reino Unido.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lcyvc004yqoaszuxxq1lc",
+   "stem": "El río Guadalquivir pasa por la ciudad de Sevilla.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lczqp004zqoascb0u5nyz",
+   "stem": "¿Qué nombre daban los romanos al territorio de la península ibérica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hispania"
+    },
+    {
+     "id": "b",
+     "text": "Lusitania Magna"
+    },
+    {
+     "id": "c",
+     "text": "Iberia Nova"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld0m30050qoashali5jg3",
+   "stem": "El famoso acueducto romano que se conserva en España se encuentra en la ciudad de:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Segovia"
+    },
+    {
+     "id": "b",
+     "text": "Bilbao"
+    },
+    {
+     "id": "c",
+     "text": "Santander"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld1ht0051qoasumkfs18r",
+   "stem": "¿Con qué nombre se conoce el territorio de la península ibérica que estuvo bajo dominio musulmán en la Edad Media?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al-Ándalus"
+    },
+    {
+     "id": "b",
+     "text": "Al-Magreb"
+    },
+    {
+     "id": "c",
+     "text": "Al-Sáhara"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld2gh0052qoaslx7d04bs",
+   "stem": "La Alhambra, uno de los monumentos más importantes del arte andalusí, se encuentra en:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Granada"
+    },
+    {
+     "id": "b",
+     "text": "Valencia"
+    },
+    {
+     "id": "c",
+     "text": "Oviedo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld3bu0053qoasa4kuf78r",
+   "stem": "¿Cómo se llama el largo proceso por el que los reinos cristianos recuperaron el territorio dominado por los musulmanes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Reconquista"
+    },
+    {
+     "id": "b",
+     "text": "La Ilustración"
+    },
+    {
+     "id": "c",
+     "text": "La Transición"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld4780054qoaszxeih3uw",
+   "stem": "¿Quiénes fueron los Reyes Católicos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isabel de Castilla y Fernando de Aragón"
+    },
+    {
+     "id": "b",
+     "text": "Juana y Felipe"
+    },
+    {
+     "id": "c",
+     "text": "Carlos y Sofía"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld52t0055qoas9ybmd6l7",
+   "stem": "¿En qué año conquistaron los Reyes Católicos el reino de Granada?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1492"
+    },
+    {
+     "id": "b",
+     "text": "1512"
+    },
+    {
+     "id": "c",
+     "text": "1392"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld5yh0056qoas8z1si4wk",
+   "stem": "Cristóbal Colón llegó a América en 1492.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld6ts0057qoasshe1ejwu",
+   "stem": "¿Qué reina apoyó el primer viaje de Cristóbal Colón a América?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isabel la Católica"
+    },
+    {
+     "id": "b",
+     "text": "Juana la Loca"
+    },
+    {
+     "id": "c",
+     "text": "María Cristina"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld7p40058qoas3j9o6nbd",
+   "stem": "El rey Carlos I de España fue también emperador con el nombre de:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Carlos V de Alemania"
+    },
+    {
+     "id": "b",
+     "text": "Carlos III de Nápoles"
+    },
+    {
+     "id": "c",
+     "text": "Carlos II de Inglaterra"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld8kg0059qoassc83nknq",
+   "stem": "¿Qué monumento mandó construir el rey Felipe II?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Monasterio de El Escorial"
+    },
+    {
+     "id": "b",
+     "text": "La Sagrada Familia"
+    },
+    {
+     "id": "c",
+     "text": "El Museo del Prado"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ld9g0005aqoasb9vsl6rw",
+   "stem": "¿En qué siglo se desarrolló principalmente la Ilustración en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el siglo XVIII"
+    },
+    {
+     "id": "b",
+     "text": "En el siglo XV"
+    },
+    {
+     "id": "c",
+     "text": "En el siglo XX"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldabl005bqoasygl5ka8q",
+   "stem": "¿Qué rey del siglo XVIII es conocido como un monarca ilustrado que reformó la ciudad de Madrid?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Carlos III"
+    },
+    {
+     "id": "b",
+     "text": "Fernando VII"
+    },
+    {
+     "id": "c",
+     "text": "Alfonso XIII"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldb6z005cqoasp0r17xdt",
+   "stem": "La Guerra de la Independencia española, iniciada en 1808, se libró contra las tropas de:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Napoleón (Francia)"
+    },
+    {
+     "id": "b",
+     "text": "Inglaterra"
+    },
+    {
+     "id": "c",
+     "text": "Portugal"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldc2g005dqoashlstzh3f",
+   "stem": "El levantamiento del pueblo de Madrid contra las tropas francesas en 1808 se conmemora el:",
+   "options": [
+    {
+     "id": "a",
+     "text": "2 de mayo"
+    },
+    {
+     "id": "b",
+     "text": "12 de octubre"
+    },
+    {
+     "id": "c",
+     "text": "6 de diciembre"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldcxv005eqoas3snjkanj",
+   "stem": "¿En qué ciudad se aprobó la primera Constitución española, en 1812?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cádiz"
+    },
+    {
+     "id": "b",
+     "text": "Barcelona"
+    },
+    {
+     "id": "c",
+     "text": "Zaragoza"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lddt9005fqoasol1naft5",
+   "stem": "¿Con qué apodo popular se conoce la Constitución española de 1812?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Pepa"
+    },
+    {
+     "id": "b",
+     "text": "La Niña"
+    },
+    {
+     "id": "c",
+     "text": "La Gloriosa"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lders005gqoasctb5tuya",
+   "stem": "¿En qué año se proclamó la Segunda República española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1931"
+    },
+    {
+     "id": "b",
+     "text": "1921"
+    },
+    {
+     "id": "c",
+     "text": "1945"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldfn7005hqoasamfs9oi5",
+   "stem": "Durante la Segunda República se reconoció por primera vez el derecho al voto de las mujeres en España.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldgij005iqoasvnj89vxr",
+   "stem": "¿En qué años tuvo lugar la Guerra Civil española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre 1936 y 1939"
+    },
+    {
+     "id": "b",
+     "text": "Entre 1914 y 1918"
+    },
+    {
+     "id": "c",
+     "text": "Entre 1950 y 1955"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldhdw005jqoasi2kpslgl",
+   "stem": "¿Quién gobernó España de forma dictatorial tras la Guerra Civil?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Francisco Franco"
+    },
+    {
+     "id": "b",
+     "text": "Manuel Azaña"
+    },
+    {
+     "id": "c",
+     "text": "Adolfo Suárez"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldi9k005kqoashv3i250k",
+   "stem": "¿En qué año murió Francisco Franco, poniendo fin a la dictadura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1975"
+    },
+    {
+     "id": "b",
+     "text": "1965"
+    },
+    {
+     "id": "c",
+     "text": "1982"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldj9b005lqoas1mbx2ltb",
+   "stem": "¿Cómo se llama el periodo en el que España pasó de la dictadura a la democracia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Transición"
+    },
+    {
+     "id": "b",
+     "text": "La Reconquista"
+    },
+    {
+     "id": "c",
+     "text": "La Restauración"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldk81005mqoashesv1lq1",
+   "stem": "¿Quién fue el primer presidente del Gobierno elegido en las primeras elecciones democráticas de la Transición?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Adolfo Suárez"
+    },
+    {
+     "id": "b",
+     "text": "Felipe González"
+    },
+    {
+     "id": "c",
+     "text": "José María Aznar"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldl3e005nqoaszduwby7s",
+   "stem": "¿En qué año se aprobó la Constitución española que está actualmente vigente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1978"
+    },
+    {
+     "id": "b",
+     "text": "1812"
+    },
+    {
+     "id": "c",
+     "text": "1931"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldlyr005oqoasbeiivhck",
+   "stem": "¿A qué acontecimiento se refiere el conocido \"23-F\" de 1981?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A un intento de golpe de Estado"
+    },
+    {
+     "id": "b",
+     "text": "A la entrada en el euro"
+    },
+    {
+     "id": "c",
+     "text": "A la muerte de Franco"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldmu4005pqoasxn58395i",
+   "stem": "¿En qué año entró España en la Comunidad Económica Europea (hoy Unión Europea)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1986"
+    },
+    {
+     "id": "b",
+     "text": "1975"
+    },
+    {
+     "id": "c",
+     "text": "2002"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldnpf005qqoassz9097d5",
+   "stem": "¿A qué organización internacional se refería el referéndum celebrado en España en 1986?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A la OTAN"
+    },
+    {
+     "id": "b",
+     "text": "A la ONU"
+    },
+    {
+     "id": "c",
+     "text": "A la UNESCO"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldokp005rqoas63aeqg6i",
+   "stem": "¿En qué año entró en circulación el euro como moneda en España, sustituyendo a la peseta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2002"
+    },
+    {
+     "id": "b",
+     "text": "1992"
+    },
+    {
+     "id": "c",
+     "text": "2010"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldpg2005sqoasicwiq6oa",
+   "stem": "La Mezquita de Córdoba es un monumento construido durante la época de dominio musulmán en España.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldqev005tqoasl5httqjq",
+   "stem": "¿Quién escribió 'Don Quijote de la Mancha'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Miguel de Cervantes"
+    },
+    {
+     "id": "b",
+     "text": "Lope de Vega"
+    },
+    {
+     "id": "c",
+     "text": "Federico García Lorca"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldrab005uqoas8p8ulajl",
+   "stem": "¿Cómo se llama el escudero que acompaña a Don Quijote?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sancho Panza"
+    },
+    {
+     "id": "b",
+     "text": "Dulcinea del Toboso"
+    },
+    {
+     "id": "c",
+     "text": "Rocinante"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lds5q005vqoasuhltv1jh",
+   "stem": "¿A qué género literario se dedicó principalmente Lope de Vega?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al teatro"
+    },
+    {
+     "id": "b",
+     "text": "A la novela histórica"
+    },
+    {
+     "id": "c",
+     "text": "Al ensayo científico"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldt13005wqoasjnn312sc",
+   "stem": "Federico García Lorca fue un famoso poeta y autor de obras de teatro. ¿Cuál de estas es una obra suya?",
+   "options": [
+    {
+     "id": "a",
+     "text": "'La casa de Bernarda Alba'"
+    },
+    {
+     "id": "b",
+     "text": "'Don Juan Tenorio'"
+    },
+    {
+     "id": "c",
+     "text": "'La Celestina'"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldtwf005xqoasio59k61e",
+   "stem": "¿A qué se dedicó Antonio Machado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fue poeta"
+    },
+    {
+     "id": "b",
+     "text": "Fue pintor"
+    },
+    {
+     "id": "c",
+     "text": "Fue arquitecto"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldurt005yqoaszoqtf451",
+   "stem": "Camilo José Cela recibió en 1989 un importante premio internacional. ¿Cuál fue?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Premio Nobel de Literatura"
+    },
+    {
+     "id": "b",
+     "text": "El Premio Nobel de la Paz"
+    },
+    {
+     "id": "c",
+     "text": "El Premio Nobel de Medicina"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldvn6005zqoas51e9slef",
+   "stem": "¿Quién escribió el libro 'Platero y yo'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Juan Ramón Jiménez"
+    },
+    {
+     "id": "b",
+     "text": "Antonio Machado"
+    },
+    {
+     "id": "c",
+     "text": "Miguel de Unamuno"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldwij0060qoasae4gwkm6",
+   "stem": "¿Quién pintó el cuadro 'Las meninas'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diego Velázquez"
+    },
+    {
+     "id": "b",
+     "text": "Francisco de Goya"
+    },
+    {
+     "id": "c",
+     "text": "El Greco"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldxdw0061qoassal7xxoa",
+   "stem": "Francisco de Goya fue un famoso español. ¿A qué se dedicó?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A la pintura"
+    },
+    {
+     "id": "b",
+     "text": "A la música"
+    },
+    {
+     "id": "c",
+     "text": "A la literatura"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldy990062qoasp7yxaozk",
+   "stem": "¿En qué ciudad española vivió y trabajó sobre todo el pintor El Greco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Toledo"
+    },
+    {
+     "id": "b",
+     "text": "En Sevilla"
+    },
+    {
+     "id": "c",
+     "text": "En Bilbao"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ldz4z0063qoaso7ko3jjl",
+   "stem": "¿Quién pintó el cuadro 'Guernica'?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pablo Picasso"
+    },
+    {
+     "id": "b",
+     "text": "Salvador Dalí"
+    },
+    {
+     "id": "c",
+     "text": "Joan Miró"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le00d0064qoas2maytlo6",
+   "stem": "¿En qué museo de Madrid se expone el 'Guernica' de Picasso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el Museo Reina Sofía"
+    },
+    {
+     "id": "b",
+     "text": "En el Museo del Prado"
+    },
+    {
+     "id": "c",
+     "text": "En el Museo Guggenheim"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le0vt0065qoas06t553sh",
+   "stem": "Salvador Dalí fue un famoso representante de un movimiento artístico. ¿Cuál?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El surrealismo"
+    },
+    {
+     "id": "b",
+     "text": "El Renacimiento"
+    },
+    {
+     "id": "c",
+     "text": "El Barroco"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le1r50066qoascu7unydg",
+   "stem": "¿En qué ciudad española se encuentra el Museo del Prado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Madrid"
+    },
+    {
+     "id": "b",
+     "text": "En Barcelona"
+    },
+    {
+     "id": "c",
+     "text": "En Valencia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le2pk0067qoasyhjw8ui3",
+   "stem": "¿En qué ciudad española está el Museo Guggenheim?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Bilbao"
+    },
+    {
+     "id": "b",
+     "text": "En Sevilla"
+    },
+    {
+     "id": "c",
+     "text": "En Málaga"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le3kw0068qoas9ccwew3v",
+   "stem": "¿Quién diseñó la basílica de la Sagrada Familia de Barcelona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Antoni Gaudí"
+    },
+    {
+     "id": "b",
+     "text": "Diego Velázquez"
+    },
+    {
+     "id": "c",
+     "text": "Santiago Calatrava"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le4g70069qoasi8lwgctr",
+   "stem": "¿En qué ciudad española se encuentra la Alhambra?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Granada"
+    },
+    {
+     "id": "b",
+     "text": "En Córdoba"
+    },
+    {
+     "id": "c",
+     "text": "En Segovia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le5bi006aqoasy53cvpg2",
+   "stem": "El acueducto de Segovia es una construcción de origen...",
+   "options": [
+    {
+     "id": "a",
+     "text": "romano"
+    },
+    {
+     "id": "b",
+     "text": "árabe"
+    },
+    {
+     "id": "c",
+     "text": "moderno"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le66w006bqoaso4v3ka1m",
+   "stem": "El flamenco fue declarado por la UNESCO...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Patrimonio Cultural Inmaterial de la Humanidad"
+    },
+    {
+     "id": "b",
+     "text": "un deporte olímpico"
+    },
+    {
+     "id": "c",
+     "text": "una lengua oficial"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le72f006cqoasqi3zzl7g",
+   "stem": "Pedro Almodóvar es un famoso español. ¿A qué se dedica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es director de cine"
+    },
+    {
+     "id": "b",
+     "text": "Es futbolista"
+    },
+    {
+     "id": "c",
+     "text": "Es cantante de ópera"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le837006dqoasxokob7xw",
+   "stem": "¿A qué se dedican los premios Goya en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Premian lo mejor del cine español"
+    },
+    {
+     "id": "b",
+     "text": "Premian la mejor novela del año"
+    },
+    {
+     "id": "c",
+     "text": "Premian a los mejores deportistas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le8zv006eqoasqglwad9w",
+   "stem": "¿Qué día se celebra la fiesta de los Reyes Magos en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 6 de enero"
+    },
+    {
+     "id": "b",
+     "text": "El 25 de diciembre"
+    },
+    {
+     "id": "c",
+     "text": "El 1 de noviembre"
+    }
+   ]
+  },
+  {
+   "where": "cmr2le9v9006fqoas0xfvatk8",
+   "stem": "Los San Fermines, con sus famosos encierros, se celebran en...",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pamplona"
+    },
+    {
+     "id": "b",
+     "text": "Valencia"
+    },
+    {
+     "id": "c",
+     "text": "Sevilla"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leaqn006gqoasf1mqjte5",
+   "stem": "¿En qué ciudad española se celebran las Fallas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Valencia"
+    },
+    {
+     "id": "b",
+     "text": "En Bilbao"
+    },
+    {
+     "id": "c",
+     "text": "En Granada"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leblx006hqoas4sm5j4rz",
+   "stem": "¿En qué ciudad se celebra la Feria de Abril?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Sevilla"
+    },
+    {
+     "id": "b",
+     "text": "En Madrid"
+    },
+    {
+     "id": "c",
+     "text": "En Zaragoza"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lechb006iqoaslmvdfyxe",
+   "stem": "En la fiesta de la Tomatina, ¿qué se lanza la gente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tomates"
+    },
+    {
+     "id": "b",
+     "text": "Naranjas"
+    },
+    {
+     "id": "c",
+     "text": "Harina"
+    }
+   ]
+  },
+  {
+   "where": "cmr2ledcm006jqoasr98gt6xu",
+   "stem": "En Nochevieja, es tradición en España tomar doce uvas con las campanadas. ¿Cuándo se hace?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A medianoche del 31 de diciembre"
+    },
+    {
+     "id": "b",
+     "text": "Al mediodía del 1 de enero"
+    },
+    {
+     "id": "c",
+     "text": "La noche del 6 de enero"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leeb3006kqoasxi10wc90",
+   "stem": "¿Cuál es el ingrediente principal de la paella?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El arroz"
+    },
+    {
+     "id": "b",
+     "text": "La patata"
+    },
+    {
+     "id": "c",
+     "text": "El pan"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lef6m006lqoasnipi1l45",
+   "stem": "El gazpacho es una sopa que normalmente se toma...",
+   "options": [
+    {
+     "id": "a",
+     "text": "fría"
+    },
+    {
+     "id": "b",
+     "text": "muy caliente"
+    },
+    {
+     "id": "c",
+     "text": "congelada como un helado"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leg2n006mqoasnqwgxufd",
+   "stem": "La tortilla de patatas (también llamada tortilla española) se prepara con huevo y patatas.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2legy2006nqoasqtsnyz2l",
+   "stem": "La guitarra española es el instrumento principal que acompaña al cante flamenco.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lehtf006oqoas2zlz84su",
+   "stem": "Joan Miró fue un pintor y escultor español.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leios006pqoas4mblbgvh",
+   "stem": "El jamón ibérico es un producto que se obtiene del cerdo.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lejk6006qqoasnrc51z4d",
+   "stem": "¿Qué número se marca en España para pedir ayuda ante una emergencia (bomberos, policía o ambulancia)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 112"
+    },
+    {
+     "id": "b",
+     "text": "El 100"
+    },
+    {
+     "id": "c",
+     "text": "El 999"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lekfj006rqoas80kwzusy",
+   "stem": "¿Cómo se llama el documento que identifica a cada persona en la sanidad pública española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La tarjeta sanitaria individual"
+    },
+    {
+     "id": "b",
+     "text": "El carné de conducir"
+    },
+    {
+     "id": "c",
+     "text": "La cartilla de ahorros"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lelb0006sqoas1bkco14c",
+   "stem": "¿Dónde atiende habitualmente el médico de familia en la atención primaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el centro de salud"
+    },
+    {
+     "id": "b",
+     "text": "En el ayuntamiento"
+    },
+    {
+     "id": "c",
+     "text": "En la comisaría"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lem6d006tqoas2c643rtc",
+   "stem": "¿A qué servicio del hospital se acude cuando se necesita atención médica inmediata?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A urgencias"
+    },
+    {
+     "id": "b",
+     "text": "A recursos humanos"
+    },
+    {
+     "id": "c",
+     "text": "A administración"
+    }
+   ]
+  },
+  {
+   "where": "cmr2len1q006uqoasmt7xe74n",
+   "stem": "¿Cómo se llama el organismo público que gestiona las pensiones y prestaciones de los trabajadores en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Seguridad Social"
+    },
+    {
+     "id": "b",
+     "text": "La Agencia Tributaria"
+    },
+    {
+     "id": "c",
+     "text": "El Registro Civil"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lenxc006vqoaslnofjmzu",
+   "stem": "¿Hasta qué edad es obligatoria la escolarización en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hasta los 16 años"
+    },
+    {
+     "id": "b",
+     "text": "Hasta los 12 años"
+    },
+    {
+     "id": "c",
+     "text": "Hasta los 21 años"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leot2006wqoasu39ucg8u",
+   "stem": "¿Cómo se llama la etapa educativa obligatoria que empieza normalmente a los 6 años?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Educación Primaria"
+    },
+    {
+     "id": "b",
+     "text": "Bachillerato"
+    },
+    {
+     "id": "c",
+     "text": "Formación Profesional de grado superior"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lepog006xqoasbhiioxwn",
+   "stem": "¿Qué significan las siglas ESO?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Educación Secundaria Obligatoria"
+    },
+    {
+     "id": "b",
+     "text": "Escuela Superior Oficial"
+    },
+    {
+     "id": "c",
+     "text": "Enseñanza Social Obligatoria"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leqmw006yqoasat4tmxbe",
+   "stem": "¿Qué etapa, posterior a la ESO y no obligatoria, prepara habitualmente para acceder a la universidad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Bachillerato"
+    },
+    {
+     "id": "b",
+     "text": "La Educación Infantil"
+    },
+    {
+     "id": "c",
+     "text": "La Educación Primaria"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leria006zqoas9yu4foi7",
+   "stem": "¿Qué estudios están orientados a preparar para el ejercicio de una profesión concreta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Formación Profesional (FP)"
+    },
+    {
+     "id": "b",
+     "text": "La Educación Infantil"
+    },
+    {
+     "id": "c",
+     "text": "El padrón municipal"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lesdn0070qoas410bzgfs",
+   "stem": "¿En qué administración se realiza el empadronamiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el ayuntamiento del municipio donde se vive"
+    },
+    {
+     "id": "b",
+     "text": "En la Agencia Tributaria"
+    },
+    {
+     "id": "c",
+     "text": "En el centro de salud"
+    }
+   ]
+  },
+  {
+   "where": "cmr2let980071qoasmjsp0d99",
+   "stem": "¿Qué es el padrón municipal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El registro de las personas que residen en un municipio"
+    },
+    {
+     "id": "b",
+     "text": "Un impuesto sobre las viviendas"
+    },
+    {
+     "id": "c",
+     "text": "Un tipo de contrato de trabajo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leu4k0072qoasy6qsrsy0",
+   "stem": "¿Qué significan las siglas DNI?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Documento Nacional de Identidad"
+    },
+    {
+     "id": "b",
+     "text": "Documento Numérico Individual"
+    },
+    {
+     "id": "c",
+     "text": "Declaración Nacional de Impuestos"
+    }
+   ]
+  },
+  {
+   "where": "cmr2levnt0073qoasgn8ljv81",
+   "stem": "¿A quién se asigna el NIE (Número de Identidad de Extranjero)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las personas extranjeras que realizan trámites en España"
+    },
+    {
+     "id": "b",
+     "text": "Solo a los menores de edad españoles"
+    },
+    {
+     "id": "c",
+     "text": "A las empresas del sector público"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lewph0074qoasqbpzma6p",
+   "stem": "¿Qué documento se necesita habitualmente para viajar a países de fuera de la Unión Europea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El pasaporte"
+    },
+    {
+     "id": "b",
+     "text": "La tarjeta sanitaria"
+    },
+    {
+     "id": "c",
+     "text": "El certificado de empadronamiento"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lexle0075qoass55vethj",
+   "stem": "¿Qué significan las siglas SEPE?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Servicio Público de Empleo Estatal"
+    },
+    {
+     "id": "b",
+     "text": "Sociedad Española de Pensiones y Empleo"
+    },
+    {
+     "id": "c",
+     "text": "Seguro Especial de Prestaciones Económicas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2leygo0076qoasmp4slli3",
+   "stem": "¿Cómo se conoce popularmente la prestación por desempleo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El paro"
+    },
+    {
+     "id": "b",
+     "text": "La nómina"
+    },
+    {
+     "id": "c",
+     "text": "El IVA"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lezc00077qoasl4fwjmtn",
+   "stem": "¿Qué es la nómina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El documento que detalla el salario y las deducciones del trabajador"
+    },
+    {
+     "id": "b",
+     "text": "El registro de vecinos del municipio"
+    },
+    {
+     "id": "c",
+     "text": "El documento de identidad de los extranjeros"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf07c0078qoasv6ukh6gg",
+   "stem": "¿Qué documento recoge las condiciones acordadas entre la empresa y el trabajador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El contrato de trabajo"
+    },
+    {
+     "id": "b",
+     "text": "La declaración de la renta"
+    },
+    {
+     "id": "c",
+     "text": "El pasaporte"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf12o0079qoasx4z4ltu2",
+   "stem": "¿Cómo se llama la situación en la que un trabajador deja su actividad laboral y cobra una pensión por edad?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La jubilación"
+    },
+    {
+     "id": "b",
+     "text": "El empadronamiento"
+    },
+    {
+     "id": "c",
+     "text": "La escolarización"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf1y1007aqoastsb0ehbj",
+   "stem": "¿Qué grava el IRPF (Impuesto sobre la Renta de las Personas Físicas)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los ingresos o rentas de las personas físicas"
+    },
+    {
+     "id": "b",
+     "text": "El precio de los productos en las tiendas"
+    },
+    {
+     "id": "c",
+     "text": "El número de hijos de una familia"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf2td007bqoasngobex24",
+   "stem": "¿Qué significan las siglas IVA?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Impuesto sobre el Valor Añadido"
+    },
+    {
+     "id": "b",
+     "text": "Impuesto de Vehículos y Autopistas"
+    },
+    {
+     "id": "c",
+     "text": "Índice de Vida Anual"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf3or007cqoasdfsqh2ir",
+   "stem": "¿Cómo se conoce popularmente a la Agencia Tributaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hacienda"
+    },
+    {
+     "id": "b",
+     "text": "Correos"
+    },
+    {
+     "id": "c",
+     "text": "El SEPE"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf4k6007dqoast6u3cr5v",
+   "stem": "¿Con qué impuesto se relaciona la declaración de la renta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con el IRPF"
+    },
+    {
+     "id": "b",
+     "text": "Con el padrón municipal"
+    },
+    {
+     "id": "c",
+     "text": "Con la tarjeta sanitaria"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf5fn007eqoasqoj2rkbo",
+   "stem": "¿Para qué sirve el certificado digital?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para identificarse y hacer trámites por internet con la Administración"
+    },
+    {
+     "id": "b",
+     "text": "Para viajar fuera de la Unión Europea"
+    },
+    {
+     "id": "c",
+     "text": "Para pedir cita en el médico solo por teléfono"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf6ay007fqoasxxkfcyp6",
+   "stem": "¿Cómo se llama el principal servicio postal público de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Correos"
+    },
+    {
+     "id": "b",
+     "text": "Hacienda"
+    },
+    {
+     "id": "c",
+     "text": "La Seguridad Social"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf79e007gqoasnzatap3r",
+   "stem": "¿Qué se necesita normalmente para que una empresa ingrese la nómina a un trabajador?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una cuenta bancaria"
+    },
+    {
+     "id": "b",
+     "text": "Un pasaporte en vigor"
+    },
+    {
+     "id": "c",
+     "text": "Un certificado de empadronamiento"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf84o007hqoas7yn2okl4",
+   "stem": "¿Qué permite la administración electrónica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hacer trámites con la Administración a través de internet"
+    },
+    {
+     "id": "b",
+     "text": "Recibir asistencia médica urgente en casa"
+    },
+    {
+     "id": "c",
+     "text": "Viajar sin pasaporte fuera de Europa"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf8zx007iqoasj6eqb55d",
+   "stem": "La atención primaria en el centro de salud forma parte del Sistema Nacional de Salud público.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lf9vf007jqoassi4hsr8w",
+   "stem": "El empadronamiento en el ayuntamiento es un impuesto que se paga cada año a Hacienda.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfaqp007kqoaswop9h5ol",
+   "stem": "Llamar al 112 en caso de emergencia es gratuito.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfbm6007lqoas979mgv8r",
+   "stem": "El NIE es el documento de identidad que tienen los ciudadanos españoles desde su nacimiento.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfchk007mqoasfuhlzg2d",
+   "stem": "¿En qué contenedor se deben tirar los envases de plástico, las latas y los briks?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el contenedor amarillo"
+    },
+    {
+     "id": "b",
+     "text": "En el contenedor azul"
+    },
+    {
+     "id": "c",
+     "text": "En el contenedor verde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfdd8007nqoasq8bw2fwv",
+   "stem": "¿De qué color es el contenedor donde se deposita el papel y el cartón?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Amarillo"
+    },
+    {
+     "id": "b",
+     "text": "Azul"
+    },
+    {
+     "id": "c",
+     "text": "Verde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfe8m007oqoasxhyy9b8j",
+   "stem": "¿En qué contenedor se deben tirar las botellas de vidrio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el contenedor amarillo"
+    },
+    {
+     "id": "b",
+     "text": "En el contenedor gris"
+    },
+    {
+     "id": "c",
+     "text": "En el contenedor verde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lff3v007pqoastkczt33z",
+   "stem": "¿De qué color es el contenedor destinado a los residuos orgánicos, como restos de comida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Marrón"
+    },
+    {
+     "id": "b",
+     "text": "Amarillo"
+    },
+    {
+     "id": "c",
+     "text": "Azul"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lffz8007qqoasey1zwwj3",
+   "stem": "¿Qué día se celebra la Fiesta Nacional de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 12 de octubre"
+    },
+    {
+     "id": "b",
+     "text": "El 6 de diciembre"
+    },
+    {
+     "id": "c",
+     "text": "El 1 de mayo"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfguj007rqoasn2omiagh",
+   "stem": "¿Qué se celebra el 1 de mayo en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Día de la Constitución"
+    },
+    {
+     "id": "b",
+     "text": "El Día del Trabajador"
+    },
+    {
+     "id": "c",
+     "text": "El Día de la Hispanidad"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfhq2007sqoasnwsknsct",
+   "stem": "¿Qué día festivo nacional se celebra el 6 de diciembre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Día de la Constitución"
+    },
+    {
+     "id": "b",
+     "text": "El Día de Navidad"
+    },
+    {
+     "id": "c",
+     "text": "El Día de Reyes"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfilf007tqoas32ytio0p",
+   "stem": "¿Qué día se celebra el Año Nuevo en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 6 de enero"
+    },
+    {
+     "id": "b",
+     "text": "El 1 de enero"
+    },
+    {
+     "id": "c",
+     "text": "El 31 de diciembre"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfjjv007uqoasbsn21tdb",
+   "stem": "¿Qué ocurre con los puntos del carné de conducir cuando se cometen infracciones graves?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se pierden puntos y se puede perder el permiso"
+    },
+    {
+     "id": "b",
+     "text": "Se ganan puntos automáticamente"
+    },
+    {
+     "id": "c",
+     "text": "No pasa nada, los puntos son ilimitados"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfkla007vqoaspti4yb1b",
+   "stem": "¿Qué significan las siglas DGT?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dirección General de Trabajo"
+    },
+    {
+     "id": "b",
+     "text": "Dirección General de Tráfico"
+    },
+    {
+     "id": "c",
+     "text": "Departamento General de Transportes"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lflhw007wqoaschqcnq42",
+   "stem": "¿Es obligatorio usar el cinturón de seguridad en el coche en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sí, es obligatorio para todos los ocupantes"
+    },
+    {
+     "id": "b",
+     "text": "Solo para el conductor"
+    },
+    {
+     "id": "c",
+     "text": "No, es voluntario"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfmdk007xqoas676c5g4e",
+   "stem": "¿Qué es obligatorio llevar cuando se circula en motocicleta en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El casco"
+    },
+    {
+     "id": "b",
+     "text": "Guantes de color"
+    },
+    {
+     "id": "c",
+     "text": "Un chaleco naranja"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfn8u007yqoas5n042yyr",
+   "stem": "¿Cuál es el límite general de velocidad para un coche en autopista o autovía?",
+   "options": [
+    {
+     "id": "a",
+     "text": "90 km/h"
+    },
+    {
+     "id": "b",
+     "text": "120 km/h"
+    },
+    {
+     "id": "c",
+     "text": "150 km/h"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfo44007zqoast240zli2",
+   "stem": "¿Para qué sirve la ITV (Inspección Técnica de Vehículos)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para comprobar que el vehículo está en buen estado para circular"
+    },
+    {
+     "id": "b",
+     "text": "Para pagar el seguro del coche"
+    },
+    {
+     "id": "c",
+     "text": "Para renovar el carné de conducir"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfozl0080qoaslnfy8v9z",
+   "stem": "¿Qué es el servicio de Cercanías de Renfe?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trenes que conectan una ciudad con los pueblos y barrios cercanos"
+    },
+    {
+     "id": "b",
+     "text": "Aviones nacionales de bajo coste"
+    },
+    {
+     "id": "c",
+     "text": "Autobuses internacionales"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfpuy0081qoas8ptehx07",
+   "stem": "¿Qué es el abono de transporte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una tarjeta que permite usar el transporte público durante un periodo, normalmente un mes"
+    },
+    {
+     "id": "b",
+     "text": "Un descuento en las gasolineras"
+    },
+    {
+     "id": "c",
+     "text": "Un impuesto sobre el coche"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfqq80082qoaswvbf3yah",
+   "stem": "¿A qué hora suelen comer (almuerzo principal) los españoles habitualmente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre las 14:00 y las 15:00"
+    },
+    {
+     "id": "b",
+     "text": "A las 11:00 de la mañana"
+    },
+    {
+     "id": "c",
+     "text": "A las 18:00 de la tarde"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfrlj0083qoas7kl6xf74",
+   "stem": "¿A qué hora suelen cenar habitualmente los españoles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A las 17:00"
+    },
+    {
+     "id": "b",
+     "text": "Entre las 21:00 y las 22:00"
+    },
+    {
+     "id": "c",
+     "text": "A las 12:00 del mediodía"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfsgy0084qoas5c1prmyf",
+   "stem": "¿Qué es la fianza en un contrato de alquiler?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una cantidad de dinero que se deja como garantía y se devuelve al final si no hay daños"
+    },
+    {
+     "id": "b",
+     "text": "Un impuesto municipal sobre la vivienda"
+    },
+    {
+     "id": "c",
+     "text": "El dinero del seguro del hogar"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lftcd0085qoasonz773im",
+   "stem": "¿Qué es la comunidad de vecinos en un edificio de viviendas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El conjunto de propietarios que gestiona los gastos y las zonas comunes del edificio"
+    },
+    {
+     "id": "b",
+     "text": "Una asociación deportiva del barrio"
+    },
+    {
+     "id": "c",
+     "text": "Una empresa de limpieza pública"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfu800086qoasbr8mkc6t",
+   "stem": "¿Para qué sirve la hoja de reclamaciones en un comercio o bar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para que el cliente presente una queja oficial sobre un producto o servicio"
+    },
+    {
+     "id": "b",
+     "text": "Para pedir un descuento"
+    },
+    {
+     "id": "c",
+     "text": "Para apuntarse a ofertas"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfv6k0087qoas4xyuomy2",
+   "stem": "¿Qué es la OMIC (Oficina Municipal de Información al Consumidor)?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una oficina del ayuntamiento que informa y ayuda a los consumidores"
+    },
+    {
+     "id": "b",
+     "text": "Una tienda de productos rebajados"
+    },
+    {
+     "id": "c",
+     "text": "Una compañía de seguros privada"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfw1u0088qoasyib32eix",
+   "stem": "En España, ¿qué es una \"caña\"?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un vaso pequeño de cerveza"
+    },
+    {
+     "id": "b",
+     "text": "Un tipo de pan"
+    },
+    {
+     "id": "c",
+     "text": "Una moneda antigua"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfwx80089qoasydn6oihd",
+   "stem": "En un saludo informal en España, ¿cómo suelen saludarse dos mujeres o un hombre y una mujer que se conocen?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con dos besos, uno en cada mejilla"
+    },
+    {
+     "id": "b",
+     "text": "Con una reverencia"
+    },
+    {
+     "id": "c",
+     "text": "Chocando los pies"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfxso008aqoas21652a0s",
+   "stem": "En España, ¿cómo funciona la propina en un restaurante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Es voluntaria; se deja si el cliente quiere y no es obligatoria"
+    },
+    {
+     "id": "b",
+     "text": "Es obligatoria y siempre del 20%"
+    },
+    {
+     "id": "c",
+     "text": "Está prohibida por ley"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfyo1008bqoasn1m4qqpz",
+   "stem": "Cuando un perro hace sus necesidades en la calle, ¿qué debe hacer su dueño?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recoger los excrementos y tirarlos a la basura"
+    },
+    {
+     "id": "b",
+     "text": "Dejarlos en la acera"
+    },
+    {
+     "id": "c",
+     "text": "Avisar a la policía"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lfzjj008cqoas1z8dpzgh",
+   "stem": "¿Para qué sirve la garantía de un producto comprado en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para poder repararlo o cambiarlo gratis si tiene un defecto de fábrica durante un tiempo determinado"
+    },
+    {
+     "id": "b",
+     "text": "Para pagar menos impuestos"
+    },
+    {
+     "id": "c",
+     "text": "Para conseguir puntos en la tienda"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lg0f0008dqoasmtdjbxl8",
+   "stem": "¿En cuáles de estas ciudades españolas hay servicio de metro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Madrid y Barcelona"
+    },
+    {
+     "id": "b",
+     "text": "Solo en pueblos pequeños"
+    },
+    {
+     "id": "c",
+     "text": "En ninguna ciudad española"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lg1ab008eqoasqso2vm5u",
+   "stem": "La siesta es una costumbre tradicional en España, pero no es obligatoria ni la hace todo el mundo.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lg25v008fqoasxwqt3mxy",
+   "stem": "El día de Navidad se celebra el 25 de diciembre y es festivo en toda España.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lg318008gqoasmtjjqa6w",
+   "stem": "Es recomendable firmar un contrato de alquiler por escrito que recoja las condiciones entre el inquilino y el propietario.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "cmr2lg3wk008hqoasehidecgj",
+   "stem": "Las pilas usadas se deben tirar al contenedor amarillo de envases.",
+   "options": [
+    {
+     "id": "true",
+     "text": "Verdadero"
+    },
+    {
+     "id": "false",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-1",
+   "stem": "¿Cómo se aprobó la Constitución española de 1978?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por un acuerdo entre las comunidades autónomas."
+    },
+    {
+     "id": "b",
+     "text": "Por una decisión del Rey."
+    },
+    {
+     "id": "c",
+     "text": "Por un referéndum de los ciudadanos."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-10",
+   "stem": "¿A qué edad se alcanza la mayoría de edad en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A los 16 años."
+    },
+    {
+     "id": "b",
+     "text": "A los 18 años."
+    },
+    {
+     "id": "c",
+     "text": "A los 21 años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-2",
+   "stem": "¿Qué forma política tiene el Estado español según la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monarquía parlamentaria."
+    },
+    {
+     "id": "b",
+     "text": "República federal."
+    },
+    {
+     "id": "c",
+     "text": "Monarquía absoluta."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-3",
+   "stem": "¿En quién reside la soberanía nacional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el pueblo español."
+    },
+    {
+     "id": "b",
+     "text": "En el Gobierno."
+    },
+    {
+     "id": "c",
+     "text": "En el Tribunal Supremo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-4",
+   "stem": "¿Qué dos cámaras forman las Cortes Generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Senado y el Tribunal Constitucional."
+    },
+    {
+     "id": "b",
+     "text": "El Congreso de los Diputados y el Senado."
+    },
+    {
+     "id": "c",
+     "text": "El Congreso y el Consejo de Ministros."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-5",
+   "stem": "¿Quién es el jefe del Estado en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Congreso."
+    },
+    {
+     "id": "b",
+     "text": "El presidente del Gobierno."
+    },
+    {
+     "id": "c",
+     "text": "El Rey."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-6",
+   "stem": "¿Quién elige al presidente del Gobierno mediante la votación de investidura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Senado."
+    },
+    {
+     "id": "b",
+     "text": "El Congreso de los Diputados."
+    },
+    {
+     "id": "c",
+     "text": "Los presidentes autonómicos."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-7",
+   "stem": "¿Cuántas personas forman el Tribunal Constitucional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Doce."
+    },
+    {
+     "id": "b",
+     "text": "Cinco."
+    },
+    {
+     "id": "c",
+     "text": "Cincuenta."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-8",
+   "stem": "¿Qué institución defiende los derechos de los ciudadanos ante la Administración?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Defensor del Pueblo."
+    },
+    {
+     "id": "b",
+     "text": "El Banco de España."
+    },
+    {
+     "id": "c",
+     "text": "La Agencia Tributaria."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#1#t1-9",
+   "stem": "¿Cuántas firmas se necesitan, como mínimo, para presentar una iniciativa legislativa popular?",
+   "options": [
+    {
+     "id": "a",
+     "text": "5 millones."
+    },
+    {
+     "id": "b",
+     "text": "5 000."
+    },
+    {
+     "id": "c",
+     "text": "500 000."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#2#t2-1",
+   "stem": "Todos los españoles son iguales ante la ley, sin discriminación por nacimiento, raza, sexo, religión u opinión.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#2#t2-2",
+   "stem": "La enseñanza básica en España es obligatoria, pero las familias deben pagarla.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#2#t2-3",
+   "stem": "La Constitución reconoce el derecho a la huelga de los trabajadores.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#3#t3-1",
+   "stem": "¿Cuántas comunidades autónomas hay en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cincuenta."
+    },
+    {
+     "id": "b",
+     "text": "Doce."
+    },
+    {
+     "id": "c",
+     "text": "Diecisiete."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#3#t3-2",
+   "stem": "¿Cuál es la capital de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toledo."
+    },
+    {
+     "id": "b",
+     "text": "Madrid."
+    },
+    {
+     "id": "c",
+     "text": "Barcelona."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#4#t4-1",
+   "stem": "¿Quién escribió «Don Quijote de la Mancha»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Federico García Lorca."
+    },
+    {
+     "id": "b",
+     "text": "Miguel de Cervantes."
+    },
+    {
+     "id": "c",
+     "text": "Antonio Machado."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#4#t4-2",
+   "stem": "¿En qué ciudad está la Alhambra?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Granada."
+    },
+    {
+     "id": "b",
+     "text": "En Valencia."
+    },
+    {
+     "id": "c",
+     "text": "En Bilbao."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#4#t4-3",
+   "stem": "¿Qué se celebra en España el 12 de octubre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Día del Trabajo."
+    },
+    {
+     "id": "b",
+     "text": "El Día de la Constitución."
+    },
+    {
+     "id": "c",
+     "text": "La Fiesta Nacional."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-1",
+   "stem": "¿Cuál es el número de teléfono único de emergencias en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 112."
+    },
+    {
+     "id": "b",
+     "text": "El 911."
+    },
+    {
+     "id": "c",
+     "text": "El 999."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-2",
+   "stem": "¿Dónde se hace el empadronamiento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el consulado del país de origen."
+    },
+    {
+     "id": "b",
+     "text": "En la comisaría de policía."
+    },
+    {
+     "id": "c",
+     "text": "En el ayuntamiento del municipio donde se vive."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-3",
+   "stem": "¿Qué organismo gestiona la declaración de la renta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Agencia Tributaria."
+    },
+    {
+     "id": "b",
+     "text": "El Defensor del Pueblo."
+    },
+    {
+     "id": "c",
+     "text": "La Seguridad Social."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-4",
+   "stem": "¿Qué documento de identidad tienen los ciudadanos españoles?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El DNI."
+    },
+    {
+     "id": "b",
+     "text": "El NIE."
+    },
+    {
+     "id": "c",
+     "text": "El TIE."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-5",
+   "stem": "¿Qué día traen tradicionalmente los Reyes Magos los regalos a los niños?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 25 de diciembre."
+    },
+    {
+     "id": "b",
+     "text": "El 6 de enero."
+    },
+    {
+     "id": "c",
+     "text": "El 1 de noviembre."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-6",
+   "stem": "¿Qué es costumbre comer en Nochevieja al sonar las campanadas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Doce turrones."
+    },
+    {
+     "id": "b",
+     "text": "Un roscón."
+    },
+    {
+     "id": "c",
+     "text": "Doce uvas."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t1-ccse#5#t5-7",
+   "stem": "¿Qué moneda se usa en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La peseta."
+    },
+    {
+     "id": "b",
+     "text": "El euro."
+    },
+    {
+     "id": "c",
+     "text": "El dólar."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-1",
+   "stem": "¿Qué día se celebra el Día de la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 1 de mayo."
+    },
+    {
+     "id": "b",
+     "text": "El 12 de octubre de cada año."
+    },
+    {
+     "id": "c",
+     "text": "El 6 de diciembre."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-10",
+   "stem": "¿Qué miembros del Gobierno se reúnen en el Consejo de Ministros?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los presidentes de las diecisiete comunidades autónomas."
+    },
+    {
+     "id": "b",
+     "text": "El presidente, los vicepresidentes y los ministros."
+    },
+    {
+     "id": "c",
+     "text": "Los diputados y senadores elegidos."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-2",
+   "stem": "¿Qué institución aprueba las leyes y los Presupuestos Generales del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las Cortes Generales."
+    },
+    {
+     "id": "b",
+     "text": "El Consejo General del Poder Judicial."
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal de Cuentas."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-3",
+   "stem": "¿Por cuánto tiempo se eligen los diputados del Congreso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por dos años."
+    },
+    {
+     "id": "b",
+     "text": "Por seis años seguidos."
+    },
+    {
+     "id": "c",
+     "text": "Por cuatro años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-4",
+   "stem": "¿Quién propone al Congreso un candidato a presidente del Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Senado."
+    },
+    {
+     "id": "b",
+     "text": "El Rey."
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal Supremo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-5",
+   "stem": "¿Cuál es el órgano de gobierno del Poder Judicial?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Consejo General del Poder Judicial."
+    },
+    {
+     "id": "b",
+     "text": "El Consejo de Ministros, que preside el Gobierno."
+    },
+    {
+     "id": "c",
+     "text": "El Defensor del Pueblo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-6",
+   "stem": "¿Cuál es el tribunal más alto en todos los órdenes, salvo en materia constitucional?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Tribunal Supremo."
+    },
+    {
+     "id": "b",
+     "text": "La Audiencia Provincial."
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal de Cuentas."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-7",
+   "stem": "¿Cuál es la lengua oficial del Estado que todos los españoles tienen el deber de conocer?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El gallego."
+    },
+    {
+     "id": "b",
+     "text": "El catalán o el euskera."
+    },
+    {
+     "id": "c",
+     "text": "El castellano."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-8",
+   "stem": "¿Cómo es la bandera de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tres franjas: amarilla, roja y amarilla."
+    },
+    {
+     "id": "b",
+     "text": "Tres franjas: roja, amarilla y roja."
+    },
+    {
+     "id": "c",
+     "text": "Dos franjas: roja y amarilla."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#1#t1-9",
+   "stem": "En las elecciones municipales, ¿quiénes, además de los españoles, pueden votar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los ciudadanos de la Unión Europea residentes."
+    },
+    {
+     "id": "b",
+     "text": "Cualquier turista que esté de visita en España ese día."
+    },
+    {
+     "id": "c",
+     "text": "Solo los extranjeros con más de 40 años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#2#t2-1",
+   "stem": "Los españoles tienen el deber de contribuir al sostenimiento de los gastos públicos con sus impuestos.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#2#t2-2",
+   "stem": "La Constitución permite que el Estado obligue a una persona a declarar su religión.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#2#t2-3",
+   "stem": "En España, toda persona detenida tiene derecho a la asistencia de un abogado.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#3#t3-1",
+   "stem": "¿Cuál es el río más largo que nace y desemboca en la península ibérica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Tajo."
+    },
+    {
+     "id": "b",
+     "text": "El Ebro."
+    },
+    {
+     "id": "c",
+     "text": "El Duero."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#3#t3-2",
+   "stem": "¿En qué mar están las islas Baleares?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el mar Mediterráneo."
+    },
+    {
+     "id": "b",
+     "text": "En el océano Atlántico."
+    },
+    {
+     "id": "c",
+     "text": "En el mar Cantábrico."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#4#t4-1",
+   "stem": "¿Qué pintor realizó «Las meninas»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pablo Ruiz Picasso."
+    },
+    {
+     "id": "b",
+     "text": "Diego Velázquez."
+    },
+    {
+     "id": "c",
+     "text": "Joan Miró."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#4#t4-2",
+   "stem": "¿En qué año entró España en la Comunidad Económica Europea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En 1975."
+    },
+    {
+     "id": "b",
+     "text": "En 1986."
+    },
+    {
+     "id": "c",
+     "text": "En 2002."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#4#t4-3",
+   "stem": "¿En qué ciudad se celebran las Fallas en marzo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Sevilla."
+    },
+    {
+     "id": "b",
+     "text": "En Pamplona."
+    },
+    {
+     "id": "c",
+     "text": "En Valencia."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-1",
+   "stem": "¿Hasta qué edad es obligatoria la escolarización en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hasta los 18 años."
+    },
+    {
+     "id": "b",
+     "text": "Hasta los 14 años."
+    },
+    {
+     "id": "c",
+     "text": "Hasta los 16 años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-2",
+   "stem": "¿Por qué lado de la carretera se circula en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por la derecha."
+    },
+    {
+     "id": "b",
+     "text": "Por la izquierda."
+    },
+    {
+     "id": "c",
+     "text": "Depende de la región."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-3",
+   "stem": "¿Qué documento permite recibir atención en la sanidad pública?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El permiso de conducir."
+    },
+    {
+     "id": "b",
+     "text": "La tarjeta sanitaria."
+    },
+    {
+     "id": "c",
+     "text": "El libro de familia."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-4",
+   "stem": "¿Cómo se llama el número de identificación de los extranjeros en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "NIF de empresa."
+    },
+    {
+     "id": "b",
+     "text": "DNI."
+    },
+    {
+     "id": "c",
+     "text": "NIE."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-5",
+   "stem": "¿Desde qué año pueden casarse en España dos personas del mismo sexo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde 2005."
+    },
+    {
+     "id": "b",
+     "text": "Desde 1978."
+    },
+    {
+     "id": "c",
+     "text": "Desde 2015."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-6",
+   "stem": "¿A qué hora se suele almorzar en España, en general?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre las 11:00 y las 12:00."
+    },
+    {
+     "id": "b",
+     "text": "Entre las 14:00 y las 15:00."
+    },
+    {
+     "id": "c",
+     "text": "Entre las 17:00 y las 18:00."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t2-ccse#5#t5-7",
+   "stem": "¿Qué organismo gestiona las pensiones públicas de jubilación?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Banco de España y sus oficinas."
+    },
+    {
+     "id": "b",
+     "text": "El ayuntamiento."
+    },
+    {
+     "id": "c",
+     "text": "La Seguridad Social."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-1",
+   "stem": "¿Cuál es la norma fundamental del ordenamiento jurídico español?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Constitución."
+    },
+    {
+     "id": "b",
+     "text": "El Código Civil."
+    },
+    {
+     "id": "c",
+     "text": "El Estatuto de los Trabajadores."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-10",
+   "stem": "¿Quién es el alcalde en un municipio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El representante del Rey en la provincia."
+    },
+    {
+     "id": "b",
+     "text": "El juez de paz del municipio."
+    },
+    {
+     "id": "c",
+     "text": "La persona que preside el ayuntamiento."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-2",
+   "stem": "¿Quién tiene el mando supremo de las Fuerzas Armadas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Senado."
+    },
+    {
+     "id": "b",
+     "text": "El ministro del Interior."
+    },
+    {
+     "id": "c",
+     "text": "El Rey."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-3",
+   "stem": "¿Qué poder del Estado ejercen los jueces y magistrados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El poder ejecutivo."
+    },
+    {
+     "id": "b",
+     "text": "El poder legislativo."
+    },
+    {
+     "id": "c",
+     "text": "El poder judicial."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-4",
+   "stem": "¿Qué órgano decide si una ley es contraria a la Constitución?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Consejo de Estado."
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal Constitucional."
+    },
+    {
+     "id": "c",
+     "text": "El Defensor del Pueblo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-5",
+   "stem": "¿Quién dirige la política interior y exterior del país?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Consejo General del Poder Judicial."
+    },
+    {
+     "id": "b",
+     "text": "El Senado."
+    },
+    {
+     "id": "c",
+     "text": "El Gobierno."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-6",
+   "stem": "¿Cada cuántos años se celebran, como regla general, las elecciones municipales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada cuatro años."
+    },
+    {
+     "id": "b",
+     "text": "Cada cinco años."
+    },
+    {
+     "id": "c",
+     "text": "Cada dos años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-7",
+   "stem": "¿Qué cámara se define como la cámara de representación territorial?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Congreso de los Diputados."
+    },
+    {
+     "id": "b",
+     "text": "El Senado."
+    },
+    {
+     "id": "c",
+     "text": "El Parlamento Europeo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-8",
+   "stem": "¿Cómo se llama el máximo representante del Gobierno en cada comunidad autónoma?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El presidente del Senado."
+    },
+    {
+     "id": "b",
+     "text": "El alcalde de la capital."
+    },
+    {
+     "id": "c",
+     "text": "El delegado del Gobierno."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#1#t1-9",
+   "stem": "¿Con qué tipo de voto se eligen los diputados del Congreso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Universal, libre, igual, directo y secreto."
+    },
+    {
+     "id": "b",
+     "text": "Abierto, a mano alzada y en grupo."
+    },
+    {
+     "id": "c",
+     "text": "Solo por correo y con firma pública."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#2#t2-1",
+   "stem": "La Constitución garantiza la libertad de expresión.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#2#t2-2",
+   "stem": "El domicilio es inviolable: nadie puede entrar en él sin consentimiento del titular o resolución judicial, salvo flagrante delito.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#2#t2-3",
+   "stem": "Para reunirse pacíficamente y sin armas en un lugar privado es necesaria una autorización previa del Gobierno.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#3#t3-1",
+   "stem": "¿Cuál es la montaña más alta de España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Teide."
+    },
+    {
+     "id": "b",
+     "text": "El Mulhacén."
+    },
+    {
+     "id": "c",
+     "text": "El Aneto."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#3#t3-2",
+   "stem": "¿Con qué países tiene frontera terrestre la España peninsular?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con Portugal, Francia y Andorra."
+    },
+    {
+     "id": "b",
+     "text": "Con Portugal, Italia y Francia."
+    },
+    {
+     "id": "c",
+     "text": "Solo con Francia y Portugal."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#4#t4-1",
+   "stem": "¿Qué arquitecto diseñó la Sagrada Familia de Barcelona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Santiago Calatrava."
+    },
+    {
+     "id": "b",
+     "text": "Antoni Gaudí."
+    },
+    {
+     "id": "c",
+     "text": "Rafael Moneo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#4#t4-2",
+   "stem": "¿En qué museo se expone el «Guernica» de Picasso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el Museo Guggenheim."
+    },
+    {
+     "id": "b",
+     "text": "En el Museo del Prado."
+    },
+    {
+     "id": "c",
+     "text": "En el Museo Reina Sofía."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#4#t4-3",
+   "stem": "¿En qué año llegó Cristóbal Colón a América?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En 1512."
+    },
+    {
+     "id": "b",
+     "text": "En 1492."
+    },
+    {
+     "id": "c",
+     "text": "En 1588."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-1",
+   "stem": "¿Qué se necesita para conducir en España con carácter general?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo el pasaporte."
+    },
+    {
+     "id": "b",
+     "text": "Un permiso de conducir válido."
+    },
+    {
+     "id": "c",
+     "text": "Un certificado de empadronamiento."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-2",
+   "stem": "¿Qué tipo de fiesta son los Sanfermines?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una fiesta de Pamplona con encierros, en julio."
+    },
+    {
+     "id": "b",
+     "text": "Una fiesta de Valencia con fuego, en marzo."
+    },
+    {
+     "id": "c",
+     "text": "Una fiesta de Sevilla con procesiones, en abril."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-3",
+   "stem": "¿Cuál es el día festivo del trabajo en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El 15 de agosto."
+    },
+    {
+     "id": "b",
+     "text": "El 1 de mayo."
+    },
+    {
+     "id": "c",
+     "text": "El 8 de diciembre."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-4",
+   "stem": "¿Dónde se solicita normalmente la cita para el médico de familia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el centro de salud."
+    },
+    {
+     "id": "b",
+     "text": "En la oficina de Correos."
+    },
+    {
+     "id": "c",
+     "text": "En el ayuntamiento."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-5",
+   "stem": "¿Qué se suele hacer con el vidrio en los contenedores de reciclaje?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Depositarlo en el contenedor verde."
+    },
+    {
+     "id": "b",
+     "text": "Depositarlo en el contenedor azul."
+    },
+    {
+     "id": "c",
+     "text": "Depositarlo en el contenedor amarillo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-6",
+   "stem": "¿Qué dulce se come tradicionalmente el Día de Reyes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los buñuelos de viento."
+    },
+    {
+     "id": "b",
+     "text": "El roscón de Reyes."
+    },
+    {
+     "id": "c",
+     "text": "La mona de Pascua."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t3-ccse#5#t5-7",
+   "stem": "¿Qué servicio público se ocupa de las cartas y los paquetes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aena."
+    },
+    {
+     "id": "b",
+     "text": "Renfe."
+    },
+    {
+     "id": "c",
+     "text": "Correos."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-1",
+   "stem": "¿Cuál es, en general, el tiempo de residencia legal necesario para pedir la nacionalidad española por residencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Veinte años."
+    },
+    {
+     "id": "b",
+     "text": "Tres años."
+    },
+    {
+     "id": "c",
+     "text": "Diez años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-10",
+   "stem": "¿Cómo se llama el gobierno de un municipio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ayuntamiento."
+    },
+    {
+     "id": "b",
+     "text": "Diputación."
+    },
+    {
+     "id": "c",
+     "text": "Cabildo insular."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-2",
+   "stem": "¿Cuánto tiempo de residencia se exige a los nacionales de países iberoamericanos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diez años."
+    },
+    {
+     "id": "b",
+     "text": "Cinco años."
+    },
+    {
+     "id": "c",
+     "text": "Dos años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-3",
+   "stem": "¿Cuánto tiempo de residencia se exige a quien lleva un año casado con un español o una española?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un año."
+    },
+    {
+     "id": "b",
+     "text": "Tres años."
+    },
+    {
+     "id": "c",
+     "text": "Cinco años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-4",
+   "stem": "¿Quién sanciona y promulga las leyes aprobadas por las Cortes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Tribunal Supremo."
+    },
+    {
+     "id": "b",
+     "text": "El Defensor del Pueblo."
+    },
+    {
+     "id": "c",
+     "text": "El Rey."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-5",
+   "stem": "¿Dónde se publican oficialmente las leyes del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En la página web del Congreso."
+    },
+    {
+     "id": "b",
+     "text": "En el Boletín Oficial del Estado (BOE)."
+    },
+    {
+     "id": "c",
+     "text": "En los periódicos de mayor tirada."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-6",
+   "stem": "¿Qué cargo tiene la persona que preside el Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Presidente del Gobierno."
+    },
+    {
+     "id": "b",
+     "text": "Primer canciller del Reino."
+    },
+    {
+     "id": "c",
+     "text": "Jefe del Estado."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-7",
+   "stem": "¿Qué partido político puede presentarse a las elecciones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cualquiera inscrito que respete la Constitución y la ley."
+    },
+    {
+     "id": "b",
+     "text": "Solo los partidos que ya tienen diputados en el Congreso."
+    },
+    {
+     "id": "c",
+     "text": "Solo los dos partidos más votados en las últimas elecciones."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-8",
+   "stem": "¿Quién puede ser miembro de un sindicato en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo quien tenga contrato indefinido."
+    },
+    {
+     "id": "b",
+     "text": "Solo los funcionarios del Estado."
+    },
+    {
+     "id": "c",
+     "text": "Todo trabajador, libremente."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#1#t1-9",
+   "stem": "¿Cuántos diputados tiene actualmente el Congreso de los Diputados?",
+   "options": [
+    {
+     "id": "a",
+     "text": "400."
+    },
+    {
+     "id": "b",
+     "text": "300."
+    },
+    {
+     "id": "c",
+     "text": "350."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#2#t2-1",
+   "stem": "Los españoles tienen el derecho y el deber de defender España.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#2#t2-2",
+   "stem": "La Constitución prohíbe la pena de muerte, salvo lo que puedan disponer las leyes penales militares en tiempos de guerra.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#2#t2-3",
+   "stem": "Los españoles necesitan un permiso del Estado para cambiar de ciudad de residencia dentro de España.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#3#t3-1",
+   "stem": "¿Cuántas provincias hay en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diecisiete."
+    },
+    {
+     "id": "b",
+     "text": "Cincuenta."
+    },
+    {
+     "id": "c",
+     "text": "Cuarenta y dos."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#3#t3-2",
+   "stem": "¿Qué dos ciudades autónomas están en el norte de África?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tánger y Tetuán."
+    },
+    {
+     "id": "b",
+     "text": "Cádiz y Almería."
+    },
+    {
+     "id": "c",
+     "text": "Ceuta y Melilla."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#4#t4-1",
+   "stem": "¿Cómo se llama el período de paso de la dictadura a la democracia tras 1975?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Transición."
+    },
+    {
+     "id": "b",
+     "text": "La Reconquista."
+    },
+    {
+     "id": "c",
+     "text": "La Ilustración."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#4#t4-2",
+   "stem": "¿Qué poeta escribió el «Romancero gitano»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Miguel Hernández."
+    },
+    {
+     "id": "b",
+     "text": "Federico García Lorca."
+    },
+    {
+     "id": "c",
+     "text": "Gustavo Adolfo Bécquer."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#4#t4-3",
+   "stem": "¿Qué escritor español recibió el Premio Nobel de Literatura en 1989?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Camilo José Cela."
+    },
+    {
+     "id": "b",
+     "text": "Miguel Delibes."
+    },
+    {
+     "id": "c",
+     "text": "Pérez Galdós."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-1",
+   "stem": "Si encuentra un incendio forestal, ¿a qué número debe llamar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al 010."
+    },
+    {
+     "id": "b",
+     "text": "Al 112."
+    },
+    {
+     "id": "c",
+     "text": "Al 060."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-2",
+   "stem": "¿Qué es el «libro de familia»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un libro escolar sobre la historia de España."
+    },
+    {
+     "id": "b",
+     "text": "Un documento que registra matrimonios y nacimientos."
+    },
+    {
+     "id": "c",
+     "text": "Un registro de los vecinos de un edificio."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-3",
+   "stem": "¿Dónde se inscriben los nacimientos, matrimonios y defunciones?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el Registro Civil."
+    },
+    {
+     "id": "b",
+     "text": "En la Seguridad Social."
+    },
+    {
+     "id": "c",
+     "text": "En la Agencia Tributaria."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-4",
+   "stem": "¿Qué se celebra en muchas ciudades españolas la semana antes de Pascua?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Las Fallas."
+    },
+    {
+     "id": "b",
+     "text": "La Semana Santa."
+    },
+    {
+     "id": "c",
+     "text": "La Tomatina."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-5",
+   "stem": "¿Cuál es la edad mínima para votar en las elecciones generales?",
+   "options": [
+    {
+     "id": "a",
+     "text": "21 años."
+    },
+    {
+     "id": "b",
+     "text": "16 años."
+    },
+    {
+     "id": "c",
+     "text": "18 años."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-6",
+   "stem": "¿Qué institución expide el pasaporte español en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El ayuntamiento."
+    },
+    {
+     "id": "b",
+     "text": "La Policía Nacional."
+    },
+    {
+     "id": "c",
+     "text": "La Agencia Tributaria."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t4-ccse#5#t5-7",
+   "stem": "¿En qué época del año suelen ser las vacaciones escolares largas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En verano."
+    },
+    {
+     "id": "b",
+     "text": "En otoño."
+    },
+    {
+     "id": "c",
+     "text": "En invierno."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-1",
+   "stem": "¿Qué organización internacional de Estados europeos integra España desde 1986?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Unión Europea (entonces CEE)."
+    },
+    {
+     "id": "b",
+     "text": "La Organización de Estados Americanos."
+    },
+    {
+     "id": "c",
+     "text": "La Unión Africana."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-10",
+   "stem": "¿Qué lenguas, además del castellano, pueden ser oficiales en sus comunidades autónomas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo el inglés y el francés."
+    },
+    {
+     "id": "b",
+     "text": "Las demás lenguas españolas, según sus Estatutos."
+    },
+    {
+     "id": "c",
+     "text": "Ninguna: en toda España solo hay una lengua oficial."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-2",
+   "stem": "¿Qué tiene que hacer quien obtiene la nacionalidad española por residencia ante el Registro Civil?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes."
+    },
+    {
+     "id": "b",
+     "text": "Presentar un examen médico completo y un certificado de buena salud firmado."
+    },
+    {
+     "id": "c",
+     "text": "Pagar una tasa anual al ayuntamiento."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-3",
+   "stem": "¿Qué institución autonómica aprueba las leyes de cada comunidad autónoma?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Senado de España, en una sesión especial."
+    },
+    {
+     "id": "b",
+     "text": "La asamblea o parlamento autonómico."
+    },
+    {
+     "id": "c",
+     "text": "El ayuntamiento de la capital."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-4",
+   "stem": "¿Qué norma es la básica de cada comunidad autónoma?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su Estatuto de Autonomía."
+    },
+    {
+     "id": "b",
+     "text": "Su propio Código Penal autonómico."
+    },
+    {
+     "id": "c",
+     "text": "El reglamento municipal."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-5",
+   "stem": "¿Qué cámara puede presentar una moción de censura contra el Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Senado."
+    },
+    {
+     "id": "b",
+     "text": "El Congreso de los Diputados."
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal Constitucional."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-6",
+   "stem": "¿Qué se celebra en un referéndum?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una votación de los ciudadanos sobre una cuestión concreta."
+    },
+    {
+     "id": "b",
+     "text": "Una reunión extraordinaria del Consejo de Ministros."
+    },
+    {
+     "id": "c",
+     "text": "Un juicio ante el Tribunal Supremo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-7",
+   "stem": "¿Quién nombra al presidente del Gobierno después de la investidura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Rey."
+    },
+    {
+     "id": "b",
+     "text": "El presidente del Congreso."
+    },
+    {
+     "id": "c",
+     "text": "El Consejo de Estado."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-8",
+   "stem": "¿Cuál es el máximo órgano consultivo del Gobierno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Senado."
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal de Cuentas."
+    },
+    {
+     "id": "c",
+     "text": "El Consejo de Estado."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#1#t1-9",
+   "stem": "¿Qué órgano controla las cuentas y la gestión económica del Estado?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Tribunal Constitucional."
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal de Cuentas."
+    },
+    {
+     "id": "c",
+     "text": "El Defensor del Pueblo."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#2#t2-1",
+   "stem": "Los españoles tienen el deber de trabajar y el derecho al trabajo.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#2#t2-2",
+   "stem": "La Constitución no reconoce el derecho a una vivienda digna.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#2#t2-3",
+   "stem": "Ningún español de origen puede ser privado de su nacionalidad.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdadero"
+    },
+    {
+     "id": "b",
+     "text": "Falso"
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#3#t3-1",
+   "stem": "¿En qué océano están las islas Canarias?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En el océano Índico."
+    },
+    {
+     "id": "b",
+     "text": "En el mar Mediterráneo."
+    },
+    {
+     "id": "c",
+     "text": "En el océano Atlántico."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#3#t3-2",
+   "stem": "¿Qué río pasa por Sevilla y es navegable hasta allí?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Segura."
+    },
+    {
+     "id": "b",
+     "text": "El Guadiana, que pasa por Mérida."
+    },
+    {
+     "id": "c",
+     "text": "El Guadalquivir."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#4#t4-1",
+   "stem": "¿Quiénes eran los Reyes Católicos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isabel de Castilla y Fernando de Aragón."
+    },
+    {
+     "id": "b",
+     "text": "Felipe II de España e Isabel de Valois."
+    },
+    {
+     "id": "c",
+     "text": "Carlos I e Isabel de Portugal."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#4#t4-2",
+   "stem": "¿Qué cineasta español ganó el Óscar con «Todo sobre mi madre»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pedro Almodóvar."
+    },
+    {
+     "id": "b",
+     "text": "Luis Buñuel."
+    },
+    {
+     "id": "c",
+     "text": "Alejandro Amenábar."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#4#t4-3",
+   "stem": "¿Qué fiesta del 1 de noviembre recuerda a los difuntos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "El Día de la Hispanidad."
+    },
+    {
+     "id": "b",
+     "text": "San Juan."
+    },
+    {
+     "id": "c",
+     "text": "Todos los Santos."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-1",
+   "stem": "¿Qué es la «baja laboral»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una reducción del sueldo por llegar tarde al trabajo varios días."
+    },
+    {
+     "id": "b",
+     "text": "Un permiso médico cuando no se puede trabajar por enfermedad."
+    },
+    {
+     "id": "c",
+     "text": "El último día de trabajo antes de las vacaciones."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-2",
+   "stem": "¿Qué es habitual dejar en un bar o restaurante en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un impuesto especial en efectivo."
+    },
+    {
+     "id": "b",
+     "text": "Una propina obligatoria del 20 % de la cuenta total."
+    },
+    {
+     "id": "c",
+     "text": "Una propina voluntaria, si se desea."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-3",
+   "stem": "¿A qué servicio público se puede ir para buscar empleo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al Registro Civil del municipio donde se está empadronado."
+    },
+    {
+     "id": "b",
+     "text": "Al servicio público de empleo (SEPE y oficinas autonómicas)."
+    },
+    {
+     "id": "c",
+     "text": "A la oficina de Correos más cercana."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-4",
+   "stem": "¿Qué documento hay que mostrar para votar en España?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una factura de la luz."
+    },
+    {
+     "id": "b",
+     "text": "La tarjeta sanitaria o la tarjeta del banco."
+    },
+    {
+     "id": "c",
+     "text": "Un documento oficial de identidad, como el DNI."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-5",
+   "stem": "¿Qué deben usar en el coche los niños de estatura igual o inferior a 135 cm?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nada, si el viaje es corto."
+    },
+    {
+     "id": "b",
+     "text": "Solo el cinturón del adulto que va a su lado."
+    },
+    {
+     "id": "c",
+     "text": "Un sistema de retención infantil adecuado."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-6",
+   "stem": "¿Qué son las «tapas»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Los postres típicos que se comen en Navidad en familia."
+    },
+    {
+     "id": "b",
+     "text": "Pequeñas raciones de comida que se toman con una bebida."
+    },
+    {
+     "id": "c",
+     "text": "Un tipo de pan de las fiestas."
+    }
+   ]
+  },
+  {
+   "where": "rr425-ccse-t5-ccse#5#t5-7",
+   "stem": "¿Qué institución recibe las quejas de los consumidores en muchos municipios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La Oficina Municipal de Información al Consumidor (OMIC)."
+    },
+    {
+     "id": "b",
+     "text": "El Tribunal Constitucional."
+    },
+    {
+     "id": "c",
+     "text": "El Consejo de Estado."
+    }
+   ]
+  }
+ ]
+}

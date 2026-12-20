@@ -9,6 +9,7 @@ import type { CefrLevel, ExamFamily, SpanishItem, SpanishSkill } from "@prisma/c
 import type { Exam } from "./exams";
 import { CCSE_QUESTIONS, CCSE_MOCK_COMPOSITION } from "./engines/ccse";
 import { TEST_TOPIC } from "@/lib/rr425/format";
+import { MOCK_TOPIC } from "@/lib/rr481/topics";
 import { learnerOrder, nextAfter, seenThisRound, sweepKey } from "./sweep";
 
 // exams.ts family ("DELE"|"SIELE"|"CCSE") already equals the prisma ExamFamily enum.
@@ -29,7 +30,8 @@ export async function pickItems(args: {
       skill: args.skill,
       active: true,
       // RR-425: a whole test (topicTag rr425-test) is played on /practice/tests, never drawn as a single practice item
-      topicTag: { not: TEST_TOPIC },
+      // RR-481: a full-mock tarea (topicTag rr481-mock) is played inside its mock or the speaking simulator, never drawn here
+      topicTag: { notIn: [TEST_TOPIC, MOCK_TOPIC] },
       OR: [{ examFamily: null }, { examFamily: fam }],
     },
     orderBy: { createdAt: "asc" },

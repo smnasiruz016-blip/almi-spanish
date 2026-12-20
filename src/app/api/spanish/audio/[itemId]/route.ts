@@ -9,8 +9,9 @@
 import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { clipFor, servedUrl } from "@/lib/rr425/clip-for-item";
+import { ccseClipFor, clipFor, servedUrl } from "@/lib/rr425/clip-for-item";
 import { TEST_TOPIC } from "@/lib/rr425/format";
+import { MOCK_TOPIC } from "@/lib/rr481/topics";
 
 export const runtime = "nodejs";
 
@@ -21,9 +22,10 @@ export async function GET(req: Request, ctx: { params: Promise<{ itemId: string 
   }
   const { itemId } = await ctx.params;
 
-  // a live listening item, or an RR-425 whole test (DELE C2 Prueba 1 carries reading AND listening under one skill)
+  // a live listening item, or an RR-425 whole test (DELE C2 Prueba 1 carries reading AND listening under one skill); RR-481: a CCSE
+  // question (its read-aloud) or a mock writing tarea with a recording (DELE B2 Tarea 1)
   const item = await prisma.spanishItem.findFirst({
-    where: { id: itemId, active: true, OR: [{ skill: "COMPRENSION_AUDITIVA" }, { topicTag: TEST_TOPIC }] },
+    where: { id: itemId, active: true, OR: [{ skill: "COMPRENSION_AUDITIVA" }, { topicTag: TEST_TOPIC }, { examFamily: "CCSE" }, { topicTag: MOCK_TOPIC }] },
   });
   if (!item) {
     return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
@@ -32,7 +34,9 @@ export async function GET(req: Request, ctx: { params: Promise<{ itemId: string 
   const q = new URL(req.url).searchParams;
   const teil = q.has("teil") ? Number(q.get("teil")) : undefined;
   const text = q.has("text") ? Number(q.get("text")) : undefined;
-  const url = servedUrl(clipFor(item, teil, text));
+  // RR-481 gap 6: ?read=1 (a CCSE bank question) or ?teil=N&item=ID (one question of a whole CCSE test) = the read-aloud
+  const read = q.get("read") === "1" || q.has("item");
+  const url = servedUrl(read ? ccseClipFor(item, teil, q.get("item") ?? undefined) : clipFor(item, teil, text));
   if (!url) {
     return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 404 });
   }

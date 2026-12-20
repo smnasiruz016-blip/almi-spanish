@@ -59,8 +59,12 @@ export const ACCENT = "es-ES" as const;
 // ───────────────────────── the test payload (what a SpanishItem row holds) ─────────────────────────
 
 export type TestKind = "MC" | "MATCH";
-export type TestItem = { id: string; kind: TestKind; stem: string; options?: { id: string; text: string }[]; text: number; answer: string; why: string };
-export type TestText = { id?: string; title: string; body: string };
+/** RR-481: an option may be a picture (DELE A2 listening tarea 1); `text` stays its accessible name */
+export type TestOption = { id: string; text: string; image?: string };
+export type TestItem = { id: string; kind: TestKind; stem: string; options?: TestOption[]; text: number; answer: string; why: string };
+/** RR-481: a recording of the 2026-12 mocks carries its own speaker lines with the pack's Edge voice per speaker (server-only) */
+export type TestLine = { speaker: string; voice: string; text: string };
+export type TestText = { id?: string; title: string; body: string; lines?: TestLine[] };
 export type TestTeil = {
   n: number; // the official tarea number (C2 Prueba 1: 1–7 across reading and listening)
   head: string;
@@ -74,7 +78,8 @@ export type TestTeil = {
   letters: string[];
   items: TestItem[];
 };
-export type TestPayload = { format: typeof TEST_FORMAT; exam: ExamKey; module: ModuleKey; test: number; teile: TestTeil[] };
+/** RR-481: `mock` = the pack id of a full mock (e.g. "DB1-M01"); absent for the RR-425 tests */
+export type TestPayload = { format: typeof TEST_FORMAT; exam: ExamKey; module: ModuleKey; test: number; teile: TestTeil[]; mock?: string };
 
 const LETTERS = "abcdefghijklmnopqrstuvwxyz".split("");
 

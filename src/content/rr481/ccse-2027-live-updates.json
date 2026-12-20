@@ -1,0 +1,586 @@
+[
+ {
+  "id": "cmr2lbntl003hqoasjfcvj848#q1",
+  "verdict": "WRONG",
+  "why": "Stem calls Vitoria-Gasteiz the \"capital de la comunidad\". Manual p.43, Tabla 4 and note 4: the Basque Country has no declared capital (\"No declarada\"); only the seat of its institutions is in Vitoria-Gasteiz. The keyed city is right, the premise in the stem is not.",
+  "replacement": {
+   "stem": "El País Vasco no tiene una capital declarada oficialmente. ¿En qué ciudad tienen su sede sus instituciones autonómicas?",
+   "options": {
+    "a": "En Bilbao.",
+    "b": "En Vitoria-Gasteiz.",
+    "c": "En San Sebastián-Donostia."
+   },
+   "key": "b",
+   "reason_en": "Manual p.43 (Table 4, note 4): no declared capital; the administrations sit in Vitoria-Gasteiz."
+  }
+ },
+ {
+  "id": "cmr2lbre7003lqoaswecmezn3#q1",
+  "verdict": "WRONG",
+  "why": "Stem calls Valladolid the \"capital de la comunidad\". Manual p.41, Tabla 4 and note 3: Castilla y León has no official capital (\"No hay capital oficial\"); the seat of its administrations is Valladolid. Keyed city right, premise wrong.",
+  "replacement": {
+   "stem": "Castilla y León no tiene una capital oficial. ¿Qué ciudad acoge la sede de sus administraciones autonómicas?",
+   "options": {
+    "a": "Burgos.",
+    "b": "León.",
+    "c": "Valladolid."
+   },
+   "key": "c",
+   "reason_en": "Manual p.41 (Table 4, note 3): no official capital; the administrations are in Valladolid."
+  }
+ },
+ {
+  "id": "cmr2laoz5002kqoasl1v71rf4#q1",
+  "verdict": "OUTDATED",
+  "why": "Low severity. Key quotes the original wording of art. 15 (\"salvo ... leyes penales militares para tiempos de guerra\"). Manual p.29 summarises art. 15 as \"Se elimina la pena de muerte y se prohíbe la tortura\" with no exception (manual T/F 2003 keyed True). The wartime military exception has been void since Organic Law 11/1995. Teaching the exception can lead a learner to answer the manual's statement wrongly.",
+  "replacement": {
+   "stem": "Según el artículo 15 de la Constitución, todas las personas tienen derecho a…",
+   "options": {
+    "a": "la vida y a la integridad física y moral.",
+    "b": "una vivienda en propiedad.",
+    "c": "un puesto de trabajo público."
+   },
+   "key": "a",
+   "reason_en": "Manual p.29 (art. 15): everyone has the right to life and to physical and moral integrity; the death penalty is eliminated and torture is banned."
+  }
+ },
+ {
+  "id": "rr425-ccse-t4-ccse#t2-2",
+  "verdict": "OUTDATED",
+  "why": "Low severity. Statement keyed True teaches the wartime military exception (original art. 15 text). Manual p.29 presents the death penalty as eliminated with no exception; the item's own WHY admits the exception was removed in 1995. Keep the learner on the manual's version.",
+  "replacement": {
+   "stem": "En España no se puede aplicar la pena de muerte en ningún caso, tampoco en la jurisdicción militar.",
+   "options": null,
+   "key": "Verdadero",
+   "reason_en": "Manual p.29 (art. 15): the death penalty is eliminated; the old wartime military exception was abolished in 1995."
+  }
+ },
+ {
+  "id": "rr425-ccse-t4-ccse#t5-2",
+  "verdict": "OUTDATED",
+  "why": "WHY says the Registro Civil \"expide\" the libro de familia (present tense). Manual p.71 describes it in the past tense (\"se obtenía\") and says that since 1 May 2021 it coexists with the individual electronic record; manual question 5003 treats that electronic record as its replacement. Key b is still a fair definition, the explanation is out of date.",
+  "replacement": {
+   "stem": "Desde 2021, ¿qué se anota en el registro electrónico individual de cada persona en el Registro Civil?",
+   "options": {
+    "a": "Hechos como el nacimiento, el matrimonio, los hijos, el divorcio o la muerte.",
+    "b": "Las multas de tráfico y los puntos del carné.",
+    "c": "Los años trabajados y cotizados."
+   },
+   "key": "a",
+   "reason_en": "Manual p.71: since 1 May 2021 the libro de familia coexists with the individual electronic record, where births, marriages, children, divorces and deaths are noted."
+  }
+ },
+ {
+  "id": "cmr17n23w001iqoww1hfmsp0m#q1",
+  "verdict": "COPY-RISK",
+  "why": "[INACTIVE row] medium - near-copy of manual question 1046: same stem word for word, same key (1978).",
+  "replacement": {
+   "stem": "La Constitución que rige hoy en España fue votada por los ciudadanos en el año…",
+   "options": {
+    "a": "1977.",
+    "b": "1978.",
+    "c": "1986."
+   },
+   "key": "b",
+   "reason_en": "Manual p.6 and p.60: approved by referendum on 6 December 1978."
+  }
+ },
+ {
+  "id": "cmr17n23w001iqoww1hfmsp0m#q3",
+  "verdict": "COPY-RISK",
+  "why": "[INACTIVE row] high - near-copy of manual question 1011: same stem word for word, options a and b identical in the same slots.",
+  "replacement": {
+   "stem": "En España, el presidente del Gobierno es también el jefe del Estado.",
+   "options": null,
+   "key": "Falso",
+   "reason_en": "Manual p.7-8: the king is head of State; the Government is led by its president."
+  }
+ },
+ {
+  "id": "cmr17n2zk001jqowwrt3luay5#q2",
+  "verdict": "COPY-RISK",
+  "why": "[INACTIVE row] high - near-copy of manual question 1120: identical stem and identical three options (only \"directamente\" added).",
+  "replacement": {
+   "stem": "Los ciudadanos eligen al presidente del Gobierno en una votación distinta de las elecciones generales.",
+   "options": null,
+   "key": "Falso",
+   "reason_en": "Manual p.8: the investiture of the president takes place in the Congress of Deputies, on the king's proposal."
+  }
+ },
+ {
+  "id": "cmr17n2zk001jqowwrt3luay5#q3",
+  "verdict": "COPY-RISK",
+  "why": "[INACTIVE row] high - near-copy of manual question 1027: same question with options 17 and 25 shared.",
+  "replacement": {
+   "stem": "Además de las comunidades autónomas, ¿cuántas ciudades autónomas hay en España?",
+   "options": {
+    "a": "Dos.",
+    "b": "Tres.",
+    "c": "Cinco."
+   },
+   "key": "a",
+   "reason_en": "Manual p.12: there are 17 communities and 2 autonomous cities (Ceuta and Melilla)."
+  }
+ },
+ {
+  "id": "cmr2l8g290001qoas0dcaebe7#q1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 1011: same stem word for word, options a and b identical in the same slots.",
+  "replacement": {
+   "stem": "Según el manual, ¿qué institución es el símbolo de la unidad de España?",
+   "options": {
+    "a": "La Corona.",
+    "b": "El Senado.",
+    "c": "El Tribunal Supremo."
+   },
+   "key": "a",
+   "reason_en": "Manual p.7: the Crown is the symbol of the unity of Spain."
+  }
+ },
+ {
+  "id": "cmr2l8gxn0002qoasf0xk1cp4#q1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 1069: stem near-identical and the same three options in the same order.",
+  "replacement": {
+   "stem": "¿De quién es hijo el rey Felipe VI?",
+   "options": {
+    "a": "De Juan Carlos I.",
+    "b": "De Felipe V.",
+    "c": "De Fernando VII."
+   },
+   "key": "a",
+   "reason_en": "Manual p.7: on 19 June 2014 Felipe VI, son of Juan Carlos I, was proclaimed king."
+  }
+ },
+ {
+  "id": "cmr2l9dr10013qoass5c6vztm#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1071: stem close (adds \"examina, enmienda\"), same key and same first option.",
+  "replacement": {
+   "stem": "¿Qué institución controla las cuentas de las administraciones públicas y de los partidos políticos?",
+   "options": {
+    "a": "El Tribunal de Cuentas.",
+    "b": "El Banco de España.",
+    "c": "El Consejo de Estado."
+   },
+   "key": "a",
+   "reason_en": "Manual p.12: the Court of Audit controls public finances and political parties' accounts."
+  }
+ },
+ {
+  "id": "cmr2l9wm5001oqoasgewhp489#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1046: same stem plus \"vigente\", same key (1978).",
+  "replacement": {
+   "stem": "¿Cuántos años pasaron entre la muerte de Franco y el referéndum de la Constitución?",
+   "options": {
+    "a": "Unos tres años.",
+    "b": "Unos diez años.",
+    "c": "Menos de un año."
+   },
+   "key": "a",
+   "reason_en": "Manual p.60: Franco died on 20 November 1975; the referendum was on 6 December 1978."
+  }
+ },
+ {
+  "id": "cmr2la8an0021qoas0r6yl15m#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium (numeric options) - near-copy of manual question 1112: same question with the same three options (16/18/21).",
+  "replacement": {
+   "stem": "¿Desde qué edad se puede ser candidato en unas elecciones en España?",
+   "options": {
+    "a": "Desde los 18 años.",
+    "b": "Desde los 25 años.",
+    "c": "Desde los 30 años."
+   },
+   "key": "a",
+   "reason_en": "Manual p.16: all Spaniards over 18 are voters and eligible."
+  }
+ },
+ {
+  "id": "cmr2laco20026qoasuhjlzshj#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1111: stem near-identical (\"elecciones europeas\" for \"elecciones al Parlamento Europeo\"), same key.",
+  "replacement": {
+   "stem": "Las elecciones europeas se celebran en España…",
+   "options": {
+    "a": "cada cinco años.",
+    "b": "cada cuatro años.",
+    "c": "cada dos años."
+   },
+   "key": "a",
+   "reason_en": "Manual p.16: European elections every five years; Spanish general, regional and local elections every four."
+  }
+ },
+ {
+  "id": "cmr2lbikd003bqoas09bqmyze#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1027: stem differs by one verb, same key (17).",
+  "replacement": {
+   "stem": "¿Cuál de estas comunidades autónomas está formada por varias provincias?",
+   "options": {
+    "a": "La Rioja.",
+    "b": "Castilla y León.",
+    "c": "Región de Murcia."
+   },
+   "key": "b",
+   "reason_en": "Manual p.13 and p.42: Castilla y León has nine provinces; La Rioja and Murcia have one each."
+  }
+ },
+ {
+  "id": "cmr2lbkbi003dqoasi3mo503a#q1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 3009: same stem word for word, two of three options shared (Málaga, Sevilla).",
+  "replacement": {
+   "stem": "¿Qué ciudad es a la vez capital de provincia y capital de la comunidad autónoma andaluza?",
+   "options": {
+    "a": "Huelva.",
+    "b": "Sevilla.",
+    "c": "Jaén."
+   },
+   "key": "b",
+   "reason_en": "Manual p.41 (Table 4): Andalusia's capital is Seville, also a provincial capital."
+  }
+ },
+ {
+  "id": "cmr2lboox003iqoaso60etbij#q1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 3002: same stem and the same three options in the same order.",
+  "replacement": {
+   "stem": "¿Cuántas provincias forman la Comunidad Valenciana?",
+   "options": {
+    "a": "Dos.",
+    "b": "Tres.",
+    "c": "Cuatro."
+   },
+   "key": "b",
+   "reason_en": "Manual p.42 (Table 4): Alicante, Castellón and Valencia."
+  }
+ },
+ {
+  "id": "cmr2lbu0g003oqoas8h99r73t#q1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 3024: same stem word for word and the same three options.",
+  "replacement": {
+   "stem": "¿En qué comunidad autónoma está Mérida, ciudad conocida por su teatro romano y capital autonómica?",
+   "options": {
+    "a": "Extremadura.",
+    "b": "Castilla y León.",
+    "c": "Región de Murcia."
+   },
+   "key": "a",
+   "reason_en": "Manual p.42 (Table 4): capital Mérida; provinces Badajoz and Cáceres."
+  }
+ },
+ {
+  "id": "cmr2ldl3e005nqoaszduwby7s#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1046: same stem plus \"que está actualmente vigente\", same key (1978).",
+  "replacement": {
+   "stem": "En el referéndum constitucional de 1978, ¿qué porcentaje aproximado votó a favor?",
+   "options": {
+    "a": "El 52 %.",
+    "b": "El 88 %.",
+    "c": "El 99 %."
+   },
+   "key": "b",
+   "reason_en": "Manual p.60: high turnout and 88 % in favour."
+  }
+ },
+ {
+  "id": "cmr2le00d0064qoas2maytlo6#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 4026: same question; \"Prado\" and \"Reina Sofía\" shared.",
+  "replacement": {
+   "stem": "¿En qué museo se exponen Las meninas de Velázquez?",
+   "options": {
+    "a": "En el Museo del Prado.",
+    "b": "En el Museo Picasso de Barcelona.",
+    "c": "En el Museo Guggenheim de Bilbao."
+   },
+   "key": "a",
+   "reason_en": "Manual p.54: Las meninas, Museo del Prado."
+  }
+ },
+ {
+  "id": "cmr2le2pk0067qoasyhjw8ui3#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 4031: same stem word for word, same key (Bilbao).",
+  "replacement": {
+   "stem": "¿Qué museo de fama internacional está en Bilbao?",
+   "options": {
+    "a": "El Museo Guggenheim.",
+    "b": "El Museo Thyssen-Bornemisza.",
+    "c": "El Museo Picasso."
+   },
+   "key": "a",
+   "reason_en": "Manual p.53: Guggenheim in Bilbao; Thyssen in Madrid; Picasso in Barcelona."
+  }
+ },
+ {
+  "id": "cmr2le4g70069qoasi8lwgctr#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 4011: same question; \"Granada\" and \"Córdoba\" shared.",
+  "replacement": {
+   "stem": "¿En qué año entraron la Alhambra y el Generalife en la lista de Patrimonio de la Humanidad?",
+   "options": {
+    "a": "En 1984.",
+    "b": "En 1992.",
+    "c": "En 2010."
+   },
+   "key": "a",
+   "reason_en": "Manual p.52: in 1984 Spain added its first five World Heritage sites, the Alhambra and Generalife among them."
+  }
+ },
+ {
+  "id": "cmr2lffz8007qqoasey1zwwj3#q1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 5026: same question; 12 de octubre and 6 de diciembre shared.",
+  "replacement": {
+   "stem": "El 12 de octubre es la Fiesta Nacional de España y el 6 de diciembre, el Día de la Constitución.",
+   "options": null,
+   "key": "Verdadero",
+   "reason_en": "Manual p.77: list of national holidays."
+  }
+ },
+ {
+  "id": "cmr2lfn8u007yqoas5n042yyr#q1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 5069: stem near-identical and the same three options (90/120/150 km/h) in the same order.",
+  "replacement": {
+   "stem": "¿Cuál es el límite general de velocidad en una carretera convencional (que no es autopista ni autovía)?",
+   "options": {
+    "a": "90 km/h.",
+    "b": "100 km/h.",
+    "c": "130 km/h."
+   },
+   "key": "a",
+   "reason_en": "Manual p.88: 120 km/h on motorways, 90 km/h on conventional roads, 20/30/50 km/h in towns."
+  }
+ },
+ {
+  "id": "rr425-ccse-t1-ccse#t1-5",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 1011: same stem word for word; \"presidente del Gobierno\" and \"rey\" shared.",
+  "replacement": {
+   "stem": "¿A quién corresponde la más alta representación del Estado español?",
+   "options": {
+    "a": "Al presidente del Congreso.",
+    "b": "Al rey.",
+    "c": "Al presidente del Tribunal Constitucional."
+   },
+   "key": "b",
+   "reason_en": "Manual p.7: the king is head of State and holds its highest representation."
+  }
+ },
+ {
+  "id": "rr425-ccse-t1-ccse#t1-6",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1120: stem starts with the manual's exact wording, same key.",
+  "replacement": {
+   "stem": "Después de unas elecciones generales, ¿qué necesita el candidato para ser presidente del Gobierno?",
+   "options": {
+    "a": "Obtener la confianza del Congreso en la sesión de investidura.",
+    "b": "La firma de todos los presidentes autonómicos.",
+    "c": "La aprobación del Tribunal Constitucional."
+   },
+   "key": "a",
+   "reason_en": "Manual p.8: the investiture of the president takes place in the Congress, on the king's proposal."
+  }
+ },
+ {
+  "id": "rr425-ccse-t1-ccse#t3-1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1027: same stem word for word, same key (17).",
+  "replacement": {
+   "stem": "¿Cuál de estas es una comunidad autónoma de una sola provincia?",
+   "options": {
+    "a": "Galicia.",
+    "b": "La Rioja.",
+    "c": "Extremadura."
+   },
+   "key": "b",
+   "reason_en": "Manual p.13: Madrid, Murcia and La Rioja are single-province communities; Galicia and Extremadura have several."
+  }
+ },
+ {
+  "id": "rr425-ccse-t1-ccse#t5-1",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 5052: stem near-identical, options 112 and 911 shared.",
+  "replacement": {
+   "stem": "¿Dónde más se puede marcar el 112 para pedir ayuda en una emergencia?",
+   "options": {
+    "a": "En toda la Unión Europea.",
+    "b": "Solo en Portugal.",
+    "c": "En ningún otro país."
+   },
+   "key": "a",
+   "reason_en": "Manual p.83: 112 is a free number for any emergency across the European Union."
+  }
+ },
+ {
+  "id": "rr425-ccse-t2-ccse#t1-2",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 1071: stem close and options \"Cortes Generales\" and \"Tribunal de Cuentas\" shared.",
+  "replacement": {
+   "stem": "Además de hacer las leyes, ¿qué hacen las Cortes Generales con la acción del Gobierno?",
+   "options": {
+    "a": "La controlan.",
+    "b": "La dirigen.",
+    "c": "La juzgan en los tribunales."
+   },
+   "key": "a",
+   "reason_en": "Manual p.8: the Cortes pass laws and budgets and control the Government's action."
+  }
+ },
+ {
+  "id": "rr425-ccse-t2-ccse#t3-2",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 3003: stem rephrased only slightly and the same three options.",
+  "replacement": {
+   "stem": "¿Cuál de estos parques nacionales se encuentra en las islas Baleares?",
+   "options": {
+    "a": "Archipiélago de Cabrera.",
+    "b": "Timanfaya.",
+    "c": "Garajonay."
+   },
+   "key": "a",
+   "reason_en": "Manual p.39: Cabrera is the Balearic national park; Timanfaya and Garajonay are in the Canaries."
+  }
+ },
+ {
+  "id": "rr425-ccse-t2-ccse#t5-3",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 5031: stem near-identical, same key (tarjeta sanitaria).",
+  "replacement": {
+   "stem": "Para pedir cita con el médico de familia o conseguir una receta en la sanidad pública, normalmente hace falta…",
+   "options": {
+    "a": "la tarjeta sanitaria.",
+    "b": "el libro de familia.",
+    "c": "el carné de conducir."
+   },
+   "key": "a",
+   "reason_en": "Manual p.82: the health card is needed to access the system, prescriptions and specialists."
+  }
+ },
+ {
+  "id": "rr425-ccse-t3-ccse#t1-2",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1095: same stem word for word, same key (el rey).",
+  "replacement": {
+   "stem": "¿Qué tres ejércitos componen las Fuerzas Armadas españolas?",
+   "options": {
+    "a": "Ejército de Tierra, Ejército del Aire y Armada.",
+    "b": "Guardia Civil, Policía Nacional y Armada.",
+    "c": "Ejército de Tierra, Policía local y Ertzaintza."
+   },
+   "key": "a",
+   "reason_en": "Manual p.10: the Armed Forces are the Army, the Air Force and the Navy."
+  }
+ },
+ {
+  "id": "rr425-ccse-t3-ccse#t1-5",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1064: stem differs by one word (\"del país\" for \"de España\"), same key.",
+  "replacement": {
+   "stem": "¿Cuál de estas funciones corresponde al Gobierno?",
+   "options": {
+    "a": "Dirigir la Administración civil y militar.",
+    "b": "Juzgar los delitos.",
+    "c": "Aprobar los Presupuestos Generales del Estado."
+   },
+   "key": "a",
+   "reason_en": "Manual p.8: the Government directs home and foreign policy, the civil and military administration and the defence of the State; the Cortes approve the budget."
+  }
+ },
+ {
+  "id": "rr425-ccse-t3-ccse#t1-7",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1016: same question; \"Senado\" and \"Congreso de los Diputados\" shared.",
+  "replacement": {
+   "stem": "¿Quién elige a la mayoría de los senadores?",
+   "options": {
+    "a": "Los ciudadanos, en las elecciones generales.",
+    "b": "El Consejo de Ministros.",
+    "c": "Los alcaldes."
+   },
+   "key": "a",
+   "reason_en": "Manual p.8: most senators are elected by citizens; the rest are chosen by the autonomous communities."
+  }
+ },
+ {
+  "id": "rr425-ccse-t3-ccse#t4-2",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 4026: same question; \"Prado\" and \"Reina Sofía\" shared.",
+  "replacement": {
+   "stem": "¿Qué cuadro de Picasso se expone en el Museo Reina Sofía?",
+   "options": {
+    "a": "Guernica.",
+    "b": "Las meninas.",
+    "c": "La maja desnuda."
+   },
+   "key": "a",
+   "reason_en": "Manual p.54-55: Guernica is in the Reina Sofía; Las meninas and La maja desnuda are in the Prado."
+  }
+ },
+ {
+  "id": "rr425-ccse-t4-ccse#t1-9",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 1116: stem near-identical and the same three options (300/350/400).",
+  "replacement": {
+   "stem": "¿Qué circunscripción se usa para elegir a los diputados del Congreso?",
+   "options": {
+    "a": "La provincia.",
+    "b": "La comunidad autónoma.",
+    "c": "El municipio."
+   },
+   "key": "a",
+   "reason_en": "Manual p.8: the 350 deputies are elected by provinces."
+  }
+ },
+ {
+  "id": "rr425-ccse-t4-ccse#t1-10",
+  "verdict": "COPY-RISK",
+  "why": "high - near-copy of manual question 1107: same question with the same three options (ayuntamiento, diputación, cabildo).",
+  "replacement": {
+   "stem": "¿Quién elige a los concejales de un ayuntamiento?",
+   "options": {
+    "a": "Los vecinos del municipio, en las elecciones municipales.",
+    "b": "El presidente de la comunidad autónoma.",
+    "c": "La diputación provincial."
+   },
+   "key": "a",
+   "reason_en": "Manual p.14: mayor and councillors are elected by local residents in municipal elections."
+  }
+ },
+ {
+  "id": "rr425-ccse-t4-ccse#t3-1",
+  "verdict": "COPY-RISK",
+  "why": "medium - near-copy of manual question 1097: same stem word for word, same key (50).",
+  "replacement": {
+   "stem": "Sin contar Ceuta y Melilla, ¿cuántas provincias tiene España?",
+   "options": {
+    "a": "17.",
+    "b": "50.",
+    "c": "52."
+   },
+   "key": "b",
+   "reason_en": "Manual p.14: 50 provinces, plus the autonomous cities of Ceuta and Melilla."
+  }
+ },
+ {
+  "id": "rr425-ccse-t4-ccse#t5-5",
+  "verdict": "COPY-RISK",
+  "why": "medium (numeric options) - near-copy of manual question 1112: same question with the same three options (16/18/21).",
+  "replacement": {
+   "stem": "¿Cómo se describe el sistema de partidos de España?",
+   "options": {
+    "a": "Pluripartidista: hay muchas opciones políticas.",
+    "b": "De partido único.",
+    "c": "Sin partidos: solo candidatos individuales."
+   },
+   "key": "a",
+   "reason_en": "Manual p.16: Spain has a multi-party system at national, regional and local level."
+  }
+ }
+]

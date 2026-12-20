@@ -1,6 +1,6 @@
 # AlmiSpanish
 
-AI-powered **Spanish exam practice** — DELE · SIELE · CCSE — a **separate** product
+AI-powered **Spanish exam practice** — DELE · CCSE — a **separate** product
 in the AlmiWorld family, on its own subdomain **almispanish.almiworld.com**.
 
 Forked from AlmiFrench's app chassis (auth, billing, AI cost ledger). The practice
@@ -12,20 +12,20 @@ oral** (Speaking) are AI-graded (Claude Sonnet, plus Whisper for speaking) and P
 
 ## Three honest scoring engines — never one exam's scale reused on another
 
-- **DELE** (`engines/dele.ts`) — APTO / NO APTO. Each skill /25 → /100 in two groups
-  whose **pairing is level-dependent** (A1/A2 = written R+W / oral L+S; B1–C1 =
-  comprehension R+L / expression W+S; C2 has its own integrated structure, flagged).
-  Pass needs **≥60% total (60/100), ≥60% per group (30/50), AND ≥25% in every skill
-  (6.25/25)** — group and skill floors are the eliminators. Lifetime diploma.
-- **SIELE** (`engines/siele.ts`) — a **placement, no pass/fail**. 0–1000 (0–250 per
-  skill), maps to CEFR **A1–C1**. Certificate valid **5 years**.
+- **DELE** (`engines/dele.ts`) — APTO / NO APTO. A1–C1: each prueba /25, two groups of 50:
+  Grupo 1 = Comprensión de lectura + Expresión e interacción escritas, Grupo 2 = Comprensión
+  auditiva + Expresión e interacción orales; APTO needs **≥30/50 in each group** (the Instituto
+  Cervantes guides have no 25% skill rule and no 60/100 total rule). C2: three papers, ≥20 in
+  each, no groups. Lifetime diploma.
+- **SIELE** — **information only** (`/which-spanish-test`): AlmiSpanish has **no SIELE practice**
+  and offers no SIELE score (RR-425 G6(d)); `engines/siele.ts` is not reachable from any page.
 - **CCSE** (`engines/ccse.ts`) — a **civic-knowledge** test, not CEFR. 25 questions
   from the official 300-pool, **pass 15/25**. Paired with DELE A2 for nationality.
 
 ## Doctrine
 
 Scores are practice **estimates** on each exam's real scale, shown honestly (DELE's
-APTO/NO APTO + group breakdown, SIELE's per-skill /250 + CEFR band, CCSE's
+APTO/NO APTO + group breakdown, CCSE's
 correct/25) — **never a fabricated overall**. All content is original and
 **pan-Hispanic** — never copied from Instituto Cervantes / Universidad de Salamanca.
 CCSE civic facts match the official curriculum exactly.
