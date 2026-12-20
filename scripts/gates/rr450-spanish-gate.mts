@@ -144,7 +144,7 @@ function check(w: World): [string, string][] {
   for (const p of [F.desk, F.mob]) {
     const s = fl(p);
     if (!/useSignedIn\(\)/.test(s) || !/navFor\(signedIn\)/.test(s)) bad.push(["H1", `${p} does not take its links from navFor(useSignedIn())`]);
-    if (!/signedIn \? null : \(/.test(s)) bad.push(["H1", `${p} shows the start button to a signed-in learner`]);
+    if (!/signedIn !== false \? null : \(/.test(s)) bad.push(["H1", `${p} shows the start button to a signed-in learner (or before /api/me answers; RR-496)`]);
   }
   const nav = fl(F.nav);
   if (!/SIGNED_IN_NAV = \[[^\]]*"Account"/.test(nav) || /SIGNED_IN_NAV = \[[^\]]*Log in/.test(nav)) bad.push(["H1", "the signed-in links do not show Account (or still show Log in)"]);
@@ -186,7 +186,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "ccse-cells": ["P1", (w) => sub(w, F.practicePage, "exam.family !== \"CCSE\" && level &&", "level &&")],
   "static-header": ["H1", (w) => sub(w, F.header, "<HeaderAuthNav />", `<a href="/login">Log in</a>`)],
   "mobile-static": ["H1", (w) => sub(w, F.mob, "navFor(signedIn)", "SIGNED_OUT_NAV")],
-  "cta-signed-in": ["H1", (w) => sub(w, F.desk, "signedIn ? null : (", "true ? (")],
+  "cta-signed-in": ["H1", (w) => sub(w, F.desk, "signedIn !== false ? null : (", "true ? (")],
   "me-leaks": ["H1", (w) => sub(w, F.me, "{ loggedIn: Boolean(user) }", "{ loggedIn: Boolean(user), email: user?.email }")],
   "count-chars": ["W1", (w) => sub(w, F.composer, "const words = packWords(text);", "const words = text.trim().length;")],
   "target-no-unit": ["W1", (w) => sub(w, F.composer, "p.wordMax ?? p.wordMin} words`", "p.wordMax ?? p.wordMin}`")],

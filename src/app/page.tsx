@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
 import { HeroAuth } from "@/components/HeroAuth";
+import { SignupLink } from "@/components/SignupLink";
+import { SignedOutOnly, TrialText } from "@/components/TrialText";
 import { liveCounts } from "@/lib/rr481/counts";
 
 export const metadata: Metadata = {
@@ -179,17 +181,17 @@ export default async function HomePage() {
               know which test you need and where you stand.
             </p>
             <div className="mt-7 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-              <Link
-                href="/signup"
+              {/* RR-496: signed in (or before /api/me answers) the free-trial button is not drawn; HeroAuth beside it says "Continue practising" */}
+              <SignupLink
                 className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+                signedIn={null}
               >
                 Practise free
-              </Link>
+              </SignupLink>
               <HeroAuth />
             </div>
             <p className="mt-5 text-xs text-almi-text-muted">
-              Try free for 48 hours, no card. Then $12/month · cancel anytime · Listening &amp; Reading free · Original
-              material, never copied
+              <TrialText>{"Try free for 48 hours, no card. Then $12/month · cancel anytime · Listening & Reading free · Original material, never copied"}</TrialText>
             </p>
             {counts && (
               <p className="mt-2 text-xs text-almi-text-muted" data-testid="live-counts">
@@ -314,7 +316,7 @@ export default async function HomePage() {
         <div className="mx-auto max-w-xl text-center">
           <h2 className="font-display text-3xl font-semibold text-almi-ink">One flat rate. No hidden billing games.</h2>
           <p className="mt-3 text-base text-almi-text">
-            Try free for 48 hours, no card. Then <span className="font-semibold text-almi-ink">$12/month</span>. Cancel anytime.
+            <SignedOutOnly>Try free for 48 hours, no card. Then </SignedOutOnly><span className="font-semibold text-almi-ink">$12/month</span>. Cancel anytime.
           </p>
           <ul className="mx-auto mt-6 max-w-md space-y-2 text-left text-sm text-almi-text">
             {[
@@ -331,12 +333,12 @@ export default async function HomePage() {
             ))}
           </ul>
           <div className="mt-7 flex justify-center gap-3">
-            <Link
-              href="/signup"
+            <SignupLink
               className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+              signedIn={{ href: "/practice", label: "Go to practice →" }}
             >
               Start practising free
-            </Link>
+            </SignupLink>
             <Link
               href="/pricing"
               className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-almi-ink/15 px-6 py-3 text-base font-semibold text-almi-ink hover:bg-almi-bg-peach/50"
@@ -380,14 +382,14 @@ export default async function HomePage() {
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{item.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText>{item.a}</TrialText></dd>
               </div>
             ))}
           </dl>
           <div className="mt-8 text-center">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            <SignupLink className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedIn={{ href: "/practice", label: "Go to practice →" }}>
               Create your account
-            </Link>
+            </SignupLink>
           </div>
         </div>
       </section>
