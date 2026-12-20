@@ -2,6 +2,8 @@
 // Reading/Listening are free (auto-marked); Writing/Speaking are Pro (AI feedback), 1 of each in the free 48 hours (RR-397).
 
 import Link from "next/link";
+import { requireUser } from "@/lib/auth";
+import { isTasteActive } from "@/lib/billing/taste";
 import { PRACTICE_FAMILIES, examsByFamily, practiceExam } from "@/lib/spanish/exams";
 import { LEVELS, LEVEL_LABEL, SKILL_ORDER, SKILL_LABEL, SKILL_SLUG, isObjective } from "@/lib/spanish/types";
 
@@ -15,13 +17,15 @@ export default async function PracticePage({
   const { exam: examId, level } = await searchParams;
   // RR-425 G6(d): SIELE has no practice door in v1 (information only, on /which-spanish-test)
   const exam = practiceExam(examId ?? "");
+  // RR-495: "your free 48 hours" is named only while this learner's free 48 hours are running (never after them, never after a subscription)
+  const taste = isTasteActive(await requireUser());
 
   return (
     <div className="mx-auto max-w-3xl px-6 py-12">
       <h1 className="font-display text-3xl font-bold text-almi-ink">Choose your practice</h1>
       <p className="mt-2 text-sm text-almi-text-muted">
         Pick the exam your goal needs, your level, then a skill. Comprensión auditiva &amp; de lectura
-        are free; Expresión escrita &amp; oral get AI feedback (Pro, and one of each in your free 48 hours, no card).
+        are free; Expresión escrita &amp; oral get AI feedback ({taste ? "Pro, and one of each in your free 48 hours, no card" : "Pro"}).
         Estimates only — confirm with the
         official body.
       </p>
@@ -130,7 +134,7 @@ export default async function PracticePage({
               >
                 <span className="font-display font-semibold text-almi-ink">{SKILL_LABEL[s]}</span>
                 <span className="mt-1 text-xs text-almi-text-muted">
-                  {isObjective(s) ? "Auto-marked · Free" : "AI feedback · Pro (1 free in your 48 hours)"}
+                  {isObjective(s) ? "Auto-marked · Free" : taste ? "AI feedback · Pro (1 free in your 48 hours)" : "AI feedback · Pro"}
                 </span>
               </Link>
             ))}

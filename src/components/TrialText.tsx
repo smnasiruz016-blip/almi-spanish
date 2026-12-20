@@ -7,9 +7,9 @@ import type { ReactNode } from "react";
 import { useSignedIn } from "./useSignedIn";
 import { trialTextFor } from "@/lib/billing/trial-text";
 
-export function TrialText({ children }: { children: string }) {
+export function TrialText({ children, signedIn: whenSignedIn }: { children: string; signedIn?: string }) {
   const signedIn = useSignedIn();
-  return <>{trialTextFor(signedIn, children)}</>;
+  return <>{trialTextFor(signedIn, children, whenSignedIn)}</>;
 }
 
 /** Words that only make sense to a signed-out visitor (e.g. "Try free for 48 hours, no card. Then "): drawn only after /api/me said "signed out". */

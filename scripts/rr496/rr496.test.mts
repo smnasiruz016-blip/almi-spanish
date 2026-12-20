@@ -73,7 +73,7 @@ function bareOffers(file: string): string[] {
     if (/^\s*(\/\/|\/?\*|\{\/\*)/.test(line)) continue; // a comment
     if (PROBE.some((c) => before.lastIndexOf(`<${c}`) > before.lastIndexOf(`</${c}>`))) continue; // inside a probe-aware piece
     if (/\buser \?/.test(line) || /!isLoggedIn \?/.test(before.slice(-600))) continue; // a server branch for signed-out only
-    if (/^\s*a: "/.test(line) && src.includes("<TrialText>{item.a}</TrialText>") && !/<dd[^>]*>\{item\.a\}</.test(src)) continue; // FAQ data drawn through TrialText
+    if (/^\s*a: "/.test(line) && /<TrialText( signedIn=\{item\.aIn\})?>\{item\.a\}<\/TrialText>/.test(src) && !/<dd[^>]*>\{item\.a\}</.test(src)) continue; // FAQ data drawn through TrialText
     out.push(`${file}: ${line.trim().slice(0, 90)}`);
   }
   return out;
@@ -85,6 +85,39 @@ t("no public page draws \"Try free for 48 hours\" without asking /api/me first",
 t("no home-page sign-up button is a plain link (each waits for /api/me)", () => {
   const plain = read("src/app/page.tsx").match(/<Link[^>]*href="\/signup"/g) ?? [];
   assert.equal(plain.length, 0, `${plain.length} plain /signup link(s) on the home page`);
+});
+
+// ── RR-495: signed in, NO text speaks of the free 48 hours as the learner's own offer (they may have used them, or pay) ──────
+t("RR-495: a signed-in alternative replaces the whole text; signed out keeps the owner's words", () => {
+  assert.equal(trialTextFor(true, "Yes — your free 48 hours start straight away.", "Yes — go to Practice."), "Yes — go to Practice.");
+  assert.equal(trialTextFor(null, "Yes — your free 48 hours start straight away.", "Yes — go to Practice."), "Yes — go to Practice.");
+  assert.equal(trialTextFor(false, "Yes — your free 48 hours start straight away.", "Yes — go to Practice."), "Yes — your free 48 hours start straight away.");
+});
+t("RR-495: every home FAQ answer that still names the 48 hours without the trial clause has a signed-in answer without them", () => {
+  const src = read("src/app/page.tsx");
+  const items = [...src.matchAll(/\{\s*q: "([^"]+)",\s*a: "([^"]+)",(?:\s*\/\/[^\n]*)?(?:\s*aIn: "([^"]*)",)?\s*\}/g)];
+  assert.ok(items.length >= 4, `found ${items.length} FAQ items`);
+  const bad = items.filter((m) => /48 hours/.test(withoutTrial(m[2])) && (m[3] === undefined || /48 hours/.test(m[3]))).map((m) => m[1]);
+  assert.deepEqual(bad, [], `signed in, these answers still speak of the 48 hours: ${bad.join(" | ")}`);
+  assert.ok(/<TrialText signedIn=\{item\.aIn\}>\{item\.a\}<\/TrialText>/.test(src), "the FAQ passes aIn to TrialText");
+});
+t("RR-495: no TrialText without a signed-in text still says \"48 hours\" once the trial clause is taken out", () => {
+  const bad: string[] = [];
+  for (const f of [...walk("src/app"), ...walk("src/components")].map((x) => x.replace(/\\/g, "/"))) {
+    const src = read(f);
+    for (const m of src.matchAll(/<TrialText>(?:\{"([^"]*)"\}|([^<{]+))<\/TrialText>/g)) {
+      const text = (m[1] ?? m[2]).replace(/\s+/g, " ").trim();
+      if (/48 hours/.test(withoutTrial(text))) bad.push(`${f}: "${text.slice(0, 80)}"`);
+    }
+  }
+  assert.deepEqual(bad, [], bad.join(" | "));
+});
+t("RR-495: /practice and /pricing name the 48 hours only to whom they apply", () => {
+  const p = read("src/app/(app)/practice/page.tsx");
+  assert.ok(/isTasteActive\(await requireUser\(\)\)/.test(p) && /taste \? "AI feedback · Pro \(1 free in your 48 hours\)" : "AI feedback · Pro"/.test(p), "/practice asks isTasteActive");
+  const pr = read("src/app/pricing/page.tsx");
+  assert.ok(/\{!user && "No card for the free 48 hours. "\}/.test(pr), "/pricing: the no-card note only for a visitor who is not signed in");
+  assert.ok(!/48 hours/.test(pr.slice(pr.indexOf("export const metadata"), pr.indexOf("};", pr.indexOf("export const metadata")))), "/pricing metadata names the 48 hours (static, shown signed in too)");
 });
 
 console.log(`\nRR-496 trial text: ${passed} passed, ${failed} failed`);
