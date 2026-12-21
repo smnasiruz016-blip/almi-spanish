@@ -374,15 +374,18 @@ export default async function HomePage() {
               {
                 q: "Do I need an account?",
                 a: "Yes — create a free account to practise Comprensión auditiva and de lectura. Your first 48 hours are free with no card and include one AI-scored Expresión escrita and one Expresión oral.",
+                // RR-495: a signed-in learner may have used the 48 hours or pay; never tell them they start now
+                aIn: "Yes — you are signed in, so you can go straight to Practice. Comprensión auditiva and de lectura practice is free.",
               },
               {
                 q: "Can I cancel?",
                 a: "Yes, anytime, from your account. The free 48 hours need no card, so you pay nothing unless you unlock for $12/month.",
+                aIn: "Yes, anytime, from your account.",
               },
-            ].map((item) => (
+            ].map((item: { q: string; a: string; aIn?: string }) => (
               <div key={item.q} className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text"><TrialText>{item.a}</TrialText></dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText signedIn={item.aIn}>{item.a}</TrialText></dd>
               </div>
             ))}
           </dl>

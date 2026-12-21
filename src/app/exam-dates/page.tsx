@@ -17,7 +17,7 @@ export default function ExamDatesPage() {
     ...CCSE_2027.map((d) => ({ id: `ccse-${d}`, label: `CCSE · ${fmtDate(d)} (centre-sourced)`, date: d })),
   ];
   return (
-    <main className="mx-auto max-w-3xl space-y-8 px-6 py-12">
+    <main className="mx-auto w-full min-w-0 max-w-3xl space-y-8 px-6 py-12">
       <header>
         <h1 className="font-display text-3xl font-bold text-almi-ink">DELE and CCSE exam dates 2027</h1>
         <p className="mt-2 text-sm text-almi-text">

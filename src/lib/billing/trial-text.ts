@@ -14,6 +14,8 @@ export function withoutTrial(text: string): string {
 }
 
 /** What a page shows for this sign-in state (useSignedIn: null = not known yet): the trial words only once /api/me said "signed out". */
-export function trialTextFor(signedIn: boolean | null, text: string): string {
-  return signedIn === false ? text : withoutTrial(text);
+/** RR-495: whenSignedIn = what a signed-in learner (or the unknown state) reads instead, for text whose whole point is the free
+ *  48 hours ("Your first 48 hours are free"): such text is false for someone who has used them or pays. */
+export function trialTextFor(signedIn: boolean | null, text: string, whenSignedIn?: string): string {
+  return signedIn === false ? text : whenSignedIn ?? withoutTrial(text);
 }

@@ -6,9 +6,10 @@ import { isBillingEnabled } from "@/lib/billing/plans";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 export const metadata: Metadata = {
-  title: "Pricing — try free for 48 hours, no card",
+  // RR-495: the title and description are static (shown signed in too): they never name the free trial
+  title: "Pricing — $12/month, cancel anytime",
   description:
-    "AlmiSpanish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on Expresión escrita and Expresión oral, whole timed reading and listening tests, and honest estimates on each exam's real scale (DELE APTO/NO APTO, CCSE 15/25).",
+    "AlmiSpanish Pro — $12/month. Cancel anytime. Honest AI feedback on Expresión escrita and Expresión oral, whole timed reading and listening tests, and honest estimates on each exam's real scale (DELE APTO/NO APTO, CCSE 15/25).",
 };
 
 const FEATURES = [
@@ -67,7 +68,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+          {!user && "No card for the free 48 hours. "}When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
           Comprensión de lectura and auditiva stay free.
         </p>
       </main>
