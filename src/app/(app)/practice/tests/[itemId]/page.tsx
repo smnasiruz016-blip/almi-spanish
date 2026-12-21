@@ -8,6 +8,7 @@ import { EXAMS, MODULE_NAME } from "@/lib/rr425/content";
 import { sanitizeTest } from "@/lib/rr425/test";
 import { C2_PAPER, NOT_APTO, SCORE_LABEL, TRADEMARKS } from "@/lib/rr425/labels";
 import { TestRunner } from "@/components/spanish/TestRunner";
+import { servedItem } from "@/lib/spanish/degame";
 
 export const metadata = { title: "Practice test" };
 export const dynamic = "force-dynamic";
@@ -15,7 +16,8 @@ export const dynamic = "force-dynamic";
 export default async function TestPage({ params }: { params: Promise<{ itemId: string }> }) {
   await requireUser();
   const { itemId } = await params;
-  const item = await prisma.spanishItem.findFirst({ where: { id: itemId, active: true, topicTag: TEST_TOPIC } });
+  // RR-495b: shown in the SERVED option order (the test submit marks in the same order)
+  const item = servedItem(await prisma.spanishItem.findFirst({ where: { id: itemId, active: true, topicTag: TEST_TOPIC } }));
   if (!item || !isEsTest(item.payload)) notFound();
   const exam = EXAMS.find((e) => e.key === (item.payload as { exam: string }).exam);
   if (!exam) notFound();

@@ -10,6 +10,7 @@ import { prisma } from "@/lib/prisma";
 import { isEsTest, TEST_TOPIC } from "@/lib/rr425/format";
 import { reviewTest, scoreTest, SCORE_LABEL } from "@/lib/rr425/test";
 import { EXAMS } from "@/lib/rr425/content";
+import { servedItem } from "@/lib/spanish/degame";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -24,7 +25,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
   if (typeof body.itemId !== "string") return NextResponse.json({ error: "itemId is required" }, { status: 400 });
 
-  const item = await prisma.spanishItem.findFirst({ where: { id: body.itemId, active: true, topicTag: TEST_TOPIC } });
+  // RR-495b: marked and reviewed in the SERVED option order, the order the learner answered in
+  const item = servedItem(await prisma.spanishItem.findFirst({ where: { id: body.itemId, active: true, topicTag: TEST_TOPIC } }));
   if (!item || !isEsTest(item.payload)) return NextResponse.json({ error: "Test not found" }, { status: 404 });
   const exam = EXAMS.find((e) => e.key === (item.payload as { exam: string }).exam);
   if (!exam) return NextResponse.json({ error: "Test not found" }, { status: 404 });

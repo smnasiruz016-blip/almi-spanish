@@ -11,6 +11,8 @@ import { CCSE_QUESTIONS, CCSE_MOCK_COMPOSITION } from "./engines/ccse";
 import { TEST_TOPIC } from "@/lib/rr425/format";
 import { MOCK_TOPIC } from "@/lib/rr481/topics";
 import { learnerOrder, nextAfter, seenThisRound, sweepKey } from "./sweep";
+// RR-495b: every item leaves this file in its SERVED option order (degame.ts), so the page and the marking see the same letters
+import { servedItem } from "./degame";
 
 // exams.ts family ("DELE"|"SIELE"|"CCSE") already equals the prisma ExamFamily enum.
 export function toExamFamilyEnum(family: Exam["family"]): ExamFamily {
@@ -24,7 +26,7 @@ export async function pickItems(args: {
   limit?: number;
 }): Promise<SpanishItem[]> {
   const fam = toExamFamilyEnum(args.exam.family);
-  return prisma.spanishItem.findMany({
+  const rows = await prisma.spanishItem.findMany({
     where: {
       level: args.level,
       skill: args.skill,
@@ -37,6 +39,7 @@ export async function pickItems(args: {
     orderBy: { createdAt: "asc" },
     take: args.limit ?? 8,
   });
+  return rows.map((r) => servedItem(r));
 }
 
 // RR-450 · the item a learner is served on /practice/run: their own order through the cell (sweep.ts), skipping what they
@@ -110,7 +113,7 @@ export async function pickCcseMock(count: number = CCSE_QUESTIONS): Promise<Span
     }
   }
 
-  return shuffle(chosen).slice(0, count);
+  return shuffle(chosen).slice(0, count).map((r) => servedItem(r));
 }
 
 // Remove server-side answer keys from a payload before sending to the client.

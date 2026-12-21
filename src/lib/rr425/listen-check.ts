@@ -60,11 +60,31 @@ function align(a: string[], b: string[]): { matched: number; longestGap: number 
   return { matched: dp[a.length][b.length], longestGap: gap };
 }
 
-export function judgeClip(script: string, heard: string): { ok: boolean; recall: number; longestGap: number } {
+/**
+ * RR-495b · an on-the-hour clock time the way Spanish SAYS it: "las 14:00" is read "las dos" (the voice does, and so does a person),
+ * "las 11:00" is "las once". The script's "HH:00" becomes the spoken hour (13–23 → 1–11, 0 → 12), so a clip that says the time right
+ * is not failed for it; a clip that says a different hour still misses that word.
+ */
+export const spokenClock = (s: string) => s.replace(/\b([01]?\d|2[0-3]):00\b/g, (_m, h: string) => { const n = Number(h); return String(n === 0 ? 12 : n > 12 ? n - 12 : n); });
+
+function judgeWords(script: string, heard: string): { ok: boolean; recall: number; longestGap: number } {
   const want = listenWords(script);
   const got = listenWords(heard);
   if (!want.length) return { ok: false, recall: 0, longestGap: 0 };
   const { matched, longestGap } = align(want, got);
   const recall = matched / want.length;
   return { ok: recall >= LISTEN_MIN_RECALL && longestGap <= LISTEN_MAX_GAP, recall: Math.round(recall * 1000) / 1000, longestGap };
+}
+
+// the number words of a normalised text, in order ("y" left out: it is also the word "and")
+const NUMBER_WORDS = new Set([...U, ...T.filter(Boolean), ...H.filter(Boolean), "cien", "mil", "millon", "millones", "un"]);
+const numberWords = (s: string) => listenWords(s).filter((w) => NUMBER_WORDS.has(w));
+
+export function judgeClip(script: string, heard: string): { ok: boolean; recall: number; longestGap: number } {
+  const plain = judgeWords(script, heard);
+  if (plain.ok || spokenClock(script) === script) return plain;
+  // the spoken-clock reading counts only when EVERY number is heard, in order: the times are often the answer options
+  const clock = judgeWords(spokenClock(script), heard);
+  const sameNumbers = numberWords(spokenClock(script)).join(" ") === numberWords(heard).join(" ");
+  return clock.ok && sameNumbers ? clock : plain;
 }

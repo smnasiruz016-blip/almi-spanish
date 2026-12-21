@@ -21,7 +21,20 @@ export type Programme = {
   dated?: boolean; // true => older catalogue vintage, noindex
 };
 
-export const PROGRAMMES = progData as Programme[];
+// RR-495b: a few imported names repeat a little word ("Grado en en Veterinaria por la Universidad CEU Cardenal Herrera",
+// "Maestria En En Administracion (Mba)"): the source catalogues carry the slip. The NAME is shown cleaned; the slug (a URL) is kept.
+const REPEATED = /(^|[\s(])(en|de|del|la|el|los|las|y|e|o|u|a)\s+\2(?=[\s,.)]|$)/giu;
+export function cleanProgrammeName(name: string): string {
+  let out = name;
+  for (let i = 0; i < 3; i++) {
+    const next = out.replace(REPEATED, (_m, pre: string, w: string) => pre + w);
+    if (next === out) break;
+    out = next;
+  }
+  return out;
+}
+
+export const PROGRAMMES = (progData as Programme[]).map((p) => ({ ...p, name: cleanProgrammeName(p.name) }));
 export const PROGRAMME_COUNT = PROGRAMMES.length;
 
 const BY_SLUG = new Map(PROGRAMMES.map((p) => [p.slug, p]));

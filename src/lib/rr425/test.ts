@@ -33,7 +33,10 @@ export function sanitizeTest(p: TestPayload): ClientTest {
           return o;
         }),
         items: items.map((i) => {
-          const ci: ClientItem = { id: i.id, kind: i.kind, stem: i.stem, text: i.text };
+          // RR-495b: in a part answered from a letter list (ads), an item is not tied to one message, and some imported items carry a
+          // text index that names the wrong one ("texto 7" on an item about Mensaje 3). The runner lists those items loose and never
+          // reads the index; the client copy sends -1 so no screen can ever point at the wrong message. The server copy is unchanged.
+          const ci: ClientItem = { id: i.id, kind: i.kind, stem: i.stem, text: t.ads.length > 0 ? -1 : i.text };
           if (i.options) ci.options = i.options;
           return ci;
         }),

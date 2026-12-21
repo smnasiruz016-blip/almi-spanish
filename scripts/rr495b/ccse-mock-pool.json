@@ -1,0 +1,7204 @@
+{
+ "takenOn": "2026-12-21",
+ "note": "RR-495b: the live CCSE mock pool (active CCSE bank rows, Comprension lectora, not whole tests) as AUTHORED: options and key, read-only export. The fixture of the always-the-same-letter proof.",
+ "rows": [
+  {
+   "id": "cmr2l8f6k0000qoas5jnjcn7m",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La monarquía parlamentaria"
+     },
+     {
+      "id": "b",
+      "text": "La república federal"
+     },
+     {
+      "id": "c",
+      "text": "La república presidencialista"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8g290001qoas0dcaebe7",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "quien gane las elecciones generales"
+     },
+     {
+      "id": "b",
+      "text": "el Rey"
+     },
+     {
+      "id": "c",
+      "text": "la presidencia del Congreso"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8gxn0002qoasf0xk1cp4",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Carlos III"
+     },
+     {
+      "id": "b",
+      "text": "Felipe VI"
+     },
+     {
+      "id": "c",
+      "text": "Fernando VII"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8ht10003qoasbrvekhyl",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Redactarlas y votarlas"
+     },
+     {
+      "id": "b",
+      "text": "Sancionarlas y promulgarlas"
+     },
+     {
+      "id": "c",
+      "text": "Anularlas cuando no le gustan"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8ioe0004qoasaarifk5g",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Por elección del pueblo cada cinco años"
+     },
+     {
+      "id": "b",
+      "text": "Por sucesión hereditaria en los sucesores de Juan Carlos I de Borbón"
+     },
+     {
+      "id": "c",
+      "text": "Por decisión del presidente del Gobierno"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8jjs0005qoass1bdahxu",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Príncipe o Princesa de Asturias"
+     },
+     {
+      "id": "b",
+      "text": "Duque de Madrid"
+     },
+     {
+      "id": "c",
+      "text": "Regente del Reino"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8kf80006qoasovxi3jkr",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La infanta Sofía"
+     },
+     {
+      "id": "b",
+      "text": "La princesa Leonor"
+     },
+     {
+      "id": "c",
+      "text": "La reina Letizia"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8lan0007qoasdrw08x22",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Ejerce el mando supremo de las Fuerzas Armadas"
+     },
+     {
+      "id": "b",
+      "text": "No tiene ninguna relación con ellas"
+     },
+     {
+      "id": "c",
+      "text": "Dirige personalmente cada operación militar"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8m6l0008qoas6mxwmwwr",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Acredita a los embajadores y otros representantes diplomáticos"
+     },
+     {
+      "id": "b",
+      "text": "Aprueba los presupuestos de la Unión Europea"
+     },
+     {
+      "id": "c",
+      "text": "Nombra a los jueces del Tribunal Constitucional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8n270009qoaszk714o93",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Convocarlas y disolverlas en los términos previstos en la Constitución"
+     },
+     {
+      "id": "b",
+      "text": "Aprobar todas sus leyes en su lugar"
+     },
+     {
+      "id": "c",
+      "text": "Presidir sus sesiones cada semana"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8nxk000aqoasnxvybe0x",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Proponer al candidato y nombrarlo tras la investidura"
+     },
+     {
+      "id": "b",
+      "text": "Elegirlo libremente sin intervención del Congreso"
+     },
+     {
+      "id": "c",
+      "text": "No interviene de ninguna manera"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8oxr000bqoas8w6y70e6",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l8ptg000cqoaskrz8kanp",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El poder legislativo"
+     },
+     {
+      "id": "b",
+      "text": "El poder judicial"
+     },
+     {
+      "id": "c",
+      "text": "El poder ejecutivo"
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "cmr2l8qrx000dqoas4ehk6yvi",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El presidente, los vicepresidentes, los ministros y los demás miembros que establezca la ley"
+     },
+     {
+      "id": "b",
+      "text": "Únicamente por el Rey y el presidente"
+     },
+     {
+      "id": "c",
+      "text": "Por los diputados y senadores de las Cortes"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8rn8000eqoas3000kp7x",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Pedro Sánchez"
+     },
+     {
+      "id": "b",
+      "text": "Mariano Rajoy"
+     },
+     {
+      "id": "c",
+      "text": "Felipe González"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8sim000fqoas0rzbuotr",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Palacio de la Zarzuela"
+     },
+     {
+      "id": "b",
+      "text": "El Palacio de la Moncloa"
+     },
+     {
+      "id": "c",
+      "text": "El Palacio de las Cortes"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8te0000gqoasxsd6avai",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Senado"
+     },
+     {
+      "id": "b",
+      "text": "El Congreso de los Diputados"
+     },
+     {
+      "id": "c",
+      "text": "El Tribunal Constitucional"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8u9n000hqoasaw9fji77",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Rey, a propuesta del presidente del Gobierno"
+     },
+     {
+      "id": "b",
+      "text": "El Congreso de los Diputados por votación"
+     },
+     {
+      "id": "c",
+      "text": "El presidente del Senado"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8v5d000iqoasdbtdh8cd",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Pleno del Congreso"
+     },
+     {
+      "id": "b",
+      "text": "El Consejo de Ministros"
+     },
+     {
+      "id": "c",
+      "text": "La Diputación Permanente"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8w0v000jqoasnlybwmxn",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Los martes"
+     },
+     {
+      "id": "b",
+      "text": "Los domingos"
+     },
+     {
+      "id": "c",
+      "text": "Los sábados"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8wwf000kqoasifesq3k7",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El presidente del Congreso"
+     },
+     {
+      "id": "b",
+      "text": "El presidente del Gobierno"
+     },
+     {
+      "id": "c",
+      "text": "El presidente del Tribunal Supremo"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l8xrw000lqoasv6kbct4g",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El vicepresidente o vicepresidenta del Gobierno"
+     },
+     {
+      "id": "b",
+      "text": "El presidente del Senado"
+     },
+     {
+      "id": "c",
+      "text": "El Defensor del Pueblo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8ynb000mqoasxdiy15kv",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La moción de censura"
+     },
+     {
+      "id": "b",
+      "text": "El referéndum consultivo"
+     },
+     {
+      "id": "c",
+      "text": "La iniciativa legislativa popular"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l8zis000nqoasg4obls7t",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Un candidato alternativo a la Presidencia del Gobierno"
+     },
+     {
+      "id": "b",
+      "text": "La disolución inmediata del Senado"
+     },
+     {
+      "id": "c",
+      "text": "La convocatoria de un referéndum"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l90e3000oqoas37bwji4w",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El presidente del Gobierno, previa deliberación del Consejo de Ministros"
+     },
+     {
+      "id": "b",
+      "text": "Cualquier diputado de la oposición"
+     },
+     {
+      "id": "c",
+      "text": "El presidente del Tribunal Constitucional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l919h000pqoas4izzrq30",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l924w000qqoashmoepor7",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Al Gobierno"
+     },
+     {
+      "id": "b",
+      "text": "Al Rey"
+     },
+     {
+      "id": "c",
+      "text": "Al Tribunal de Cuentas"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l933w000rqoasoqx8dkx4",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Administración civil y militar y la defensa del Estado"
+     },
+     {
+      "id": "b",
+      "text": "Los tribunales de justicia"
+     },
+     {
+      "id": "c",
+      "text": "Las elecciones al Congreso"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l93zb000sqoasi4bhnzql",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l94uq000tqoassjk7mgaz",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l95q2000uqoashhzv7fnf",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Congreso de los Diputados y el Senado"
+     },
+     {
+      "id": "b",
+      "text": "El Congreso y el Gobierno"
+     },
+     {
+      "id": "c",
+      "text": "El Senado y el Tribunal Supremo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l96lf000vqoas47mj3391",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "350"
+     },
+     {
+      "id": "b",
+      "text": "250"
+     },
+     {
+      "id": "c",
+      "text": "500"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l97gu000wqoasgvv85gy3",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La cámara de representación territorial"
+     },
+     {
+      "id": "b",
+      "text": "El órgano de gobierno de los jueces"
+     },
+     {
+      "id": "c",
+      "text": "El tribunal que interpreta la Constitución"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l98c7000xqoas5v7pg5ci",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Las Cortes Generales"
+     },
+     {
+      "id": "b",
+      "text": "El Consejo de Ministros"
+     },
+     {
+      "id": "c",
+      "text": "El Tribunal Constitucional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l997i000yqoass19u224k",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Aprobar las leyes del Estado"
+     },
+     {
+      "id": "b",
+      "text": "Juzgar los delitos más graves"
+     },
+     {
+      "id": "c",
+      "text": "Nombrar a los embajadores"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9a2u000zqoasd0csxsbn",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Cada cuatro años"
+     },
+     {
+      "id": "b",
+      "text": "Cada dos años"
+     },
+     {
+      "id": "c",
+      "text": "Cada seis años"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9aym0010qoasxp4srs0o",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Proyecto de ley"
+     },
+     {
+      "id": "b",
+      "text": "Proposición de ley"
+     },
+     {
+      "id": "c",
+      "text": "Decreto del Rey"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9bu60011qoasow0ezef7",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Proposición de ley"
+     },
+     {
+      "id": "b",
+      "text": "Proyecto de ley"
+     },
+     {
+      "id": "c",
+      "text": "Sentencia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9cpl0012qoass3z3nzw2",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Gobierno"
+     },
+     {
+      "id": "b",
+      "text": "El Tribunal Supremo"
+     },
+     {
+      "id": "c",
+      "text": "El Rey"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9dr10013qoass5c6vztm",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Las Cortes Generales"
+     },
+     {
+      "id": "b",
+      "text": "El Banco de España"
+     },
+     {
+      "id": "c",
+      "text": "La Audiencia Nacional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9eq30014qoas80p4uooo",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Ley orgánica"
+     },
+     {
+      "id": "b",
+      "text": "Ley ordinaria"
+     },
+     {
+      "id": "c",
+      "text": "Decreto ley"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9flg0015qoas74hxup0v",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el Congreso de los Diputados"
+     },
+     {
+      "id": "b",
+      "text": "En el Tribunal Constitucional"
+     },
+     {
+      "id": "c",
+      "text": "En el Consejo de Estado"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9ggw0016qoasi87qq9gn",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el Boletín Oficial del Estado (BOE)"
+     },
+     {
+      "id": "b",
+      "text": "En el registro civil"
+     },
+     {
+      "id": "c",
+      "text": "En la Gaceta del Congreso"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9hc90017qoasf1fp9p1o",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Rey"
+     },
+     {
+      "id": "b",
+      "text": "El Fiscal General del Estado"
+     },
+     {
+      "id": "c",
+      "text": "El presidente del Congreso"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9i7m0018qoas2gt1gv5f",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Del Rey"
+     },
+     {
+      "id": "b",
+      "text": "Del presidente del Gobierno"
+     },
+     {
+      "id": "c",
+      "text": "Del Fiscal General"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9j350019qoasdgecipve",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Independientes y sometidos únicamente a la ley"
+     },
+     {
+      "id": "b",
+      "text": "Dependientes del Gobierno"
+     },
+     {
+      "id": "c",
+      "text": "Elegidos por los ciudadanos en las urnas"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9jyt001aqoassigzgczh",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Tribunal Supremo"
+     },
+     {
+      "id": "b",
+      "text": "El Congreso de los Diputados"
+     },
+     {
+      "id": "c",
+      "text": "El Consejo de Estado"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9ku8001bqoasuri46gx8",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Interpretar y garantizar la Constitución"
+     },
+     {
+      "id": "b",
+      "text": "Aprobar los Presupuestos del Estado"
+     },
+     {
+      "id": "c",
+      "text": "Nombrar al presidente del Gobierno"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9lpm001cqoasmkeb9l1h",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "12"
+     },
+     {
+      "id": "b",
+      "text": "20"
+     },
+     {
+      "id": "c",
+      "text": "9"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9mky001dqoasketk2gok",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Consejo General del Poder Judicial"
+     },
+     {
+      "id": "b",
+      "text": "El Ministerio de Justicia"
+     },
+     {
+      "id": "c",
+      "text": "El Senado"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9ng9001eqoasghupeni8",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Audiencia Nacional"
+     },
+     {
+      "id": "b",
+      "text": "El Tribunal de Cuentas"
+     },
+     {
+      "id": "c",
+      "text": "El Defensor del Pueblo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9obm001fqoasprzdndvf",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El tribunal del jurado"
+     },
+     {
+      "id": "b",
+      "text": "El Consejo de Estado"
+     },
+     {
+      "id": "c",
+      "text": "La Junta Electoral"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9p6w001gqoas147t1531",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Promover la acción de la justicia en defensa de la legalidad"
+     },
+     {
+      "id": "b",
+      "text": "Aprobar las leyes del Estado"
+     },
+     {
+      "id": "c",
+      "text": "Dirigir la política exterior"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9q2d001hqoaslnnne1n0",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Fiscal General del Estado"
+     },
+     {
+      "id": "b",
+      "text": "El presidente del Tribunal Supremo"
+     },
+     {
+      "id": "c",
+      "text": "El presidente del Congreso"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9r1k001iqoasst5hpw84",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Las Comunidades Autónomas"
+     },
+     {
+      "id": "b",
+      "text": "El Tribunal Supremo"
+     },
+     {
+      "id": "c",
+      "text": "El Banco de España"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9s80001jqoas4lqc59sv",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El presidente del Congreso"
+     },
+     {
+      "id": "b",
+      "text": "El Fiscal General del Estado"
+     },
+     {
+      "id": "c",
+      "text": "El presidente del Tribunal Constitucional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9t4i001kqoas9q5d1yqq",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l9u01001lqoasrlt9m28h",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l9uvf001mqoasiazvcxua",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "false"
+   }
+  },
+  {
+   "id": "cmr2l9vqs001nqoastqga5rk9",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2l9wm5001oqoasgewhp489",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "1975"
+     },
+     {
+      "id": "b",
+      "text": "1978"
+     },
+     {
+      "id": "c",
+      "text": "1982"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l9xhk001pqoasmemtdz5w",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Mediante un referéndum"
+     },
+     {
+      "id": "b",
+      "text": "Por decreto del Gobierno"
+     },
+     {
+      "id": "c",
+      "text": "Por decisión del Rey"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2l9ycz001qqoasv0pwuapm",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El 12 de octubre"
+     },
+     {
+      "id": "b",
+      "text": "El 6 de diciembre"
+     },
+     {
+      "id": "c",
+      "text": "El 1 de mayo"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2l9z8f001rqoasp49ylbzc",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La monarquía parlamentaria"
+     },
+     {
+      "id": "b",
+      "text": "La república federal"
+     },
+     {
+      "id": "c",
+      "text": "La monarquía absoluta"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la040001sqoasp34m0f0k",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el pueblo español"
+     },
+     {
+      "id": "b",
+      "text": "En el Rey"
+     },
+     {
+      "id": "c",
+      "text": "En el Tribunal Constitucional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la0zl001tqoashqis4dj9",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "social y democrático de Derecho"
+     },
+     {
+      "id": "b",
+      "text": "confesional y autoritario"
+     },
+     {
+      "id": "c",
+      "text": "unitario y centralista"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la1xu001uqoasbm5esdei",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Roja, amarilla y roja"
+     },
+     {
+      "id": "b",
+      "text": "Roja, blanca y roja"
+     },
+     {
+      "id": "c",
+      "text": "Amarilla, roja y verde"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la32c001vqoas0pd1l4v5",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "De la misma anchura que cada franja roja"
+     },
+     {
+      "id": "b",
+      "text": "Del doble de anchura que cada franja roja"
+     },
+     {
+      "id": "c",
+      "text": "De la mitad de anchura que cada franja roja"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2la3xy001wqoaspvwt1s0v",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Barcelona"
+     },
+     {
+      "id": "b",
+      "text": "Madrid"
+     },
+     {
+      "id": "c",
+      "text": "Sevilla"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2la4ta001xqoasfjeixlhr",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El castellano"
+     },
+     {
+      "id": "b",
+      "text": "El catalán"
+     },
+     {
+      "id": "c",
+      "text": "El inglés"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la5ol001yqoasgr5wspjm",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La justicia"
+     },
+     {
+      "id": "b",
+      "text": "La obediencia"
+     },
+     {
+      "id": "c",
+      "text": "La riqueza"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la6jv001zqoasfh5f10ru",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El poder legislativo"
+     },
+     {
+      "id": "b",
+      "text": "El poder judicial"
+     },
+     {
+      "id": "c",
+      "text": "El poder ejecutivo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la7f80020qoaszyg5qece",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Los derechos y deberes fundamentales"
+     },
+     {
+      "id": "b",
+      "text": "La organización territorial"
+     },
+     {
+      "id": "c",
+      "text": "La reforma de la Constitución"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2la8an0021qoas0r6yl15m",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "17 años"
+     },
+     {
+      "id": "b",
+      "text": "18 años"
+     },
+     {
+      "id": "c",
+      "text": "30 años"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2la96e0022qoasmbx4itg1",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Universal, libre, igual, directo y secreto"
+     },
+     {
+      "id": "b",
+      "text": "Restringido a los propietarios"
+     },
+     {
+      "id": "c",
+      "text": "Obligatorio y público"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2laa1s0023qoas9xx8kx0k",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Congreso de los Diputados y el Senado"
+     },
+     {
+      "id": "b",
+      "text": "El Gobierno y el Tribunal Supremo"
+     },
+     {
+      "id": "c",
+      "text": "Las Cortes y el Consejo de Ministros"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2laax90024qoasrw48kjud",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A los concejales del Ayuntamiento"
+     },
+     {
+      "id": "b",
+      "text": "A los diputados del Congreso"
+     },
+     {
+      "id": "c",
+      "text": "A los eurodiputados"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2labsr0025qoas9izz7t3k",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Los miembros del parlamento de una comunidad autónoma"
+     },
+     {
+      "id": "b",
+      "text": "El presidente del Gobierno de España"
+     },
+     {
+      "id": "c",
+      "text": "Los magistrados del Tribunal Constitucional"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2laco20026qoasuhjlzshj",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "a miembros del Parlamento Europeo"
+     },
+     {
+      "id": "b",
+      "text": "a los alcaldes"
+     },
+     {
+      "id": "c",
+      "text": "a los senadores"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ladjf0027qoask43gkkik",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El pluralismo político"
+     },
+     {
+      "id": "b",
+      "text": "La autoridad militar"
+     },
+     {
+      "id": "c",
+      "text": "La religión oficial"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2laehw0028qoasjfgf6jo6",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Los intereses económicos y sociales de los trabajadores"
+     },
+     {
+      "id": "b",
+      "text": "Los intereses de las empresas extranjeras"
+     },
+     {
+      "id": "c",
+      "text": "Los intereses del poder judicial"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lafd70029qoasn59etw1l",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El registro de las personas con derecho a voto"
+     },
+     {
+      "id": "b",
+      "text": "La lista de partidos políticos"
+     },
+     {
+      "id": "c",
+      "text": "El recuento de votos de una elección"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lag8p002aqoasoakkr4nz",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "250"
+     },
+     {
+      "id": "b",
+      "text": "350"
+     },
+     {
+      "id": "c",
+      "text": "500"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lah4i002bqoasdjutorh5",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Que nadie puede saber a quién vota cada persona"
+     },
+     {
+      "id": "b",
+      "text": "Que el voto se hace en voz alta"
+     },
+     {
+      "id": "c",
+      "text": "Que solo votan los cargos públicos"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lai05002cqoas2ugzl916",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El derecho de asociación"
+     },
+     {
+      "id": "b",
+      "text": "El derecho a la propiedad privada"
+     },
+     {
+      "id": "c",
+      "text": "El derecho a la educación"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2laivn002dqoaskb2ksem7",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Una consulta al pueblo para que decida sobre un asunto"
+     },
+     {
+      "id": "b",
+      "text": "Una reunión del Consejo de Ministros"
+     },
+     {
+      "id": "c",
+      "text": "Un juicio del Tribunal Supremo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lajr3002eqoas8ea8n0cg",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "false"
+   }
+  },
+  {
+   "id": "cmr2lakmg002fqoasktjaxhd8",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lalhs002gqoassb28vzv5",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lamd2002hqoaspmn64p6t",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lan8e002iqoas6x2vcs66",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La igualdad ante la ley, sin discriminación por nacimiento, raza, sexo, religión u opinión"
+     },
+     {
+      "id": "b",
+      "text": "El derecho a no pagar impuestos"
+     },
+     {
+      "id": "c",
+      "text": "El derecho a votar a partir de los 16 años"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lao3r002jqoas3lvabo7g",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La tortura y las penas o tratos inhumanos o degradantes"
+     },
+     {
+      "id": "b",
+      "text": "El derecho de huelga"
+     },
+     {
+      "id": "c",
+      "text": "La libertad de circulación"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2laoz5002kqoasl1v71rf4",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Está abolida en todos los casos, también en tiempo de guerra"
+     },
+     {
+      "id": "b",
+      "text": "Se aplica a los delitos más graves"
+     },
+     {
+      "id": "c",
+      "text": "La deciden los tribunales de cada comunidad autónoma"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lapus002lqoasq9ck5tb1",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La libertad ideológica, religiosa y de culto de los individuos y las comunidades"
+     },
+     {
+      "id": "b",
+      "text": "Que todos los españoles deben tener la misma religión"
+     },
+     {
+      "id": "c",
+      "text": "El derecho a la propiedad privada"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lar1n002mqoasvqmswecy",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Ninguna confesión tendrá carácter estatal; los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad"
+     },
+     {
+      "id": "b",
+      "text": "La religión católica es la religión oficial del Estado"
+     },
+     {
+      "id": "c",
+      "text": "Está prohibido practicar cualquier religión"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2larx7002nqoasjy5p3e6c",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El derecho a expresar y difundir libremente pensamientos, ideas y opiniones"
+     },
+     {
+      "id": "b",
+      "text": "El derecho a la vivienda gratuita"
+     },
+     {
+      "id": "c",
+      "text": "El derecho a la nacionalidad automática"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lasso002oqoas0914pycv",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La censura previa"
+     },
+     {
+      "id": "b",
+      "text": "El derecho de rectificación"
+     },
+     {
+      "id": "c",
+      "text": "El secreto profesional de los periodistas"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lato3002pqoas8h3lsv0j",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lauji002qqoas4daw7b1u",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Comunicación previa a la autoridad"
+     },
+     {
+      "id": "b",
+      "text": "Autorización del Rey"
+     },
+     {
+      "id": "c",
+      "text": "Un mínimo de mil participantes"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lavew002rqoasy8q4lgom",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Las que persigan fines o utilicen medios tipificados como delito"
+     },
+     {
+      "id": "b",
+      "text": "Las asociaciones culturales"
+     },
+     {
+      "id": "c",
+      "text": "Las asociaciones de vecinos"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lawa8002sqoasegzibo65",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Obligatoria y gratuita"
+     },
+     {
+      "id": "b",
+      "text": "Voluntaria y de pago"
+     },
+     {
+      "id": "c",
+      "text": "Solo para mayores de edad"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lax5q002tqoas29hpvn1x",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Un deber"
+     },
+     {
+      "id": "b",
+      "text": "Un privilegio de los mayores de 50 años"
+     },
+     {
+      "id": "c",
+      "text": "Una opción reservada a los funcionarios"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lay1f002uqoas5s857h3h",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El derecho a la propiedad privada y a la herencia"
+     },
+     {
+      "id": "b",
+      "text": "El derecho a la asistencia sanitaria gratuita"
+     },
+     {
+      "id": "c",
+      "text": "El derecho a la objeción de conciencia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2layws002vqoasauqzywgh",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La tutela judicial efectiva de los jueces y tribunales"
+     },
+     {
+      "id": "b",
+      "text": "Elegir a su propio juez"
+     },
+     {
+      "id": "c",
+      "text": "No acudir nunca a los tribunales"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lazs5002wqoasxcm2mi18",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Inocente (presunción de inocencia)"
+     },
+     {
+      "id": "b",
+      "text": "Culpable hasta el juicio"
+     },
+     {
+      "id": "c",
+      "text": "Responsable si la acusa la policía"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb0ni002xqoas4pyrdaeo",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Para poner a disposición judicial de forma inmediata a toda persona detenida ilegalmente"
+     },
+     {
+      "id": "b",
+      "text": "Para reclamar el pago de una deuda"
+     },
+     {
+      "id": "c",
+      "text": "Para solicitar la nacionalidad española"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb1is002yqoasp4xtel82",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "72 horas"
+     },
+     {
+      "id": "b",
+      "text": "24 horas"
+     },
+     {
+      "id": "c",
+      "text": "10 días"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb2hb002zqoas5elfum4j",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Con resolución judicial o en caso de flagrante delito"
+     },
+     {
+      "id": "b",
+      "text": "Siempre que lo decida un vecino"
+     },
+     {
+      "id": "c",
+      "text": "Nunca, en ninguna circunstancia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb3cq0030qoasksd702o4",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El secreto de las comunicaciones, en especial las postales, telegráficas y telefónicas"
+     },
+     {
+      "id": "b",
+      "text": "El derecho a no trabajar"
+     },
+     {
+      "id": "c",
+      "text": "La gratuidad del transporte público"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb4840031qoas967um69v",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El derecho al honor, a la intimidad personal y familiar y a la propia imagen"
+     },
+     {
+      "id": "b",
+      "text": "El derecho a la educación universitaria gratuita"
+     },
+     {
+      "id": "c",
+      "text": "El derecho al voto de los extranjeros"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb53m0032qoas2nxzf8ze",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lb5z70033qoas6zvvwdvs",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "De acuerdo con su capacidad económica, mediante un sistema tributario justo"
+     },
+     {
+      "id": "b",
+      "text": "Todos pagan la misma cantidad fija"
+     },
+     {
+      "id": "c",
+      "text": "Solo pagan impuestos los mayores de 65 años"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb6uw0034qoas6d0b3ln5",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Defender a España"
+     },
+     {
+      "id": "b",
+      "text": "Aprender un segundo idioma extranjero"
+     },
+     {
+      "id": "c",
+      "text": "Comprar una vivienda"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb7q90035qoas7esh3sl4",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El deber de conocerlo y el derecho a usarlo"
+     },
+     {
+      "id": "b",
+      "text": "La obligación de no usarlo en público"
+     },
+     {
+      "id": "c",
+      "text": "El derecho a sustituirlo por el inglés"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lb8ll0036qoasr7ef4brx",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lb9gy0037qoasqzujn0cc",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Defender los derechos fundamentales de los ciudadanos, supervisando la actividad de la Administración"
+     },
+     {
+      "id": "b",
+      "text": "Aprobar los Presupuestos Generales del Estado"
+     },
+     {
+      "id": "c",
+      "text": "Nombrar al presidente del Gobierno"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbews0038qoasblckbl68",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Las Cortes Generales"
+     },
+     {
+      "id": "b",
+      "text": "El Tribunal Constitucional"
+     },
+     {
+      "id": "c",
+      "text": "El Rey en solitario"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbfz00039qoascgc0c4ez",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La igualdad de derechos y de trato, sin discriminación por razón de sexo"
+     },
+     {
+      "id": "b",
+      "text": "Que solo los hombres pueden votar"
+     },
+     {
+      "id": "c",
+      "text": "Que las mujeres no pueden ser funcionarias"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbh19003aqoassinrmakh",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Por su religión, raza, sexo, opinión o cualquier condición o circunstancia personal o social"
+     },
+     {
+      "id": "b",
+      "text": "Únicamente por su nacionalidad extranjera"
+     },
+     {
+      "id": "c",
+      "text": "La Constitución no prohíbe ninguna discriminación"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbikd003bqoas09bqmyze",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "15 comunidades autónomas"
+     },
+     {
+      "id": "b",
+      "text": "17 comunidades autónomas"
+     },
+     {
+      "id": "c",
+      "text": "19 comunidades autónomas"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbjg2003cqoas6rnawx8i",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Ceuta y Melilla"
+     },
+     {
+      "id": "b",
+      "text": "Gibraltar y Tánger"
+     },
+     {
+      "id": "c",
+      "text": "Cádiz y Algeciras"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbkbi003dqoasi3mo503a",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Almería"
+     },
+     {
+      "id": "b",
+      "text": "Sevilla"
+     },
+     {
+      "id": "c",
+      "text": "Granada"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbl6v003eqoas0xwnqnvv",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Alcalá de Henares"
+     },
+     {
+      "id": "b",
+      "text": "Getafe"
+     },
+     {
+      "id": "c",
+      "text": "Madrid"
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "cmr2lbm2a003fqoasq6312hnq",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Barcelona"
+     },
+     {
+      "id": "b",
+      "text": "Tarragona"
+     },
+     {
+      "id": "c",
+      "text": "Girona"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbmxv003gqoasgqyavcvq",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A Coruña"
+     },
+     {
+      "id": "b",
+      "text": "Vigo"
+     },
+     {
+      "id": "c",
+      "text": "Santiago de Compostela"
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "cmr2lbntl003hqoasjfcvj848",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Bilbao"
+     },
+     {
+      "id": "b",
+      "text": "Vitoria-Gasteiz"
+     },
+     {
+      "id": "c",
+      "text": "San Sebastián"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lboox003iqoaso60etbij",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Elche"
+     },
+     {
+      "id": "b",
+      "text": "Murcia"
+     },
+     {
+      "id": "c",
+      "text": "Valencia"
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "cmr2lbpkd003jqoasfeq9tqyf",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Huesca"
+     },
+     {
+      "id": "b",
+      "text": "Zaragoza"
+     },
+     {
+      "id": "c",
+      "text": "Teruel"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbqfs003kqoasq7rmolwp",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Gijón"
+     },
+     {
+      "id": "b",
+      "text": "Avilés"
+     },
+     {
+      "id": "c",
+      "text": "Oviedo"
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "cmr2lbre7003lqoaswecmezn3",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Valladolid"
+     },
+     {
+      "id": "b",
+      "text": "Salamanca"
+     },
+     {
+      "id": "c",
+      "text": "Burgos"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbs9m003mqoaseaqdjq3c",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Albacete"
+     },
+     {
+      "id": "b",
+      "text": "Toledo"
+     },
+     {
+      "id": "c",
+      "text": "Ciudad Real"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbt4z003nqoasz6hsrmxy",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
+     },
+     {
+      "id": "b",
+      "text": "Arrecife y Puerto del Rosario"
+     },
+     {
+      "id": "c",
+      "text": "La Laguna y Telde"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbu0g003oqoas8h99r73t",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Plasencia"
+     },
+     {
+      "id": "b",
+      "text": "Mérida"
+     },
+     {
+      "id": "c",
+      "text": "Trujillo"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbuvr003pqoasc2zhp8ky",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Tudela"
+     },
+     {
+      "id": "b",
+      "text": "Pamplona"
+     },
+     {
+      "id": "c",
+      "text": "Estella"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbvrm003qqoasa2ajvagv",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "45 provincias"
+     },
+     {
+      "id": "b",
+      "text": "50 provincias"
+     },
+     {
+      "id": "c",
+      "text": "52 provincias"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbwn2003rqoas6cqk7v9b",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El alcalde"
+     },
+     {
+      "id": "b",
+      "text": "El presidente autonómico"
+     },
+     {
+      "id": "c",
+      "text": "El delegado del Gobierno"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbxih003sqoasu36wvrsf",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Por los diputados provinciales"
+     },
+     {
+      "id": "b",
+      "text": "Por el alcalde y los concejales"
+     },
+     {
+      "id": "c",
+      "text": "Por los senadores de la provincia"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lbydv003tqoasvicvck95",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La diputación provincial"
+     },
+     {
+      "id": "b",
+      "text": "El pleno municipal"
+     },
+     {
+      "id": "c",
+      "text": "El parlamento autonómico"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lbz9c003uqoasufu6t3xz",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el ayuntamiento del municipio donde se reside"
+     },
+     {
+      "id": "b",
+      "text": "En el gobierno autonómico"
+     },
+     {
+      "id": "c",
+      "text": "En el Ministerio del Interior"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lc04p003vqoas8xcv0r2q",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El estatuto de autonomía"
+     },
+     {
+      "id": "b",
+      "text": "El código civil"
+     },
+     {
+      "id": "c",
+      "text": "El reglamento municipal"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lc104003wqoas5wx9t2b3",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La recogida de basuras de un municipio"
+     },
+     {
+      "id": "b",
+      "text": "Las relaciones internacionales y la defensa"
+     },
+     {
+      "id": "c",
+      "text": "El transporte urbano de una ciudad"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lc1vf003xqoash1ser8v8",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Cataluña"
+     },
+     {
+      "id": "b",
+      "text": "En Andalucía"
+     },
+     {
+      "id": "c",
+      "text": "En Extremadura"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lc2tt003yqoast0xi9ffz",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Galicia"
+     },
+     {
+      "id": "b",
+      "text": "En el País Vasco"
+     },
+     {
+      "id": "c",
+      "text": "En Cantabria"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lc3pc003zqoaso3q2qtr5",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El gallego"
+     },
+     {
+      "id": "b",
+      "text": "El valenciano"
+     },
+     {
+      "id": "c",
+      "text": "El euskera"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lc4kr0040qoas4852w0rq",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En la Región de Murcia"
+     },
+     {
+      "id": "b",
+      "text": "En la Comunidad Valenciana"
+     },
+     {
+      "id": "c",
+      "text": "En las Islas Baleares"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lc5g50041qoasc93dxncn",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lc6bh0042qoas88hdnhez",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lc7d20043qoasrzjt2o2p",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lc88w0044qoasw5p62xpx",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lc9480045qoasfaq36ht0",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el mar Mediterráneo"
+     },
+     {
+      "id": "b",
+      "text": "En el océano Atlántico"
+     },
+     {
+      "id": "c",
+      "text": "En el mar Cantábrico"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lc9zj0046qoasolm12gqg",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Tajo"
+     },
+     {
+      "id": "b",
+      "text": "El Guadalquivir"
+     },
+     {
+      "id": "c",
+      "text": "El Miño"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcauu0047qoas5pr4rib0",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Andalucía"
+     },
+     {
+      "id": "b",
+      "text": "Galicia"
+     },
+     {
+      "id": "c",
+      "text": "Cataluña"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcbqa0048qoasv9reqzux",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el océano Atlántico"
+     },
+     {
+      "id": "b",
+      "text": "En el mar Mediterráneo"
+     },
+     {
+      "id": "c",
+      "text": "En el mar Cantábrico"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lccm40049qoasbr19lk0n",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Galicia"
+     },
+     {
+      "id": "b",
+      "text": "Aragón"
+     },
+     {
+      "id": "c",
+      "text": "Murcia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcdhg004aqoasxe25l8xj",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Portugal"
+     },
+     {
+      "id": "b",
+      "text": "Francia"
+     },
+     {
+      "id": "c",
+      "text": "Andorra"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lced2004bqoasv2aliyjq",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Tenerife"
+     },
+     {
+      "id": "b",
+      "text": "Mallorca"
+     },
+     {
+      "id": "c",
+      "text": "Lanzarote"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcfbn004cqoasu1i6x2zd",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sierra Nevada"
+     },
+     {
+      "id": "b",
+      "text": "Los Pirineos"
+     },
+     {
+      "id": "c",
+      "text": "Los Picos de Europa"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcg6z004dqoas8k7wqtq6",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Francia"
+     },
+     {
+      "id": "b",
+      "text": "Portugal"
+     },
+     {
+      "id": "c",
+      "text": "Italia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lch2e004eqoas8vyw0k3r",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A la Cordillera Cantábrica"
+     },
+     {
+      "id": "b",
+      "text": "Al Sistema Central"
+     },
+     {
+      "id": "c",
+      "text": "A los Pirineos"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lchxr004fqoasae4ry9yf",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Sierra de Guadarrama"
+     },
+     {
+      "id": "b",
+      "text": "La Sierra Nevada"
+     },
+     {
+      "id": "c",
+      "text": "Los Montes de Toledo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcit3004gqoasjfd0kw7i",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Menorca"
+     },
+     {
+      "id": "b",
+      "text": "El Hierro"
+     },
+     {
+      "id": "c",
+      "text": "La Gomera"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcjoh004hqoaskwjvbqau",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Palma"
+     },
+     {
+      "id": "b",
+      "text": "Ibiza"
+     },
+     {
+      "id": "c",
+      "text": "Mahón"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lckk6004iqoasuvitpet7",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el océano Atlántico"
+     },
+     {
+      "id": "b",
+      "text": "En el mar Mediterráneo"
+     },
+     {
+      "id": "c",
+      "text": "En el mar Cantábrico"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lclfi004jqoasg3y2vvv5",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Fuerteventura"
+     },
+     {
+      "id": "b",
+      "text": "Formentera"
+     },
+     {
+      "id": "c",
+      "text": "Mallorca"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcmau004kqoas3llazk03",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
+     },
+     {
+      "id": "b",
+      "text": "Arrecife y Puerto del Rosario"
+     },
+     {
+      "id": "c",
+      "text": "La Laguna y Telde"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcn67004lqoas7ihz6tj8",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El mar Cantábrico"
+     },
+     {
+      "id": "b",
+      "text": "El mar Mediterráneo"
+     },
+     {
+      "id": "c",
+      "text": "El mar Báltico"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lco1l004mqoas4bis2laq",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "africano"
+     },
+     {
+      "id": "b",
+      "text": "asiático"
+     },
+     {
+      "id": "c",
+      "text": "americano"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcox5004nqoaszmkb5h1w",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Portugal"
+     },
+     {
+      "id": "b",
+      "text": "Italia"
+     },
+     {
+      "id": "c",
+      "text": "Alemania"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcpsj004oqoasavscdj13",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Andorra"
+     },
+     {
+      "id": "b",
+      "text": "Mónaco"
+     },
+     {
+      "id": "c",
+      "text": "Luxemburgo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcqr0004pqoasw7je6tou",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Marruecos"
+     },
+     {
+      "id": "b",
+      "text": "Argelia"
+     },
+     {
+      "id": "c",
+      "text": "Portugal"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcrme004qqoasrhp6k1zs",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Una gran llanura elevada situada en el centro de la Península"
+     },
+     {
+      "id": "b",
+      "text": "Un archipiélago del mar Mediterráneo"
+     },
+     {
+      "id": "c",
+      "text": "Un río del sur de España"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcshw004rqoasfkby8jus",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Galicia"
+     },
+     {
+      "id": "b",
+      "text": "Andalucía"
+     },
+     {
+      "id": "c",
+      "text": "Cataluña"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lctde004sqoasxx04mlbh",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "una hora menos"
+     },
+     {
+      "id": "b",
+      "text": "una hora más"
+     },
+     {
+      "id": "c",
+      "text": "la misma hora"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcu8s004tqoass3pfx0cr",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "oceánico o atlántico"
+     },
+     {
+      "id": "b",
+      "text": "desértico"
+     },
+     {
+      "id": "c",
+      "text": "polar"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcvd9004uqoasdxjloxyg",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En la Península Ibérica"
+     },
+     {
+      "id": "b",
+      "text": "En la Península Itálica"
+     },
+     {
+      "id": "c",
+      "text": "En la Península Balcánica"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lcw93004vqoas5w0dtx19",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lcx4j004wqoasozsz493b",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lcxzz004xqoasjd65kvxs",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lcyvc004yqoaszuxxq1lc",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lczqp004zqoascb0u5nyz",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Hispania"
+     },
+     {
+      "id": "b",
+      "text": "Lusitania Magna"
+     },
+     {
+      "id": "c",
+      "text": "Iberia Nova"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld0m30050qoashali5jg3",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Segovia"
+     },
+     {
+      "id": "b",
+      "text": "Bilbao"
+     },
+     {
+      "id": "c",
+      "text": "Santander"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld1ht0051qoasumkfs18r",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Al-Ándalus"
+     },
+     {
+      "id": "b",
+      "text": "Al-Magreb"
+     },
+     {
+      "id": "c",
+      "text": "Al-Sáhara"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld2gh0052qoaslx7d04bs",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Granada"
+     },
+     {
+      "id": "b",
+      "text": "Valencia"
+     },
+     {
+      "id": "c",
+      "text": "Oviedo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld3bu0053qoasa4kuf78r",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Reconquista"
+     },
+     {
+      "id": "b",
+      "text": "La Ilustración"
+     },
+     {
+      "id": "c",
+      "text": "La Transición"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld4780054qoaszxeih3uw",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Isabel de Castilla y Fernando de Aragón"
+     },
+     {
+      "id": "b",
+      "text": "Juana y Felipe"
+     },
+     {
+      "id": "c",
+      "text": "Carlos y Sofía"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld52t0055qoas9ybmd6l7",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "1492"
+     },
+     {
+      "id": "b",
+      "text": "1512"
+     },
+     {
+      "id": "c",
+      "text": "1392"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld5yh0056qoas8z1si4wk",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2ld6ts0057qoasshe1ejwu",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Isabel la Católica"
+     },
+     {
+      "id": "b",
+      "text": "Juana la Loca"
+     },
+     {
+      "id": "c",
+      "text": "María Cristina"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld7p40058qoas3j9o6nbd",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Carlos V de Alemania"
+     },
+     {
+      "id": "b",
+      "text": "Carlos III de Nápoles"
+     },
+     {
+      "id": "c",
+      "text": "Carlos II de Inglaterra"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld8kg0059qoassc83nknq",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Monasterio de El Escorial"
+     },
+     {
+      "id": "b",
+      "text": "La Sagrada Familia"
+     },
+     {
+      "id": "c",
+      "text": "El Museo del Prado"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ld9g0005aqoasb9vsl6rw",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el siglo XVIII"
+     },
+     {
+      "id": "b",
+      "text": "En el siglo XV"
+     },
+     {
+      "id": "c",
+      "text": "En el siglo XX"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldabl005bqoasygl5ka8q",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Carlos III"
+     },
+     {
+      "id": "b",
+      "text": "Fernando VII"
+     },
+     {
+      "id": "c",
+      "text": "Alfonso XIII"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldb6z005cqoasp0r17xdt",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Napoleón (Francia)"
+     },
+     {
+      "id": "b",
+      "text": "Inglaterra"
+     },
+     {
+      "id": "c",
+      "text": "Portugal"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldc2g005dqoashlstzh3f",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "2 de mayo"
+     },
+     {
+      "id": "b",
+      "text": "12 de octubre"
+     },
+     {
+      "id": "c",
+      "text": "6 de diciembre"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldcxv005eqoas3snjkanj",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Cádiz"
+     },
+     {
+      "id": "b",
+      "text": "Barcelona"
+     },
+     {
+      "id": "c",
+      "text": "Zaragoza"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lddt9005fqoasol1naft5",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Pepa"
+     },
+     {
+      "id": "b",
+      "text": "La Niña"
+     },
+     {
+      "id": "c",
+      "text": "La Gloriosa"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lders005gqoasctb5tuya",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "1931"
+     },
+     {
+      "id": "b",
+      "text": "1921"
+     },
+     {
+      "id": "c",
+      "text": "1945"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldfn7005hqoasamfs9oi5",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2ldgij005iqoasvnj89vxr",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Entre 1936 y 1939"
+     },
+     {
+      "id": "b",
+      "text": "Entre 1914 y 1918"
+     },
+     {
+      "id": "c",
+      "text": "Entre 1950 y 1955"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldhdw005jqoasi2kpslgl",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Francisco Franco"
+     },
+     {
+      "id": "b",
+      "text": "Manuel Azaña"
+     },
+     {
+      "id": "c",
+      "text": "Adolfo Suárez"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldi9k005kqoashv3i250k",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "1975"
+     },
+     {
+      "id": "b",
+      "text": "1965"
+     },
+     {
+      "id": "c",
+      "text": "1982"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldj9b005lqoas1mbx2ltb",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Transición"
+     },
+     {
+      "id": "b",
+      "text": "La Reconquista"
+     },
+     {
+      "id": "c",
+      "text": "La Restauración"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldk81005mqoashesv1lq1",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Adolfo Suárez"
+     },
+     {
+      "id": "b",
+      "text": "Felipe González"
+     },
+     {
+      "id": "c",
+      "text": "José María Aznar"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldl3e005nqoaszduwby7s",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "1978"
+     },
+     {
+      "id": "b",
+      "text": "1876"
+     },
+     {
+      "id": "c",
+      "text": "1869"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldlyr005oqoasbeiivhck",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A un intento de golpe de Estado"
+     },
+     {
+      "id": "b",
+      "text": "A la entrada en el euro"
+     },
+     {
+      "id": "c",
+      "text": "A la muerte de Franco"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldmu4005pqoasxn58395i",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "1986"
+     },
+     {
+      "id": "b",
+      "text": "1975"
+     },
+     {
+      "id": "c",
+      "text": "2002"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldnpf005qqoassz9097d5",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A la OTAN"
+     },
+     {
+      "id": "b",
+      "text": "A la ONU"
+     },
+     {
+      "id": "c",
+      "text": "A la UNESCO"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldokp005rqoas63aeqg6i",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "2002"
+     },
+     {
+      "id": "b",
+      "text": "1992"
+     },
+     {
+      "id": "c",
+      "text": "2010"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldpg2005sqoasicwiq6oa",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2ldqev005tqoasl5httqjq",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Miguel de Cervantes"
+     },
+     {
+      "id": "b",
+      "text": "Lope de Vega"
+     },
+     {
+      "id": "c",
+      "text": "Federico García Lorca"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldrab005uqoas8p8ulajl",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sancho Panza"
+     },
+     {
+      "id": "b",
+      "text": "Dulcinea del Toboso"
+     },
+     {
+      "id": "c",
+      "text": "Rocinante"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lds5q005vqoasuhltv1jh",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Al teatro"
+     },
+     {
+      "id": "b",
+      "text": "A la novela histórica"
+     },
+     {
+      "id": "c",
+      "text": "Al ensayo científico"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldt13005wqoasjnn312sc",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "'La casa de Bernarda Alba'"
+     },
+     {
+      "id": "b",
+      "text": "'Don Juan Tenorio'"
+     },
+     {
+      "id": "c",
+      "text": "'La Celestina'"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldtwf005xqoasio59k61e",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Fue poeta"
+     },
+     {
+      "id": "b",
+      "text": "Fue pintor"
+     },
+     {
+      "id": "c",
+      "text": "Fue arquitecto"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldurt005yqoaszoqtf451",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Premio Nobel de Literatura"
+     },
+     {
+      "id": "b",
+      "text": "El Premio Nobel de la Paz"
+     },
+     {
+      "id": "c",
+      "text": "El Premio Nobel de Medicina"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldvn6005zqoas51e9slef",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Juan Ramón Jiménez"
+     },
+     {
+      "id": "b",
+      "text": "Antonio Machado"
+     },
+     {
+      "id": "c",
+      "text": "Miguel de Unamuno"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldwij0060qoasae4gwkm6",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Diego Velázquez"
+     },
+     {
+      "id": "b",
+      "text": "Francisco de Goya"
+     },
+     {
+      "id": "c",
+      "text": "El Greco"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldxdw0061qoassal7xxoa",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A la pintura"
+     },
+     {
+      "id": "b",
+      "text": "A la música"
+     },
+     {
+      "id": "c",
+      "text": "A la literatura"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldy990062qoasp7yxaozk",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Toledo"
+     },
+     {
+      "id": "b",
+      "text": "En Sevilla"
+     },
+     {
+      "id": "c",
+      "text": "En Bilbao"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ldz4z0063qoaso7ko3jjl",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Pablo Picasso"
+     },
+     {
+      "id": "b",
+      "text": "Salvador Dalí"
+     },
+     {
+      "id": "c",
+      "text": "Joan Miró"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le00d0064qoas2maytlo6",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el Museo Reina Sofía"
+     },
+     {
+      "id": "b",
+      "text": "En el Museo Sorolla"
+     },
+     {
+      "id": "c",
+      "text": "En el Museo Lázaro Galdiano"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le0vt0065qoas06t553sh",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El surrealismo"
+     },
+     {
+      "id": "b",
+      "text": "El Renacimiento"
+     },
+     {
+      "id": "c",
+      "text": "El Barroco"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le1r50066qoascu7unydg",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Madrid"
+     },
+     {
+      "id": "b",
+      "text": "En Barcelona"
+     },
+     {
+      "id": "c",
+      "text": "En Valencia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le2pk0067qoasyhjw8ui3",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Bilbao"
+     },
+     {
+      "id": "b",
+      "text": "Zaragoza"
+     },
+     {
+      "id": "c",
+      "text": "Salamanca"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le3kw0068qoas9ccwew3v",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Antoni Gaudí"
+     },
+     {
+      "id": "b",
+      "text": "Diego Velázquez"
+     },
+     {
+      "id": "c",
+      "text": "Santiago Calatrava"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le4g70069qoasi8lwgctr",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Granada"
+     },
+     {
+      "id": "b",
+      "text": "Cádiz"
+     },
+     {
+      "id": "c",
+      "text": "Huelva"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le5bi006aqoasy53cvpg2",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "romano"
+     },
+     {
+      "id": "b",
+      "text": "árabe"
+     },
+     {
+      "id": "c",
+      "text": "moderno"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le66w006bqoaso4v3ka1m",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Patrimonio Cultural Inmaterial de la Humanidad"
+     },
+     {
+      "id": "b",
+      "text": "un deporte olímpico"
+     },
+     {
+      "id": "c",
+      "text": "una lengua oficial"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le72f006cqoasqi3zzl7g",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Es director de cine"
+     },
+     {
+      "id": "b",
+      "text": "Es futbolista"
+     },
+     {
+      "id": "c",
+      "text": "Es cantante de ópera"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le837006dqoasxokob7xw",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Premian lo mejor del cine español"
+     },
+     {
+      "id": "b",
+      "text": "Premian la mejor novela del año"
+     },
+     {
+      "id": "c",
+      "text": "Premian a los mejores deportistas"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le8zv006eqoasqglwad9w",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El 6 de enero"
+     },
+     {
+      "id": "b",
+      "text": "El 25 de diciembre"
+     },
+     {
+      "id": "c",
+      "text": "El 1 de noviembre"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2le9v9006fqoas0xfvatk8",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Pamplona"
+     },
+     {
+      "id": "b",
+      "text": "Valencia"
+     },
+     {
+      "id": "c",
+      "text": "Sevilla"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leaqn006gqoasf1mqjte5",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Valencia"
+     },
+     {
+      "id": "b",
+      "text": "En Bilbao"
+     },
+     {
+      "id": "c",
+      "text": "En Granada"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leblx006hqoas4sm5j4rz",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Sevilla"
+     },
+     {
+      "id": "b",
+      "text": "En Madrid"
+     },
+     {
+      "id": "c",
+      "text": "En Zaragoza"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lechb006iqoaslmvdfyxe",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Tomates"
+     },
+     {
+      "id": "b",
+      "text": "Naranjas"
+     },
+     {
+      "id": "c",
+      "text": "Harina"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2ledcm006jqoasr98gt6xu",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A medianoche del 31 de diciembre"
+     },
+     {
+      "id": "b",
+      "text": "Al mediodía del 1 de enero"
+     },
+     {
+      "id": "c",
+      "text": "La noche del 6 de enero"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leeb3006kqoasxi10wc90",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El arroz"
+     },
+     {
+      "id": "b",
+      "text": "La patata"
+     },
+     {
+      "id": "c",
+      "text": "El pan"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lef6m006lqoasnipi1l45",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "fría"
+     },
+     {
+      "id": "b",
+      "text": "muy caliente"
+     },
+     {
+      "id": "c",
+      "text": "congelada como un helado"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leg2n006mqoasnqwgxufd",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2legy2006nqoasqtsnyz2l",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lehtf006oqoas2zlz84su",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2leios006pqoas4mblbgvh",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lejk6006qqoasnrc51z4d",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El 112"
+     },
+     {
+      "id": "b",
+      "text": "El 100"
+     },
+     {
+      "id": "c",
+      "text": "El 999"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lekfj006rqoas80kwzusy",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La tarjeta sanitaria individual"
+     },
+     {
+      "id": "b",
+      "text": "El carné de conducir"
+     },
+     {
+      "id": "c",
+      "text": "La cartilla de ahorros"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lelb0006sqoas1bkco14c",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el centro de salud"
+     },
+     {
+      "id": "b",
+      "text": "En el ayuntamiento"
+     },
+     {
+      "id": "c",
+      "text": "En la comisaría"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lem6d006tqoas2c643rtc",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A urgencias"
+     },
+     {
+      "id": "b",
+      "text": "A recursos humanos"
+     },
+     {
+      "id": "c",
+      "text": "A administración"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2len1q006uqoasmt7xe74n",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Seguridad Social"
+     },
+     {
+      "id": "b",
+      "text": "La Agencia Tributaria"
+     },
+     {
+      "id": "c",
+      "text": "El Registro Civil"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lenxc006vqoaslnofjmzu",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Hasta los 16 años"
+     },
+     {
+      "id": "b",
+      "text": "Hasta los 12 años"
+     },
+     {
+      "id": "c",
+      "text": "Hasta los 21 años"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leot2006wqoasu39ucg8u",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Educación Primaria"
+     },
+     {
+      "id": "b",
+      "text": "Bachillerato"
+     },
+     {
+      "id": "c",
+      "text": "Formación Profesional de grado superior"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lepog006xqoasbhiioxwn",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Educación Secundaria Obligatoria"
+     },
+     {
+      "id": "b",
+      "text": "Escuela Superior Oficial"
+     },
+     {
+      "id": "c",
+      "text": "Enseñanza Social Obligatoria"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leqmw006yqoasat4tmxbe",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Bachillerato"
+     },
+     {
+      "id": "b",
+      "text": "La Educación Infantil"
+     },
+     {
+      "id": "c",
+      "text": "La Educación Primaria"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leria006zqoas9yu4foi7",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La Formación Profesional (FP)"
+     },
+     {
+      "id": "b",
+      "text": "La Educación Infantil"
+     },
+     {
+      "id": "c",
+      "text": "El padrón municipal"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lesdn0070qoas410bzgfs",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el ayuntamiento del municipio donde se vive"
+     },
+     {
+      "id": "b",
+      "text": "En la Agencia Tributaria"
+     },
+     {
+      "id": "c",
+      "text": "En el centro de salud"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2let980071qoasmjsp0d99",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El registro de las personas que residen en un municipio"
+     },
+     {
+      "id": "b",
+      "text": "Un impuesto sobre las viviendas"
+     },
+     {
+      "id": "c",
+      "text": "Un tipo de contrato de trabajo"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leu4k0072qoasy6qsrsy0",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Documento Nacional de Identidad"
+     },
+     {
+      "id": "b",
+      "text": "Documento Numérico Individual"
+     },
+     {
+      "id": "c",
+      "text": "Declaración Nacional de Impuestos"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2levnt0073qoasgn8ljv81",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A las personas extranjeras que realizan trámites en España"
+     },
+     {
+      "id": "b",
+      "text": "Solo a los menores de edad españoles"
+     },
+     {
+      "id": "c",
+      "text": "A las empresas del sector público"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lewph0074qoasqbpzma6p",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El pasaporte"
+     },
+     {
+      "id": "b",
+      "text": "La tarjeta sanitaria"
+     },
+     {
+      "id": "c",
+      "text": "El certificado de empadronamiento"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lexle0075qoass55vethj",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Servicio Público de Empleo Estatal"
+     },
+     {
+      "id": "b",
+      "text": "Sociedad Española de Pensiones y Empleo"
+     },
+     {
+      "id": "c",
+      "text": "Seguro Especial de Prestaciones Económicas"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2leygo0076qoasmp4slli3",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El paro"
+     },
+     {
+      "id": "b",
+      "text": "La nómina"
+     },
+     {
+      "id": "c",
+      "text": "El IVA"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lezc00077qoasl4fwjmtn",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El documento que detalla el salario y las deducciones del trabajador"
+     },
+     {
+      "id": "b",
+      "text": "El registro de vecinos del municipio"
+     },
+     {
+      "id": "c",
+      "text": "El documento de identidad de los extranjeros"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf07c0078qoasv6ukh6gg",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El contrato de trabajo"
+     },
+     {
+      "id": "b",
+      "text": "La declaración de la renta"
+     },
+     {
+      "id": "c",
+      "text": "El pasaporte"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf12o0079qoasx4z4ltu2",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La jubilación"
+     },
+     {
+      "id": "b",
+      "text": "El empadronamiento"
+     },
+     {
+      "id": "c",
+      "text": "La escolarización"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf1y1007aqoastsb0ehbj",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Los ingresos o rentas de las personas físicas"
+     },
+     {
+      "id": "b",
+      "text": "El precio de los productos en las tiendas"
+     },
+     {
+      "id": "c",
+      "text": "El número de hijos de una familia"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf2td007bqoasngobex24",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Impuesto sobre el Valor Añadido"
+     },
+     {
+      "id": "b",
+      "text": "Impuesto de Vehículos y Autopistas"
+     },
+     {
+      "id": "c",
+      "text": "Índice de Vida Anual"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf3or007cqoasdfsqh2ir",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Hacienda"
+     },
+     {
+      "id": "b",
+      "text": "Correos"
+     },
+     {
+      "id": "c",
+      "text": "El SEPE"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf4k6007dqoast6u3cr5v",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Con el IRPF"
+     },
+     {
+      "id": "b",
+      "text": "Con el padrón municipal"
+     },
+     {
+      "id": "c",
+      "text": "Con la tarjeta sanitaria"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf5fn007eqoasqoj2rkbo",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Para identificarse y hacer trámites por internet con la Administración"
+     },
+     {
+      "id": "b",
+      "text": "Para viajar fuera de la Unión Europea"
+     },
+     {
+      "id": "c",
+      "text": "Para pedir cita en el médico solo por teléfono"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf6ay007fqoasxxkfcyp6",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Correos"
+     },
+     {
+      "id": "b",
+      "text": "Hacienda"
+     },
+     {
+      "id": "c",
+      "text": "La Seguridad Social"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf79e007gqoasnzatap3r",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Una cuenta bancaria"
+     },
+     {
+      "id": "b",
+      "text": "Un pasaporte en vigor"
+     },
+     {
+      "id": "c",
+      "text": "Un certificado de empadronamiento"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf84o007hqoas7yn2okl4",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Hacer trámites con la Administración a través de internet"
+     },
+     {
+      "id": "b",
+      "text": "Recibir asistencia médica urgente en casa"
+     },
+     {
+      "id": "c",
+      "text": "Viajar sin pasaporte fuera de Europa"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lf8zx007iqoasj6eqb55d",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lf9vf007jqoassi4hsr8w",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "false"
+   }
+  },
+  {
+   "id": "cmr2lfaqp007kqoaswop9h5ol",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lfbm6007lqoas979mgv8r",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "false"
+   }
+  },
+  {
+   "id": "cmr2lfchk007mqoasfuhlzg2d",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el contenedor amarillo"
+     },
+     {
+      "id": "b",
+      "text": "En el contenedor azul"
+     },
+     {
+      "id": "c",
+      "text": "En el contenedor verde"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfdd8007nqoasq8bw2fwv",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Amarillo"
+     },
+     {
+      "id": "b",
+      "text": "Azul"
+     },
+     {
+      "id": "c",
+      "text": "Verde"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lfe8m007oqoasxhyy9b8j",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el contenedor amarillo"
+     },
+     {
+      "id": "b",
+      "text": "En el contenedor gris"
+     },
+     {
+      "id": "c",
+      "text": "En el contenedor verde"
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "cmr2lff3v007pqoastkczt33z",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Marrón"
+     },
+     {
+      "id": "b",
+      "text": "Amarillo"
+     },
+     {
+      "id": "c",
+      "text": "Azul"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lffz8007qqoasey1zwwj3",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El 12 de octubre"
+     },
+     {
+      "id": "b",
+      "text": "El 2 de mayo"
+     },
+     {
+      "id": "c",
+      "text": "El 25 de julio"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfguj007rqoasn2omiagh",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Día de la Constitución"
+     },
+     {
+      "id": "b",
+      "text": "El Día del Trabajador"
+     },
+     {
+      "id": "c",
+      "text": "El Día de la Hispanidad"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lfhq2007sqoasnwsknsct",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Día de la Constitución"
+     },
+     {
+      "id": "b",
+      "text": "El Día de Navidad"
+     },
+     {
+      "id": "c",
+      "text": "El Día de Reyes"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfilf007tqoas32ytio0p",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El 6 de enero"
+     },
+     {
+      "id": "b",
+      "text": "El 1 de enero"
+     },
+     {
+      "id": "c",
+      "text": "El 31 de diciembre"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lfjjv007uqoasbsn21tdb",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Se pierden puntos y se puede perder el permiso"
+     },
+     {
+      "id": "b",
+      "text": "Se ganan puntos automáticamente"
+     },
+     {
+      "id": "c",
+      "text": "No pasa nada, los puntos son ilimitados"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfkla007vqoaspti4yb1b",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Dirección General de Trabajo"
+     },
+     {
+      "id": "b",
+      "text": "Dirección General de Tráfico"
+     },
+     {
+      "id": "c",
+      "text": "Departamento General de Transportes"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lflhw007wqoaschqcnq42",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Sí, es obligatorio para todos los ocupantes"
+     },
+     {
+      "id": "b",
+      "text": "Solo para el conductor"
+     },
+     {
+      "id": "c",
+      "text": "No, es voluntario"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfmdk007xqoas676c5g4e",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El casco"
+     },
+     {
+      "id": "b",
+      "text": "Guantes de color"
+     },
+     {
+      "id": "c",
+      "text": "Un chaleco naranja"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfn8u007yqoas5n042yyr",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "100 km/h"
+     },
+     {
+      "id": "b",
+      "text": "120 km/h"
+     },
+     {
+      "id": "c",
+      "text": "140 km/h"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lfo44007zqoast240zli2",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Para comprobar que el vehículo está en buen estado para circular"
+     },
+     {
+      "id": "b",
+      "text": "Para pagar el seguro del coche"
+     },
+     {
+      "id": "c",
+      "text": "Para renovar el carné de conducir"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfozl0080qoaslnfy8v9z",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Trenes que conectan una ciudad con los pueblos y barrios cercanos"
+     },
+     {
+      "id": "b",
+      "text": "Aviones nacionales de bajo coste"
+     },
+     {
+      "id": "c",
+      "text": "Autobuses internacionales"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfpuy0081qoas8ptehx07",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Una tarjeta que permite usar el transporte público durante un periodo, normalmente un mes"
+     },
+     {
+      "id": "b",
+      "text": "Un descuento en las gasolineras"
+     },
+     {
+      "id": "c",
+      "text": "Un impuesto sobre el coche"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfqq80082qoaswvbf3yah",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Entre las 14:00 y las 15:00"
+     },
+     {
+      "id": "b",
+      "text": "A las 11:00 de la mañana"
+     },
+     {
+      "id": "c",
+      "text": "A las 18:00 de la tarde"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfrlj0083qoas7kl6xf74",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A las 17:00"
+     },
+     {
+      "id": "b",
+      "text": "Entre las 21:00 y las 22:00"
+     },
+     {
+      "id": "c",
+      "text": "A las 12:00 del mediodía"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "cmr2lfsgy0084qoas5c1prmyf",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Una cantidad de dinero que se deja como garantía y se devuelve al final si no hay daños"
+     },
+     {
+      "id": "b",
+      "text": "Un impuesto municipal sobre la vivienda"
+     },
+     {
+      "id": "c",
+      "text": "El dinero del seguro del hogar"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lftcd0085qoasonz773im",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El conjunto de propietarios que gestiona los gastos y las zonas comunes del edificio"
+     },
+     {
+      "id": "b",
+      "text": "Una asociación deportiva del barrio"
+     },
+     {
+      "id": "c",
+      "text": "Una empresa de limpieza pública"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfu800086qoasbr8mkc6t",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Para que el cliente presente una queja oficial sobre un producto o servicio"
+     },
+     {
+      "id": "b",
+      "text": "Para pedir un descuento"
+     },
+     {
+      "id": "c",
+      "text": "Para apuntarse a ofertas"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfv6k0087qoas4xyuomy2",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Una oficina del ayuntamiento que informa y ayuda a los consumidores"
+     },
+     {
+      "id": "b",
+      "text": "Una tienda de productos rebajados"
+     },
+     {
+      "id": "c",
+      "text": "Una compañía de seguros privada"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfw1u0088qoasyib32eix",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Un vaso pequeño de cerveza"
+     },
+     {
+      "id": "b",
+      "text": "Un tipo de pan"
+     },
+     {
+      "id": "c",
+      "text": "Una moneda antigua"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfwx80089qoasydn6oihd",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Con dos besos, uno en cada mejilla"
+     },
+     {
+      "id": "b",
+      "text": "Con una reverencia"
+     },
+     {
+      "id": "c",
+      "text": "Chocando los pies"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfxso008aqoas21652a0s",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Es voluntaria; se deja si el cliente quiere y no es obligatoria"
+     },
+     {
+      "id": "b",
+      "text": "Es obligatoria y siempre del 20%"
+     },
+     {
+      "id": "c",
+      "text": "Está prohibida por ley"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfyo1008bqoasn1m4qqpz",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Recoger los excrementos y tirarlos a la basura"
+     },
+     {
+      "id": "b",
+      "text": "Dejarlos en la acera"
+     },
+     {
+      "id": "c",
+      "text": "Avisar a la policía"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lfzjj008cqoas1z8dpzgh",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Para poder repararlo o cambiarlo gratis si tiene un defecto de fábrica durante un tiempo determinado"
+     },
+     {
+      "id": "b",
+      "text": "Para pagar menos impuestos"
+     },
+     {
+      "id": "c",
+      "text": "Para conseguir puntos en la tienda"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lg0f0008dqoasmtdjbxl8",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Madrid y Barcelona"
+     },
+     {
+      "id": "b",
+      "text": "Solo en pueblos pequeños"
+     },
+     {
+      "id": "c",
+      "text": "En ninguna ciudad española"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "cmr2lg1ab008eqoasqso2vm5u",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lg25v008fqoasxwqt3mxy",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lg318008gqoasmtjjqa6w",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "true"
+   }
+  },
+  {
+   "id": "cmr2lg3wk008hqoasehidecgj",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "true",
+      "text": "Verdadero"
+     },
+     {
+      "id": "false",
+      "text": "Falso"
+     }
+    ],
+    "answer": "false"
+   }
+  },
+  {
+   "id": "rr481-ccse-n02",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El 6 de diciembre de 1978."
+     },
+     {
+      "id": "b",
+      "text": "El 20 de noviembre de 1975."
+     },
+     {
+      "id": "c",
+      "text": "El 12 de octubre de 1978."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n05",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Cuatro años."
+     },
+     {
+      "id": "b",
+      "text": "Cinco años."
+     },
+     {
+      "id": "c",
+      "text": "Seis años."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n07",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Las dos cámaras en sesión conjunta."
+     },
+     {
+      "id": "b",
+      "text": "El Senado."
+     },
+     {
+      "id": "c",
+      "text": "El Congreso de los Diputados."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n13",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En la elección de su ayuntamiento."
+     },
+     {
+      "id": "b",
+      "text": "En la elección del Congreso de los Diputados."
+     },
+     {
+      "id": "c",
+      "text": "En un referéndum de ámbito nacional."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n18",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El alcalde o la alcaldesa."
+     },
+     {
+      "id": "b",
+      "text": "El delegado del Gobierno."
+     },
+     {
+      "id": "c",
+      "text": "El presidente de la comunidad autónoma."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n23",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En el ayuntamiento."
+     },
+     {
+      "id": "b",
+      "text": "En la comisaría de policía."
+     },
+     {
+      "id": "c",
+      "text": "En el Registro Civil."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n24",
+   "tarea": 1,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Número de Inscripción Electoral."
+     },
+     {
+      "id": "b",
+      "text": "El Número de Identidad de Extranjero."
+     },
+     {
+      "id": "c",
+      "text": "El Número de Identificación de Empresas."
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n26",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Verdadero"
+     },
+     {
+      "id": "b",
+      "text": "Falso"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n28",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Verdadero"
+     },
+     {
+      "id": "b",
+      "text": "Falso"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n29",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Verdadero"
+     },
+     {
+      "id": "b",
+      "text": "Falso"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n30",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Verdadero"
+     },
+     {
+      "id": "b",
+      "text": "Falso"
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n31",
+   "tarea": 2,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Verdadero"
+     },
+     {
+      "id": "b",
+      "text": "Falso"
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n34",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Los Picos de Europa."
+     },
+     {
+      "id": "b",
+      "text": "Sierra Nevada."
+     },
+     {
+      "id": "c",
+      "text": "Los Pirineos."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n35",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Dos islas del mar Mediterráneo."
+     },
+     {
+      "id": "b",
+      "text": "Dos provincias de Andalucía."
+     },
+     {
+      "id": "c",
+      "text": "Dos ciudades autónomas situadas en el norte de África."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n36",
+   "tarea": 3,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "El Tajo."
+     },
+     {
+      "id": "b",
+      "text": "El Ebro."
+     },
+     {
+      "id": "c",
+      "text": "El Guadalquivir."
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n41",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Colón llegó a América."
+     },
+     {
+      "id": "b",
+      "text": "España entró en la Unión Europea."
+     },
+     {
+      "id": "c",
+      "text": "Se aprobó la Constitución."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n42",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En 1975."
+     },
+     {
+      "id": "b",
+      "text": "En 1977."
+     },
+     {
+      "id": "c",
+      "text": "En 1982."
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n43",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "A la Generación del 27."
+     },
+     {
+      "id": "b",
+      "text": "A la Generación del 98."
+     },
+     {
+      "id": "c",
+      "text": "Al Siglo de Oro."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n46",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En marzo."
+     },
+     {
+      "id": "b",
+      "text": "En diciembre."
+     },
+     {
+      "id": "c",
+      "text": "En julio."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n47",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Comer doce uvas."
+     },
+     {
+      "id": "b",
+      "text": "Regalar flores."
+     },
+     {
+      "id": "c",
+      "text": "Encender hogueras."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n50",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Entre los 3 y los 18 años."
+     },
+     {
+      "id": "b",
+      "text": "Entre los 4 y los 14 años."
+     },
+     {
+      "id": "c",
+      "text": "Entre los 6 y los 16 años."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n52",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "un informe de aptitud psicofísica."
+     },
+     {
+      "id": "b",
+      "text": "un certificado de empadronamiento de cinco años."
+     },
+     {
+      "id": "c",
+      "text": "el título de bachillerato."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n53",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "En Salamanca."
+     },
+     {
+      "id": "b",
+      "text": "En Santiago de Compostela."
+     },
+     {
+      "id": "c",
+      "text": "En Santander."
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n54",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "De Galicia."
+     },
+     {
+      "id": "b",
+      "text": "De la Comunidad Valenciana."
+     },
+     {
+      "id": "c",
+      "text": "Del País Vasco."
+     }
+    ],
+    "answer": "b"
+   }
+  },
+  {
+   "id": "rr481-ccse-n55",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Un dulce típico de Navidad."
+     },
+     {
+      "id": "b",
+      "text": "Un guiso caliente de garbanzos."
+     },
+     {
+      "id": "c",
+      "text": "Una sopa fría de tomate y otras hortalizas."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n57",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "16 años."
+     },
+     {
+      "id": "b",
+      "text": "14 años."
+     },
+     {
+      "id": "c",
+      "text": "18 años."
+     }
+    ],
+    "answer": "a"
+   }
+  },
+  {
+   "id": "rr481-ccse-n58",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "15 días naturales."
+     },
+     {
+      "id": "b",
+      "text": "45 días naturales."
+     },
+     {
+      "id": "c",
+      "text": "30 días naturales."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n59",
+   "tarea": 4,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "La torrija."
+     },
+     {
+      "id": "b",
+      "text": "La horchata."
+     },
+     {
+      "id": "c",
+      "text": "El turrón."
+     }
+    ],
+    "answer": "c"
+   }
+  },
+  {
+   "id": "rr481-ccse-n60",
+   "tarea": 5,
+   "q": {
+    "id": "q1",
+    "options": [
+     {
+      "id": "a",
+      "text": "Educación Secundaria Obligatoria."
+     },
+     {
+      "id": "b",
+      "text": "Escuela Superior Oficial."
+     },
+     {
+      "id": "c",
+      "text": "Examen de Selectividad Oficial."
+     }
+    ],
+    "answer": "a"
+   }
+  }
+ ]
+}
