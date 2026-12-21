@@ -1,6 +1,6 @@
 {
- "takenOn": "2026-12-20",
- "note": "read-only export of the live CCSE questions (active rows), for the read-aloud clips; no answer keys",
+ "takenOn": "2026-12-21",
+ "note": "read-only export of the live CCSE questions (active rows), options in the SERVED order (RR-495b degame), for the read-aloud clips; no answer keys",
  "questions": [
   {
    "where": "cmr2l8f6k0000qoas5jnjcn7m",
@@ -8,11 +8,11 @@
    "options": [
     {
      "id": "a",
-     "text": "La monarquía parlamentaria"
+     "text": "La república federal"
     },
     {
      "id": "b",
-     "text": "La república federal"
+     "text": "La monarquía parlamentaria"
     },
     {
      "id": "c",
@@ -26,15 +26,15 @@
    "options": [
     {
      "id": "a",
-     "text": "quien gane las elecciones generales"
-    },
-    {
-     "id": "b",
      "text": "el Rey"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "la presidencia del Congreso"
+    },
+    {
+     "id": "c",
+     "text": "quien gane las elecciones generales"
     }
    ]
   },
@@ -62,15 +62,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Redactarlas y votarlas"
+     "text": "Anularlas cuando no le gustan"
     },
     {
      "id": "b",
-     "text": "Sancionarlas y promulgarlas"
+     "text": "Redactarlas y votarlas"
     },
     {
      "id": "c",
-     "text": "Anularlas cuando no le gustan"
+     "text": "Sancionarlas y promulgarlas"
     }
    ]
   },
@@ -84,11 +84,11 @@
     },
     {
      "id": "b",
-     "text": "Por sucesión hereditaria en los sucesores de Juan Carlos I de Borbón"
+     "text": "Por decisión del presidente del Gobierno"
     },
     {
      "id": "c",
-     "text": "Por decisión del presidente del Gobierno"
+     "text": "Por sucesión hereditaria en los sucesores de Juan Carlos I de Borbón"
     }
    ]
   },
@@ -102,11 +102,11 @@
     },
     {
      "id": "b",
-     "text": "Duque de Madrid"
+     "text": "Regente del Reino"
     },
     {
      "id": "c",
-     "text": "Regente del Reino"
+     "text": "Duque de Madrid"
     }
    ]
   },
@@ -116,15 +116,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La infanta Sofía"
-    },
-    {
-     "id": "b",
      "text": "La princesa Leonor"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La reina Letizia"
+    },
+    {
+     "id": "c",
+     "text": "La infanta Sofía"
     }
    ]
   },
@@ -134,7 +134,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Ejerce el mando supremo de las Fuerzas Armadas"
+     "text": "Dirige personalmente cada operación militar"
     },
     {
      "id": "b",
@@ -142,7 +142,7 @@
     },
     {
      "id": "c",
-     "text": "Dirige personalmente cada operación militar"
+     "text": "Ejerce el mando supremo de las Fuerzas Armadas"
     }
    ]
   },
@@ -152,11 +152,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Acredita a los embajadores y otros representantes diplomáticos"
+     "text": "Aprueba los presupuestos de la Unión Europea"
     },
     {
      "id": "b",
-     "text": "Aprueba los presupuestos de la Unión Europea"
+     "text": "Acredita a los embajadores y otros representantes diplomáticos"
     },
     {
      "id": "c",
@@ -174,11 +174,11 @@
     },
     {
      "id": "b",
-     "text": "Aprobar todas sus leyes en su lugar"
+     "text": "Presidir sus sesiones cada semana"
     },
     {
      "id": "c",
-     "text": "Presidir sus sesiones cada semana"
+     "text": "Aprobar todas sus leyes en su lugar"
     }
    ]
   },
@@ -188,15 +188,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Proponer al candidato y nombrarlo tras la investidura"
-    },
-    {
-     "id": "b",
      "text": "Elegirlo libremente sin intervención del Congreso"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "No interviene de ninguna manera"
+    },
+    {
+     "id": "c",
+     "text": "Proponer al candidato y nombrarlo tras la investidura"
     }
    ]
   },
@@ -224,11 +224,11 @@
     },
     {
      "id": "b",
-     "text": "El poder judicial"
+     "text": "El poder ejecutivo"
     },
     {
      "id": "c",
-     "text": "El poder ejecutivo"
+     "text": "El poder judicial"
     }
    ]
   },
@@ -238,15 +238,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El presidente, los vicepresidentes, los ministros y los demás miembros que establezca la ley"
+     "text": "Por los diputados y senadores de las Cortes"
     },
     {
      "id": "b",
-     "text": "Únicamente por el Rey y el presidente"
+     "text": "El presidente, los vicepresidentes, los ministros y los demás miembros que establezca la ley"
     },
     {
      "id": "c",
-     "text": "Por los diputados y senadores de las Cortes"
+     "text": "Únicamente por el Rey y el presidente"
     }
    ]
   },
@@ -260,11 +260,11 @@
     },
     {
      "id": "b",
-     "text": "Mariano Rajoy"
+     "text": "Felipe González"
     },
     {
      "id": "c",
-     "text": "Felipe González"
+     "text": "Mariano Rajoy"
     }
    ]
   },
@@ -274,11 +274,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Palacio de la Zarzuela"
+     "text": "El Palacio de la Moncloa"
     },
     {
      "id": "b",
-     "text": "El Palacio de la Moncloa"
+     "text": "El Palacio de la Zarzuela"
     },
     {
      "id": "c",
@@ -310,7 +310,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Rey, a propuesta del presidente del Gobierno"
+     "text": "El presidente del Senado"
     },
     {
      "id": "b",
@@ -318,7 +318,7 @@
     },
     {
      "id": "c",
-     "text": "El presidente del Senado"
+     "text": "El Rey, a propuesta del presidente del Gobierno"
     }
    ]
   },
@@ -332,11 +332,11 @@
     },
     {
      "id": "b",
-     "text": "El Consejo de Ministros"
+     "text": "La Diputación Permanente"
     },
     {
      "id": "c",
-     "text": "La Diputación Permanente"
+     "text": "El Consejo de Ministros"
     }
    ]
   },
@@ -346,7 +346,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Los martes"
+     "text": "Los sábados"
     },
     {
      "id": "b",
@@ -354,7 +354,7 @@
     },
     {
      "id": "c",
-     "text": "Los sábados"
+     "text": "Los martes"
     }
    ]
   },
@@ -368,11 +368,11 @@
     },
     {
      "id": "b",
-     "text": "El presidente del Gobierno"
+     "text": "El presidente del Tribunal Supremo"
     },
     {
      "id": "c",
-     "text": "El presidente del Tribunal Supremo"
+     "text": "El presidente del Gobierno"
     }
    ]
   },
@@ -382,15 +382,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El vicepresidente o vicepresidenta del Gobierno"
-    },
-    {
-     "id": "b",
      "text": "El presidente del Senado"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Defensor del Pueblo"
+    },
+    {
+     "id": "c",
+     "text": "El vicepresidente o vicepresidenta del Gobierno"
     }
    ]
   },
@@ -400,15 +400,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La moción de censura"
-    },
-    {
-     "id": "b",
      "text": "El referéndum consultivo"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La iniciativa legislativa popular"
+    },
+    {
+     "id": "c",
+     "text": "La moción de censura"
     }
    ]
   },
@@ -422,11 +422,11 @@
     },
     {
      "id": "b",
-     "text": "La disolución inmediata del Senado"
+     "text": "La convocatoria de un referéndum"
     },
     {
      "id": "c",
-     "text": "La convocatoria de un referéndum"
+     "text": "La disolución inmediata del Senado"
     }
    ]
   },
@@ -440,11 +440,11 @@
     },
     {
      "id": "b",
-     "text": "Cualquier diputado de la oposición"
+     "text": "El presidente del Tribunal Constitucional"
     },
     {
      "id": "c",
-     "text": "El presidente del Tribunal Constitucional"
+     "text": "Cualquier diputado de la oposición"
     }
    ]
   },
@@ -468,11 +468,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Al Gobierno"
+     "text": "Al Rey"
     },
     {
      "id": "b",
-     "text": "Al Rey"
+     "text": "Al Gobierno"
     },
     {
      "id": "c",
@@ -532,11 +532,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Congreso de los Diputados y el Senado"
+     "text": "El Congreso y el Gobierno"
     },
     {
      "id": "b",
-     "text": "El Congreso y el Gobierno"
+     "text": "El Congreso de los Diputados y el Senado"
     },
     {
      "id": "c",
@@ -550,11 +550,11 @@
    "options": [
     {
      "id": "a",
-     "text": "350"
+     "text": "250"
     },
     {
      "id": "b",
-     "text": "250"
+     "text": "350"
     },
     {
      "id": "c",
@@ -590,11 +590,11 @@
     },
     {
      "id": "b",
-     "text": "El Consejo de Ministros"
+     "text": "El Tribunal Constitucional"
     },
     {
      "id": "c",
-     "text": "El Tribunal Constitucional"
+     "text": "El Consejo de Ministros"
     }
    ]
   },
@@ -622,15 +622,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Cada cuatro años"
-    },
-    {
-     "id": "b",
      "text": "Cada dos años"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Cada seis años"
+    },
+    {
+     "id": "c",
+     "text": "Cada cuatro años"
     }
    ]
   },
@@ -640,7 +640,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Proyecto de ley"
+     "text": "Decreto del Rey"
     },
     {
      "id": "b",
@@ -648,7 +648,7 @@
     },
     {
      "id": "c",
-     "text": "Decreto del Rey"
+     "text": "Proyecto de ley"
     }
    ]
   },
@@ -658,11 +658,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Proposición de ley"
+     "text": "Proyecto de ley"
     },
     {
      "id": "b",
-     "text": "Proyecto de ley"
+     "text": "Proposición de ley"
     },
     {
      "id": "c",
@@ -676,15 +676,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Gobierno"
+     "text": "El Rey"
     },
     {
      "id": "b",
-     "text": "El Tribunal Supremo"
+     "text": "El Gobierno"
     },
     {
      "id": "c",
-     "text": "El Rey"
+     "text": "El Tribunal Supremo"
     }
    ]
   },
@@ -694,7 +694,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Las Cortes Generales"
+     "text": "La Audiencia Nacional"
     },
     {
      "id": "b",
@@ -702,7 +702,7 @@
     },
     {
      "id": "c",
-     "text": "La Audiencia Nacional"
+     "text": "Las Cortes Generales"
     }
    ]
   },
@@ -730,15 +730,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En el Congreso de los Diputados"
-    },
-    {
-     "id": "b",
      "text": "En el Tribunal Constitucional"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En el Consejo de Estado"
+    },
+    {
+     "id": "c",
+     "text": "En el Congreso de los Diputados"
     }
    ]
   },
@@ -752,11 +752,11 @@
     },
     {
      "id": "b",
-     "text": "En el registro civil"
+     "text": "En la Gaceta del Congreso"
     },
     {
      "id": "c",
-     "text": "En la Gaceta del Congreso"
+     "text": "En el registro civil"
     }
    ]
   },
@@ -766,15 +766,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Rey"
-    },
-    {
-     "id": "b",
      "text": "El Fiscal General del Estado"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El presidente del Congreso"
+    },
+    {
+     "id": "c",
+     "text": "El Rey"
     }
    ]
   },
@@ -802,15 +802,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Independientes y sometidos únicamente a la ley"
+     "text": "Elegidos por los ciudadanos en las urnas"
     },
     {
      "id": "b",
-     "text": "Dependientes del Gobierno"
+     "text": "Independientes y sometidos únicamente a la ley"
     },
     {
      "id": "c",
-     "text": "Elegidos por los ciudadanos en las urnas"
+     "text": "Dependientes del Gobierno"
     }
    ]
   },
@@ -820,15 +820,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Tribunal Supremo"
-    },
-    {
-     "id": "b",
      "text": "El Congreso de los Diputados"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Consejo de Estado"
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal Supremo"
     }
    ]
   },
@@ -838,15 +838,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Interpretar y garantizar la Constitución"
-    },
-    {
-     "id": "b",
      "text": "Aprobar los Presupuestos del Estado"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Nombrar al presidente del Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "Interpretar y garantizar la Constitución"
     }
    ]
   },
@@ -856,15 +856,15 @@
    "options": [
     {
      "id": "a",
-     "text": "12"
+     "text": "9"
     },
     {
      "id": "b",
-     "text": "20"
+     "text": "12"
     },
     {
      "id": "c",
-     "text": "9"
+     "text": "20"
     }
    ]
   },
@@ -914,11 +914,11 @@
     },
     {
      "id": "b",
-     "text": "El Consejo de Estado"
+     "text": "La Junta Electoral"
     },
     {
      "id": "c",
-     "text": "La Junta Electoral"
+     "text": "El Consejo de Estado"
     }
    ]
   },
@@ -932,11 +932,11 @@
     },
     {
      "id": "b",
-     "text": "Aprobar las leyes del Estado"
+     "text": "Dirigir la política exterior"
     },
     {
      "id": "c",
-     "text": "Dirigir la política exterior"
+     "text": "Aprobar las leyes del Estado"
     }
    ]
   },
@@ -946,15 +946,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Fiscal General del Estado"
-    },
-    {
-     "id": "b",
      "text": "El presidente del Tribunal Supremo"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El presidente del Congreso"
+    },
+    {
+     "id": "c",
+     "text": "El Fiscal General del Estado"
     }
    ]
   },
@@ -964,15 +964,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Las Comunidades Autónomas"
+     "text": "El Banco de España"
     },
     {
      "id": "b",
-     "text": "El Tribunal Supremo"
+     "text": "Las Comunidades Autónomas"
     },
     {
      "id": "c",
-     "text": "El Banco de España"
+     "text": "El Tribunal Supremo"
     }
    ]
   },
@@ -986,11 +986,11 @@
     },
     {
      "id": "b",
-     "text": "El Fiscal General del Estado"
+     "text": "El presidente del Tribunal Constitucional"
     },
     {
      "id": "c",
-     "text": "El presidente del Tribunal Constitucional"
+     "text": "El Fiscal General del Estado"
     }
    ]
   },
@@ -1013,12 +1013,12 @@
    "stem": "El Tribunal Supremo es el órgano judicial superior en todos los órdenes, salvo en materia de garantías constitucionales.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -1074,15 +1074,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Mediante un referéndum"
+     "text": "Por decisión del Rey"
     },
     {
      "id": "b",
-     "text": "Por decreto del Gobierno"
+     "text": "Mediante un referéndum"
     },
     {
      "id": "c",
-     "text": "Por decisión del Rey"
+     "text": "Por decreto del Gobierno"
     }
    ]
   },
@@ -1092,7 +1092,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El 12 de octubre"
+     "text": "El 1 de mayo"
     },
     {
      "id": "b",
@@ -1100,7 +1100,7 @@
     },
     {
      "id": "c",
-     "text": "El 1 de mayo"
+     "text": "El 12 de octubre"
     }
    ]
   },
@@ -1110,15 +1110,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La monarquía parlamentaria"
-    },
-    {
-     "id": "b",
      "text": "La república federal"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La monarquía absoluta"
+    },
+    {
+     "id": "c",
+     "text": "La monarquía parlamentaria"
     }
    ]
   },
@@ -1128,15 +1128,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En el pueblo español"
-    },
-    {
-     "id": "b",
      "text": "En el Rey"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En el Tribunal Constitucional"
+    },
+    {
+     "id": "c",
+     "text": "En el pueblo español"
     }
    ]
   },
@@ -1150,11 +1150,11 @@
     },
     {
      "id": "b",
-     "text": "confesional y autoritario"
+     "text": "unitario y centralista"
     },
     {
      "id": "c",
-     "text": "unitario y centralista"
+     "text": "confesional y autoritario"
     }
    ]
   },
@@ -1164,15 +1164,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Roja, amarilla y roja"
-    },
-    {
-     "id": "b",
      "text": "Roja, blanca y roja"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Amarilla, roja y verde"
+    },
+    {
+     "id": "c",
+     "text": "Roja, amarilla y roja"
     }
    ]
   },
@@ -1182,15 +1182,15 @@
    "options": [
     {
      "id": "a",
-     "text": "De la misma anchura que cada franja roja"
-    },
-    {
-     "id": "b",
      "text": "Del doble de anchura que cada franja roja"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "De la mitad de anchura que cada franja roja"
+    },
+    {
+     "id": "c",
+     "text": "De la misma anchura que cada franja roja"
     }
    ]
   },
@@ -1200,11 +1200,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Barcelona"
+     "text": "Madrid"
     },
     {
      "id": "b",
-     "text": "Madrid"
+     "text": "Barcelona"
     },
     {
      "id": "c",
@@ -1218,11 +1218,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El castellano"
+     "text": "El catalán"
     },
     {
      "id": "b",
-     "text": "El catalán"
+     "text": "El castellano"
     },
     {
      "id": "c",
@@ -1254,15 +1254,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El poder legislativo"
-    },
-    {
-     "id": "b",
      "text": "El poder judicial"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El poder ejecutivo"
+    },
+    {
+     "id": "c",
+     "text": "El poder legislativo"
     }
    ]
   },
@@ -1272,15 +1272,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Los derechos y deberes fundamentales"
+     "text": "La reforma de la Constitución"
     },
     {
      "id": "b",
-     "text": "La organización territorial"
+     "text": "Los derechos y deberes fundamentales"
     },
     {
      "id": "c",
-     "text": "La reforma de la Constitución"
+     "text": "La organización territorial"
     }
    ]
   },
@@ -1308,15 +1308,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Universal, libre, igual, directo y secreto"
-    },
-    {
-     "id": "b",
      "text": "Restringido a los propietarios"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Obligatorio y público"
+    },
+    {
+     "id": "c",
+     "text": "Universal, libre, igual, directo y secreto"
     }
    ]
   },
@@ -1326,15 +1326,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Congreso de los Diputados y el Senado"
-    },
-    {
-     "id": "b",
      "text": "El Gobierno y el Tribunal Supremo"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Las Cortes y el Consejo de Ministros"
+    },
+    {
+     "id": "c",
+     "text": "El Congreso de los Diputados y el Senado"
     }
    ]
   },
@@ -1344,15 +1344,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A los concejales del Ayuntamiento"
+     "text": "A los eurodiputados"
     },
     {
      "id": "b",
-     "text": "A los diputados del Congreso"
+     "text": "A los concejales del Ayuntamiento"
     },
     {
      "id": "c",
-     "text": "A los eurodiputados"
+     "text": "A los diputados del Congreso"
     }
    ]
   },
@@ -1362,11 +1362,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Los miembros del parlamento de una comunidad autónoma"
+     "text": "El presidente del Gobierno de España"
     },
     {
      "id": "b",
-     "text": "El presidente del Gobierno de España"
+     "text": "Los miembros del parlamento de una comunidad autónoma"
     },
     {
      "id": "c",
@@ -1380,15 +1380,15 @@
    "options": [
     {
      "id": "a",
-     "text": "a miembros del Parlamento Europeo"
+     "text": "a los senadores"
     },
     {
      "id": "b",
-     "text": "a los alcaldes"
+     "text": "a miembros del Parlamento Europeo"
     },
     {
      "id": "c",
-     "text": "a los senadores"
+     "text": "a los alcaldes"
     }
    ]
   },
@@ -1398,7 +1398,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El pluralismo político"
+     "text": "La religión oficial"
     },
     {
      "id": "b",
@@ -1406,7 +1406,7 @@
     },
     {
      "id": "c",
-     "text": "La religión oficial"
+     "text": "El pluralismo político"
     }
    ]
   },
@@ -1416,15 +1416,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Los intereses económicos y sociales de los trabajadores"
+     "text": "Los intereses del poder judicial"
     },
     {
      "id": "b",
-     "text": "Los intereses de las empresas extranjeras"
+     "text": "Los intereses económicos y sociales de los trabajadores"
     },
     {
      "id": "c",
-     "text": "Los intereses del poder judicial"
+     "text": "Los intereses de las empresas extranjeras"
     }
    ]
   },
@@ -1434,7 +1434,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El registro de las personas con derecho a voto"
+     "text": "El recuento de votos de una elección"
     },
     {
      "id": "b",
@@ -1442,7 +1442,7 @@
     },
     {
      "id": "c",
-     "text": "El recuento de votos de una elección"
+     "text": "El registro de las personas con derecho a voto"
     }
    ]
   },
@@ -1470,7 +1470,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Que nadie puede saber a quién vota cada persona"
+     "text": "Que solo votan los cargos públicos"
     },
     {
      "id": "b",
@@ -1478,7 +1478,7 @@
     },
     {
      "id": "c",
-     "text": "Que solo votan los cargos públicos"
+     "text": "Que nadie puede saber a quién vota cada persona"
     }
    ]
   },
@@ -1492,11 +1492,11 @@
     },
     {
      "id": "b",
-     "text": "El derecho a la propiedad privada"
+     "text": "El derecho a la educación"
     },
     {
      "id": "c",
-     "text": "El derecho a la educación"
+     "text": "El derecho a la propiedad privada"
     }
    ]
   },
@@ -1506,15 +1506,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Una consulta al pueblo para que decida sobre un asunto"
+     "text": "Un juicio del Tribunal Supremo"
     },
     {
      "id": "b",
-     "text": "Una reunión del Consejo de Ministros"
+     "text": "Una consulta al pueblo para que decida sobre un asunto"
     },
     {
      "id": "c",
-     "text": "Un juicio del Tribunal Supremo"
+     "text": "Una reunión del Consejo de Ministros"
     }
    ]
   },
@@ -1523,12 +1523,12 @@
    "stem": "La forma política del Estado español es la república.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -1580,15 +1580,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La igualdad ante la ley, sin discriminación por nacimiento, raza, sexo, religión u opinión"
-    },
-    {
-     "id": "b",
      "text": "El derecho a no pagar impuestos"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El derecho a votar a partir de los 16 años"
+    },
+    {
+     "id": "c",
+     "text": "La igualdad ante la ley, sin discriminación por nacimiento, raza, sexo, religión u opinión"
     }
    ]
   },
@@ -1598,15 +1598,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La tortura y las penas o tratos inhumanos o degradantes"
+     "text": "La libertad de circulación"
     },
     {
      "id": "b",
-     "text": "El derecho de huelga"
+     "text": "La tortura y las penas o tratos inhumanos o degradantes"
     },
     {
      "id": "c",
-     "text": "La libertad de circulación"
+     "text": "El derecho de huelga"
     }
    ]
   },
@@ -1616,15 +1616,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Está abolida en todos los casos, también en tiempo de guerra"
+     "text": "La deciden los tribunales de cada comunidad autónoma"
     },
     {
      "id": "b",
-     "text": "Se aplica a los delitos más graves"
+     "text": "Está abolida en todos los casos, también en tiempo de guerra"
     },
     {
      "id": "c",
-     "text": "La deciden los tribunales de cada comunidad autónoma"
+     "text": "Se aplica a los delitos más graves"
     }
    ]
   },
@@ -1634,11 +1634,11 @@
    "options": [
     {
      "id": "a",
-     "text": "La libertad ideológica, religiosa y de culto de los individuos y las comunidades"
+     "text": "Que todos los españoles deben tener la misma religión"
     },
     {
      "id": "b",
-     "text": "Que todos los españoles deben tener la misma religión"
+     "text": "La libertad ideológica, religiosa y de culto de los individuos y las comunidades"
     },
     {
      "id": "c",
@@ -1670,15 +1670,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El derecho a expresar y difundir libremente pensamientos, ideas y opiniones"
+     "text": "El derecho a la nacionalidad automática"
     },
     {
      "id": "b",
-     "text": "El derecho a la vivienda gratuita"
+     "text": "El derecho a expresar y difundir libremente pensamientos, ideas y opiniones"
     },
     {
      "id": "c",
-     "text": "El derecho a la nacionalidad automática"
+     "text": "El derecho a la vivienda gratuita"
     }
    ]
   },
@@ -1688,7 +1688,7 @@
    "options": [
     {
      "id": "a",
-     "text": "La censura previa"
+     "text": "El secreto profesional de los periodistas"
     },
     {
      "id": "b",
@@ -1696,7 +1696,7 @@
     },
     {
      "id": "c",
-     "text": "El secreto profesional de los periodistas"
+     "text": "La censura previa"
     }
    ]
   },
@@ -1720,7 +1720,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Comunicación previa a la autoridad"
+     "text": "Un mínimo de mil participantes"
     },
     {
      "id": "b",
@@ -1728,7 +1728,7 @@
     },
     {
      "id": "c",
-     "text": "Un mínimo de mil participantes"
+     "text": "Comunicación previa a la autoridad"
     }
    ]
   },
@@ -1738,11 +1738,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Las que persigan fines o utilicen medios tipificados como delito"
+     "text": "Las asociaciones culturales"
     },
     {
      "id": "b",
-     "text": "Las asociaciones culturales"
+     "text": "Las que persigan fines o utilicen medios tipificados como delito"
     },
     {
      "id": "c",
@@ -1760,11 +1760,11 @@
     },
     {
      "id": "b",
-     "text": "Voluntaria y de pago"
+     "text": "Solo para mayores de edad"
     },
     {
      "id": "c",
-     "text": "Solo para mayores de edad"
+     "text": "Voluntaria y de pago"
     }
    ]
   },
@@ -1774,11 +1774,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Un deber"
+     "text": "Un privilegio de los mayores de 50 años"
     },
     {
      "id": "b",
-     "text": "Un privilegio de los mayores de 50 años"
+     "text": "Un deber"
     },
     {
      "id": "c",
@@ -1792,11 +1792,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El derecho a la propiedad privada y a la herencia"
+     "text": "El derecho a la asistencia sanitaria gratuita"
     },
     {
      "id": "b",
-     "text": "El derecho a la asistencia sanitaria gratuita"
+     "text": "El derecho a la propiedad privada y a la herencia"
     },
     {
      "id": "c",
@@ -1810,15 +1810,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La tutela judicial efectiva de los jueces y tribunales"
+     "text": "No acudir nunca a los tribunales"
     },
     {
      "id": "b",
-     "text": "Elegir a su propio juez"
+     "text": "La tutela judicial efectiva de los jueces y tribunales"
     },
     {
      "id": "c",
-     "text": "No acudir nunca a los tribunales"
+     "text": "Elegir a su propio juez"
     }
    ]
   },
@@ -1828,11 +1828,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Inocente (presunción de inocencia)"
+     "text": "Culpable hasta el juicio"
     },
     {
      "id": "b",
-     "text": "Culpable hasta el juicio"
+     "text": "Inocente (presunción de inocencia)"
     },
     {
      "id": "c",
@@ -1846,7 +1846,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Para poner a disposición judicial de forma inmediata a toda persona detenida ilegalmente"
+     "text": "Para solicitar la nacionalidad española"
     },
     {
      "id": "b",
@@ -1854,7 +1854,7 @@
     },
     {
      "id": "c",
-     "text": "Para solicitar la nacionalidad española"
+     "text": "Para poner a disposición judicial de forma inmediata a toda persona detenida ilegalmente"
     }
    ]
   },
@@ -1864,7 +1864,7 @@
    "options": [
     {
      "id": "a",
-     "text": "72 horas"
+     "text": "10 días"
     },
     {
      "id": "b",
@@ -1872,7 +1872,7 @@
     },
     {
      "id": "c",
-     "text": "10 días"
+     "text": "72 horas"
     }
    ]
   },
@@ -1882,15 +1882,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Con resolución judicial o en caso de flagrante delito"
-    },
-    {
-     "id": "b",
      "text": "Siempre que lo decida un vecino"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Nunca, en ninguna circunstancia"
+    },
+    {
+     "id": "c",
+     "text": "Con resolución judicial o en caso de flagrante delito"
     }
    ]
   },
@@ -1900,15 +1900,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El secreto de las comunicaciones, en especial las postales, telegráficas y telefónicas"
-    },
-    {
-     "id": "b",
      "text": "El derecho a no trabajar"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La gratuidad del transporte público"
+    },
+    {
+     "id": "c",
+     "text": "El secreto de las comunicaciones, en especial las postales, telegráficas y telefónicas"
     }
    ]
   },
@@ -1918,15 +1918,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El derecho al honor, a la intimidad personal y familiar y a la propia imagen"
+     "text": "El derecho al voto de los extranjeros"
     },
     {
      "id": "b",
-     "text": "El derecho a la educación universitaria gratuita"
+     "text": "El derecho al honor, a la intimidad personal y familiar y a la propia imagen"
     },
     {
      "id": "c",
-     "text": "El derecho al voto de los extranjeros"
+     "text": "El derecho a la educación universitaria gratuita"
     }
    ]
   },
@@ -1935,12 +1935,12 @@
    "stem": "La Constitución española prevé que la ley limite el uso de la informática para garantizar el honor y la intimidad de los ciudadanos, lo que fundamenta la protección de datos personales.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -1968,15 +1968,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Defender a España"
-    },
-    {
-     "id": "b",
      "text": "Aprender un segundo idioma extranjero"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Comprar una vivienda"
+    },
+    {
+     "id": "c",
+     "text": "Defender a España"
     }
    ]
   },
@@ -2003,12 +2003,12 @@
    "stem": "En España la enseñanza básica es obligatoria y comprende, con carácter general, de los 6 a los 16 años.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -2018,7 +2018,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Defender los derechos fundamentales de los ciudadanos, supervisando la actividad de la Administración"
+     "text": "Nombrar al presidente del Gobierno"
     },
     {
      "id": "b",
@@ -2026,7 +2026,7 @@
     },
     {
      "id": "c",
-     "text": "Nombrar al presidente del Gobierno"
+     "text": "Defender los derechos fundamentales de los ciudadanos, supervisando la actividad de la Administración"
     }
    ]
   },
@@ -2058,11 +2058,11 @@
     },
     {
      "id": "b",
-     "text": "Que solo los hombres pueden votar"
+     "text": "Que las mujeres no pueden ser funcionarias"
     },
     {
      "id": "c",
-     "text": "Que las mujeres no pueden ser funcionarias"
+     "text": "Que solo los hombres pueden votar"
     }
    ]
   },
@@ -2072,11 +2072,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Por su religión, raza, sexo, opinión o cualquier condición o circunstancia personal o social"
+     "text": "Únicamente por su nacionalidad extranjera"
     },
     {
      "id": "b",
-     "text": "Únicamente por su nacionalidad extranjera"
+     "text": "Por su religión, raza, sexo, opinión o cualquier condición o circunstancia personal o social"
     },
     {
      "id": "c",
@@ -2130,11 +2130,11 @@
     },
     {
      "id": "b",
-     "text": "Sevilla"
+     "text": "Granada"
     },
     {
      "id": "c",
-     "text": "Granada"
+     "text": "Sevilla"
     }
    ]
   },
@@ -2144,7 +2144,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Alcalá de Henares"
+     "text": "Madrid"
     },
     {
      "id": "b",
@@ -2152,7 +2152,7 @@
     },
     {
      "id": "c",
-     "text": "Madrid"
+     "text": "Alcalá de Henares"
     }
    ]
   },
@@ -2162,15 +2162,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Barcelona"
-    },
-    {
-     "id": "b",
      "text": "Tarragona"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Girona"
+    },
+    {
+     "id": "c",
+     "text": "Barcelona"
     }
    ]
   },
@@ -2184,11 +2184,11 @@
     },
     {
      "id": "b",
-     "text": "Vigo"
+     "text": "Santiago de Compostela"
     },
     {
      "id": "c",
-     "text": "Santiago de Compostela"
+     "text": "Vigo"
     }
    ]
   },
@@ -2198,11 +2198,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Bilbao"
+     "text": "Vitoria-Gasteiz"
     },
     {
      "id": "b",
-     "text": "Vitoria-Gasteiz"
+     "text": "Bilbao"
     },
     {
      "id": "c",
@@ -2216,11 +2216,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Elche"
+     "text": "Murcia"
     },
     {
      "id": "b",
-     "text": "Murcia"
+     "text": "Elche"
     },
     {
      "id": "c",
@@ -2292,11 +2292,11 @@
     },
     {
      "id": "b",
-     "text": "Toledo"
+     "text": "Ciudad Real"
     },
     {
      "id": "c",
-     "text": "Ciudad Real"
+     "text": "Toledo"
     }
    ]
   },
@@ -2306,15 +2306,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
-    },
-    {
-     "id": "b",
      "text": "Arrecife y Puerto del Rosario"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La Laguna y Telde"
+    },
+    {
+     "id": "c",
+     "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
     }
    ]
   },
@@ -2324,15 +2324,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Plasencia"
+     "text": "Trujillo"
     },
     {
      "id": "b",
-     "text": "Mérida"
+     "text": "Plasencia"
     },
     {
      "id": "c",
-     "text": "Trujillo"
+     "text": "Mérida"
     }
    ]
   },
@@ -2342,15 +2342,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Tudela"
-    },
-    {
-     "id": "b",
      "text": "Pamplona"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Estella"
+    },
+    {
+     "id": "c",
+     "text": "Tudela"
     }
    ]
   },
@@ -2378,15 +2378,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El alcalde"
-    },
-    {
-     "id": "b",
      "text": "El presidente autonómico"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El delegado del Gobierno"
+    },
+    {
+     "id": "c",
+     "text": "El alcalde"
     }
    ]
   },
@@ -2396,15 +2396,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Por los diputados provinciales"
+     "text": "Por los senadores de la provincia"
     },
     {
      "id": "b",
-     "text": "Por el alcalde y los concejales"
+     "text": "Por los diputados provinciales"
     },
     {
      "id": "c",
-     "text": "Por los senadores de la provincia"
+     "text": "Por el alcalde y los concejales"
     }
    ]
   },
@@ -2414,15 +2414,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La diputación provincial"
+     "text": "El parlamento autonómico"
     },
     {
      "id": "b",
-     "text": "El pleno municipal"
+     "text": "La diputación provincial"
     },
     {
      "id": "c",
-     "text": "El parlamento autonómico"
+     "text": "El pleno municipal"
     }
    ]
   },
@@ -2450,7 +2450,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El estatuto de autonomía"
+     "text": "El reglamento municipal"
     },
     {
      "id": "b",
@@ -2458,7 +2458,7 @@
     },
     {
      "id": "c",
-     "text": "El reglamento municipal"
+     "text": "El estatuto de autonomía"
     }
    ]
   },
@@ -2468,15 +2468,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La recogida de basuras de un municipio"
+     "text": "El transporte urbano de una ciudad"
     },
     {
      "id": "b",
-     "text": "Las relaciones internacionales y la defensa"
+     "text": "La recogida de basuras de un municipio"
     },
     {
      "id": "c",
-     "text": "El transporte urbano de una ciudad"
+     "text": "Las relaciones internacionales y la defensa"
     }
    ]
   },
@@ -2486,15 +2486,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En Cataluña"
-    },
-    {
-     "id": "b",
      "text": "En Andalucía"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En Extremadura"
+    },
+    {
+     "id": "c",
+     "text": "En Cataluña"
     }
    ]
   },
@@ -2504,15 +2504,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En Galicia"
-    },
-    {
-     "id": "b",
      "text": "En el País Vasco"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En Cantabria"
+    },
+    {
+     "id": "c",
+     "text": "En Galicia"
     }
    ]
   },
@@ -2540,7 +2540,7 @@
    "options": [
     {
      "id": "a",
-     "text": "En la Región de Murcia"
+     "text": "En las Islas Baleares"
     },
     {
      "id": "b",
@@ -2548,7 +2548,7 @@
     },
     {
      "id": "c",
-     "text": "En las Islas Baleares"
+     "text": "En la Región de Murcia"
     }
    ]
   },
@@ -2585,12 +2585,12 @@
    "stem": "Ceuta y Melilla son ciudades autónomas de España.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -2618,11 +2618,11 @@
     },
     {
      "id": "b",
-     "text": "En el océano Atlántico"
+     "text": "En el mar Cantábrico"
     },
     {
      "id": "c",
-     "text": "En el mar Cantábrico"
+     "text": "En el océano Atlántico"
     }
    ]
   },
@@ -2632,15 +2632,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Tajo"
-    },
-    {
-     "id": "b",
      "text": "El Guadalquivir"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Miño"
+    },
+    {
+     "id": "c",
+     "text": "El Tajo"
     }
    ]
   },
@@ -2654,11 +2654,11 @@
     },
     {
      "id": "b",
-     "text": "Galicia"
+     "text": "Cataluña"
     },
     {
      "id": "c",
-     "text": "Cataluña"
+     "text": "Galicia"
     }
    ]
   },
@@ -2668,7 +2668,7 @@
    "options": [
     {
      "id": "a",
-     "text": "En el océano Atlántico"
+     "text": "En el mar Cantábrico"
     },
     {
      "id": "b",
@@ -2676,7 +2676,7 @@
     },
     {
      "id": "c",
-     "text": "En el mar Cantábrico"
+     "text": "En el océano Atlántico"
     }
    ]
   },
@@ -2686,7 +2686,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Galicia"
+     "text": "Murcia"
     },
     {
      "id": "b",
@@ -2694,7 +2694,7 @@
     },
     {
      "id": "c",
-     "text": "Murcia"
+     "text": "Galicia"
     }
    ]
   },
@@ -2708,11 +2708,11 @@
     },
     {
      "id": "b",
-     "text": "Francia"
+     "text": "Andorra"
     },
     {
      "id": "c",
-     "text": "Andorra"
+     "text": "Francia"
     }
    ]
   },
@@ -2726,11 +2726,11 @@
     },
     {
      "id": "b",
-     "text": "Mallorca"
+     "text": "Lanzarote"
     },
     {
      "id": "c",
-     "text": "Lanzarote"
+     "text": "Mallorca"
     }
    ]
   },
@@ -2744,11 +2744,11 @@
     },
     {
      "id": "b",
-     "text": "Los Pirineos"
+     "text": "Los Picos de Europa"
     },
     {
      "id": "c",
-     "text": "Los Picos de Europa"
+     "text": "Los Pirineos"
     }
    ]
   },
@@ -2758,15 +2758,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Francia"
-    },
-    {
-     "id": "b",
      "text": "Portugal"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Italia"
+    },
+    {
+     "id": "c",
+     "text": "Francia"
     }
    ]
   },
@@ -2776,15 +2776,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A la Cordillera Cantábrica"
-    },
-    {
-     "id": "b",
      "text": "Al Sistema Central"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "A los Pirineos"
+    },
+    {
+     "id": "c",
+     "text": "A la Cordillera Cantábrica"
     }
    ]
   },
@@ -2816,11 +2816,11 @@
     },
     {
      "id": "b",
-     "text": "El Hierro"
+     "text": "La Gomera"
     },
     {
      "id": "c",
-     "text": "La Gomera"
+     "text": "El Hierro"
     }
    ]
   },
@@ -2830,11 +2830,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Palma"
+     "text": "Ibiza"
     },
     {
      "id": "b",
-     "text": "Ibiza"
+     "text": "Palma"
     },
     {
      "id": "c",
@@ -2848,11 +2848,11 @@
    "options": [
     {
      "id": "a",
-     "text": "En el océano Atlántico"
+     "text": "En el mar Mediterráneo"
     },
     {
      "id": "b",
-     "text": "En el mar Mediterráneo"
+     "text": "En el océano Atlántico"
     },
     {
      "id": "c",
@@ -2884,15 +2884,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
+     "text": "La Laguna y Telde"
     },
     {
      "id": "b",
-     "text": "Arrecife y Puerto del Rosario"
+     "text": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria"
     },
     {
      "id": "c",
-     "text": "La Laguna y Telde"
+     "text": "Arrecife y Puerto del Rosario"
     }
    ]
   },
@@ -2902,15 +2902,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El mar Cantábrico"
-    },
-    {
-     "id": "b",
      "text": "El mar Mediterráneo"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El mar Báltico"
+    },
+    {
+     "id": "c",
+     "text": "El mar Cantábrico"
     }
    ]
   },
@@ -2920,15 +2920,15 @@
    "options": [
     {
      "id": "a",
-     "text": "africano"
+     "text": "americano"
     },
     {
      "id": "b",
-     "text": "asiático"
+     "text": "africano"
     },
     {
      "id": "c",
-     "text": "americano"
+     "text": "asiático"
     }
    ]
   },
@@ -2956,7 +2956,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Andorra"
+     "text": "Luxemburgo"
     },
     {
      "id": "b",
@@ -2964,7 +2964,7 @@
     },
     {
      "id": "c",
-     "text": "Luxemburgo"
+     "text": "Andorra"
     }
    ]
   },
@@ -2974,11 +2974,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Marruecos"
+     "text": "Argelia"
     },
     {
      "id": "b",
-     "text": "Argelia"
+     "text": "Marruecos"
     },
     {
      "id": "c",
@@ -2992,15 +2992,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Una gran llanura elevada situada en el centro de la Península"
+     "text": "Un río del sur de España"
     },
     {
      "id": "b",
-     "text": "Un archipiélago del mar Mediterráneo"
+     "text": "Una gran llanura elevada situada en el centro de la Península"
     },
     {
      "id": "c",
-     "text": "Un río del sur de España"
+     "text": "Un archipiélago del mar Mediterráneo"
     }
    ]
   },
@@ -3010,11 +3010,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Galicia"
+     "text": "Andalucía"
     },
     {
      "id": "b",
-     "text": "Andalucía"
+     "text": "Galicia"
     },
     {
      "id": "c",
@@ -3028,15 +3028,15 @@
    "options": [
     {
      "id": "a",
-     "text": "una hora menos"
-    },
-    {
-     "id": "b",
      "text": "una hora más"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "la misma hora"
+    },
+    {
+     "id": "c",
+     "text": "una hora menos"
     }
    ]
   },
@@ -3046,11 +3046,11 @@
    "options": [
     {
      "id": "a",
-     "text": "oceánico o atlántico"
+     "text": "desértico"
     },
     {
      "id": "b",
-     "text": "desértico"
+     "text": "oceánico o atlántico"
     },
     {
      "id": "c",
@@ -3064,15 +3064,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En la Península Ibérica"
-    },
-    {
-     "id": "b",
      "text": "En la Península Itálica"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En la Península Balcánica"
+    },
+    {
+     "id": "c",
+     "text": "En la Península Ibérica"
     }
    ]
   },
@@ -3109,12 +3109,12 @@
    "stem": "Gibraltar es un territorio situado en el sur de la Península que está bajo administración del Reino Unido.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -3138,7 +3138,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Hispania"
+     "text": "Iberia Nova"
     },
     {
      "id": "b",
@@ -3146,7 +3146,7 @@
     },
     {
      "id": "c",
-     "text": "Iberia Nova"
+     "text": "Hispania"
     }
    ]
   },
@@ -3156,11 +3156,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Segovia"
+     "text": "Bilbao"
     },
     {
      "id": "b",
-     "text": "Bilbao"
+     "text": "Segovia"
     },
     {
      "id": "c",
@@ -3174,15 +3174,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Al-Ándalus"
-    },
-    {
-     "id": "b",
      "text": "Al-Magreb"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Al-Sáhara"
+    },
+    {
+     "id": "c",
+     "text": "Al-Ándalus"
     }
    ]
   },
@@ -3192,15 +3192,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Granada"
-    },
-    {
-     "id": "b",
      "text": "Valencia"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Oviedo"
+    },
+    {
+     "id": "c",
+     "text": "Granada"
     }
    ]
   },
@@ -3210,15 +3210,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Reconquista"
-    },
-    {
-     "id": "b",
      "text": "La Ilustración"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La Transición"
+    },
+    {
+     "id": "c",
+     "text": "La Reconquista"
     }
    ]
   },
@@ -3246,15 +3246,15 @@
    "options": [
     {
      "id": "a",
-     "text": "1492"
+     "text": "1392"
     },
     {
      "id": "b",
-     "text": "1512"
+     "text": "1492"
     },
     {
      "id": "c",
-     "text": "1392"
+     "text": "1512"
     }
    ]
   },
@@ -3332,15 +3332,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En el siglo XVIII"
-    },
-    {
-     "id": "b",
      "text": "En el siglo XV"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En el siglo XX"
+    },
+    {
+     "id": "c",
+     "text": "En el siglo XVIII"
     }
    ]
   },
@@ -3350,15 +3350,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Carlos III"
+     "text": "Alfonso XIII"
     },
     {
      "id": "b",
-     "text": "Fernando VII"
+     "text": "Carlos III"
     },
     {
      "id": "c",
-     "text": "Alfonso XIII"
+     "text": "Fernando VII"
     }
    ]
   },
@@ -3390,11 +3390,11 @@
     },
     {
      "id": "b",
-     "text": "12 de octubre"
+     "text": "6 de diciembre"
     },
     {
      "id": "c",
-     "text": "6 de diciembre"
+     "text": "12 de octubre"
     }
    ]
   },
@@ -3404,15 +3404,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Cádiz"
-    },
-    {
-     "id": "b",
      "text": "Barcelona"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Zaragoza"
+    },
+    {
+     "id": "c",
+     "text": "Cádiz"
     }
    ]
   },
@@ -3422,15 +3422,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Pepa"
+     "text": "La Gloriosa"
     },
     {
      "id": "b",
-     "text": "La Niña"
+     "text": "La Pepa"
     },
     {
      "id": "c",
-     "text": "La Gloriosa"
+     "text": "La Niña"
     }
    ]
   },
@@ -3440,11 +3440,11 @@
    "options": [
     {
      "id": "a",
-     "text": "1931"
+     "text": "1921"
     },
     {
      "id": "b",
-     "text": "1921"
+     "text": "1931"
     },
     {
      "id": "c",
@@ -3472,11 +3472,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Entre 1936 y 1939"
+     "text": "Entre 1914 y 1918"
     },
     {
      "id": "b",
-     "text": "Entre 1914 y 1918"
+     "text": "Entre 1936 y 1939"
     },
     {
      "id": "c",
@@ -3490,11 +3490,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Francisco Franco"
+     "text": "Manuel Azaña"
     },
     {
      "id": "b",
-     "text": "Manuel Azaña"
+     "text": "Francisco Franco"
     },
     {
      "id": "c",
@@ -3508,11 +3508,11 @@
    "options": [
     {
      "id": "a",
-     "text": "1975"
+     "text": "1965"
     },
     {
      "id": "b",
-     "text": "1965"
+     "text": "1975"
     },
     {
      "id": "c",
@@ -3526,15 +3526,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Transición"
+     "text": "La Restauración"
     },
     {
      "id": "b",
-     "text": "La Reconquista"
+     "text": "La Transición"
     },
     {
      "id": "c",
-     "text": "La Restauración"
+     "text": "La Reconquista"
     }
    ]
   },
@@ -3548,11 +3548,11 @@
     },
     {
      "id": "b",
-     "text": "Felipe González"
+     "text": "José María Aznar"
     },
     {
      "id": "c",
-     "text": "José María Aznar"
+     "text": "Felipe González"
     }
    ]
   },
@@ -3562,7 +3562,7 @@
    "options": [
     {
      "id": "a",
-     "text": "1978"
+     "text": "1869"
     },
     {
      "id": "b",
@@ -3570,7 +3570,7 @@
     },
     {
      "id": "c",
-     "text": "1869"
+     "text": "1978"
     }
    ]
   },
@@ -3580,15 +3580,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A un intento de golpe de Estado"
-    },
-    {
-     "id": "b",
      "text": "A la entrada en el euro"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "A la muerte de Franco"
+    },
+    {
+     "id": "c",
+     "text": "A un intento de golpe de Estado"
     }
    ]
   },
@@ -3598,11 +3598,11 @@
    "options": [
     {
      "id": "a",
-     "text": "1986"
+     "text": "1975"
     },
     {
      "id": "b",
-     "text": "1975"
+     "text": "1986"
     },
     {
      "id": "c",
@@ -3616,7 +3616,7 @@
    "options": [
     {
      "id": "a",
-     "text": "A la OTAN"
+     "text": "A la UNESCO"
     },
     {
      "id": "b",
@@ -3624,7 +3624,7 @@
     },
     {
      "id": "c",
-     "text": "A la UNESCO"
+     "text": "A la OTAN"
     }
    ]
   },
@@ -3634,11 +3634,11 @@
    "options": [
     {
      "id": "a",
-     "text": "2002"
+     "text": "1992"
     },
     {
      "id": "b",
-     "text": "1992"
+     "text": "2002"
     },
     {
      "id": "c",
@@ -3666,15 +3666,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Miguel de Cervantes"
-    },
-    {
-     "id": "b",
      "text": "Lope de Vega"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Federico García Lorca"
+    },
+    {
+     "id": "c",
+     "text": "Miguel de Cervantes"
     }
    ]
   },
@@ -3684,11 +3684,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Sancho Panza"
+     "text": "Dulcinea del Toboso"
     },
     {
      "id": "b",
-     "text": "Dulcinea del Toboso"
+     "text": "Sancho Panza"
     },
     {
      "id": "c",
@@ -3702,15 +3702,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Al teatro"
+     "text": "Al ensayo científico"
     },
     {
      "id": "b",
-     "text": "A la novela histórica"
+     "text": "Al teatro"
     },
     {
      "id": "c",
-     "text": "Al ensayo científico"
+     "text": "A la novela histórica"
     }
    ]
   },
@@ -3720,11 +3720,11 @@
    "options": [
     {
      "id": "a",
-     "text": "'La casa de Bernarda Alba'"
+     "text": "'Don Juan Tenorio'"
     },
     {
      "id": "b",
-     "text": "'Don Juan Tenorio'"
+     "text": "'La casa de Bernarda Alba'"
     },
     {
      "id": "c",
@@ -3738,11 +3738,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Fue poeta"
+     "text": "Fue pintor"
     },
     {
      "id": "b",
-     "text": "Fue pintor"
+     "text": "Fue poeta"
     },
     {
      "id": "c",
@@ -3756,11 +3756,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Premio Nobel de Literatura"
+     "text": "El Premio Nobel de la Paz"
     },
     {
      "id": "b",
-     "text": "El Premio Nobel de la Paz"
+     "text": "El Premio Nobel de Literatura"
     },
     {
      "id": "c",
@@ -3774,11 +3774,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Juan Ramón Jiménez"
+     "text": "Antonio Machado"
     },
     {
      "id": "b",
-     "text": "Antonio Machado"
+     "text": "Juan Ramón Jiménez"
     },
     {
      "id": "c",
@@ -3792,15 +3792,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Diego Velázquez"
-    },
-    {
-     "id": "b",
      "text": "Francisco de Goya"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Greco"
+    },
+    {
+     "id": "c",
+     "text": "Diego Velázquez"
     }
    ]
   },
@@ -3832,11 +3832,11 @@
     },
     {
      "id": "b",
-     "text": "En Sevilla"
+     "text": "En Bilbao"
     },
     {
      "id": "c",
-     "text": "En Bilbao"
+     "text": "En Sevilla"
     }
    ]
   },
@@ -3846,11 +3846,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Pablo Picasso"
+     "text": "Salvador Dalí"
     },
     {
      "id": "b",
-     "text": "Salvador Dalí"
+     "text": "Pablo Picasso"
     },
     {
      "id": "c",
@@ -3864,11 +3864,11 @@
    "options": [
     {
      "id": "a",
-     "text": "En el Museo Reina Sofía"
+     "text": "En el Museo Sorolla"
     },
     {
      "id": "b",
-     "text": "En el Museo Sorolla"
+     "text": "En el Museo Reina Sofía"
     },
     {
      "id": "c",
@@ -3882,15 +3882,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El surrealismo"
+     "text": "El Barroco"
     },
     {
      "id": "b",
-     "text": "El Renacimiento"
+     "text": "El surrealismo"
     },
     {
      "id": "c",
-     "text": "El Barroco"
+     "text": "El Renacimiento"
     }
    ]
   },
@@ -3922,11 +3922,11 @@
     },
     {
      "id": "b",
-     "text": "Zaragoza"
+     "text": "Salamanca"
     },
     {
      "id": "c",
-     "text": "Salamanca"
+     "text": "Zaragoza"
     }
    ]
   },
@@ -3936,15 +3936,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Antoni Gaudí"
+     "text": "Santiago Calatrava"
     },
     {
      "id": "b",
-     "text": "Diego Velázquez"
+     "text": "Antoni Gaudí"
     },
     {
      "id": "c",
-     "text": "Santiago Calatrava"
+     "text": "Diego Velázquez"
     }
    ]
   },
@@ -3958,11 +3958,11 @@
     },
     {
      "id": "b",
-     "text": "Cádiz"
+     "text": "Huelva"
     },
     {
      "id": "c",
-     "text": "Huelva"
+     "text": "Cádiz"
     }
    ]
   },
@@ -3972,7 +3972,7 @@
    "options": [
     {
      "id": "a",
-     "text": "romano"
+     "text": "moderno"
     },
     {
      "id": "b",
@@ -3980,7 +3980,7 @@
     },
     {
      "id": "c",
-     "text": "moderno"
+     "text": "romano"
     }
    ]
   },
@@ -3990,15 +3990,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Patrimonio Cultural Inmaterial de la Humanidad"
+     "text": "una lengua oficial"
     },
     {
      "id": "b",
-     "text": "un deporte olímpico"
+     "text": "Patrimonio Cultural Inmaterial de la Humanidad"
     },
     {
      "id": "c",
-     "text": "una lengua oficial"
+     "text": "un deporte olímpico"
     }
    ]
   },
@@ -4012,11 +4012,11 @@
     },
     {
      "id": "b",
-     "text": "Es futbolista"
+     "text": "Es cantante de ópera"
     },
     {
      "id": "c",
-     "text": "Es cantante de ópera"
+     "text": "Es futbolista"
     }
    ]
   },
@@ -4026,11 +4026,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Premian lo mejor del cine español"
+     "text": "Premian la mejor novela del año"
     },
     {
      "id": "b",
-     "text": "Premian la mejor novela del año"
+     "text": "Premian lo mejor del cine español"
     },
     {
      "id": "c",
@@ -4044,15 +4044,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El 6 de enero"
+     "text": "El 1 de noviembre"
     },
     {
      "id": "b",
-     "text": "El 25 de diciembre"
+     "text": "El 6 de enero"
     },
     {
      "id": "c",
-     "text": "El 1 de noviembre"
+     "text": "El 25 de diciembre"
     }
    ]
   },
@@ -4062,15 +4062,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Pamplona"
+     "text": "Sevilla"
     },
     {
      "id": "b",
-     "text": "Valencia"
+     "text": "Pamplona"
     },
     {
      "id": "c",
-     "text": "Sevilla"
+     "text": "Valencia"
     }
    ]
   },
@@ -4080,11 +4080,11 @@
    "options": [
     {
      "id": "a",
-     "text": "En Valencia"
+     "text": "En Bilbao"
     },
     {
      "id": "b",
-     "text": "En Bilbao"
+     "text": "En Valencia"
     },
     {
      "id": "c",
@@ -4102,11 +4102,11 @@
     },
     {
      "id": "b",
-     "text": "En Madrid"
+     "text": "En Zaragoza"
     },
     {
      "id": "c",
-     "text": "En Zaragoza"
+     "text": "En Madrid"
     }
    ]
   },
@@ -4116,15 +4116,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Tomates"
-    },
-    {
-     "id": "b",
      "text": "Naranjas"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Harina"
+    },
+    {
+     "id": "c",
+     "text": "Tomates"
     }
    ]
   },
@@ -4134,15 +4134,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A medianoche del 31 de diciembre"
-    },
-    {
-     "id": "b",
      "text": "Al mediodía del 1 de enero"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La noche del 6 de enero"
+    },
+    {
+     "id": "c",
+     "text": "A medianoche del 31 de diciembre"
     }
    ]
   },
@@ -4152,15 +4152,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El arroz"
-    },
-    {
-     "id": "b",
      "text": "La patata"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El pan"
+    },
+    {
+     "id": "c",
+     "text": "El arroz"
     }
    ]
   },
@@ -4170,7 +4170,7 @@
    "options": [
     {
      "id": "a",
-     "text": "fría"
+     "text": "congelada como un helado"
     },
     {
      "id": "b",
@@ -4178,7 +4178,7 @@
     },
     {
      "id": "c",
-     "text": "congelada como un helado"
+     "text": "fría"
     }
    ]
   },
@@ -4229,12 +4229,12 @@
    "stem": "El jamón ibérico es un producto que se obtiene del cerdo.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -4244,11 +4244,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El 112"
+     "text": "El 100"
     },
     {
      "id": "b",
-     "text": "El 100"
+     "text": "El 112"
     },
     {
      "id": "c",
@@ -4266,11 +4266,11 @@
     },
     {
      "id": "b",
-     "text": "El carné de conducir"
+     "text": "La cartilla de ahorros"
     },
     {
      "id": "c",
-     "text": "La cartilla de ahorros"
+     "text": "El carné de conducir"
     }
    ]
   },
@@ -4280,7 +4280,7 @@
    "options": [
     {
      "id": "a",
-     "text": "En el centro de salud"
+     "text": "En la comisaría"
     },
     {
      "id": "b",
@@ -4288,7 +4288,7 @@
     },
     {
      "id": "c",
-     "text": "En la comisaría"
+     "text": "En el centro de salud"
     }
    ]
   },
@@ -4298,7 +4298,7 @@
    "options": [
     {
      "id": "a",
-     "text": "A urgencias"
+     "text": "A administración"
     },
     {
      "id": "b",
@@ -4306,7 +4306,7 @@
     },
     {
      "id": "c",
-     "text": "A administración"
+     "text": "A urgencias"
     }
    ]
   },
@@ -4316,15 +4316,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Seguridad Social"
+     "text": "El Registro Civil"
     },
     {
      "id": "b",
-     "text": "La Agencia Tributaria"
+     "text": "La Seguridad Social"
     },
     {
      "id": "c",
-     "text": "El Registro Civil"
+     "text": "La Agencia Tributaria"
     }
    ]
   },
@@ -4334,11 +4334,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Hasta los 16 años"
+     "text": "Hasta los 12 años"
     },
     {
      "id": "b",
-     "text": "Hasta los 12 años"
+     "text": "Hasta los 16 años"
     },
     {
      "id": "c",
@@ -4352,15 +4352,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Educación Primaria"
+     "text": "Formación Profesional de grado superior"
     },
     {
      "id": "b",
-     "text": "Bachillerato"
+     "text": "Educación Primaria"
     },
     {
      "id": "c",
-     "text": "Formación Profesional de grado superior"
+     "text": "Bachillerato"
     }
    ]
   },
@@ -4370,7 +4370,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Educación Secundaria Obligatoria"
+     "text": "Enseñanza Social Obligatoria"
     },
     {
      "id": "b",
@@ -4378,7 +4378,7 @@
     },
     {
      "id": "c",
-     "text": "Enseñanza Social Obligatoria"
+     "text": "Educación Secundaria Obligatoria"
     }
    ]
   },
@@ -4388,11 +4388,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Bachillerato"
+     "text": "La Educación Infantil"
     },
     {
      "id": "b",
-     "text": "La Educación Infantil"
+     "text": "El Bachillerato"
     },
     {
      "id": "c",
@@ -4406,15 +4406,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Formación Profesional (FP)"
-    },
-    {
-     "id": "b",
      "text": "La Educación Infantil"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El padrón municipal"
+    },
+    {
+     "id": "c",
+     "text": "La Formación Profesional (FP)"
     }
    ]
   },
@@ -4460,15 +4460,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Documento Nacional de Identidad"
-    },
-    {
-     "id": "b",
      "text": "Documento Numérico Individual"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Declaración Nacional de Impuestos"
+    },
+    {
+     "id": "c",
+     "text": "Documento Nacional de Identidad"
     }
    ]
   },
@@ -4518,11 +4518,11 @@
     },
     {
      "id": "b",
-     "text": "Sociedad Española de Pensiones y Empleo"
+     "text": "Seguro Especial de Prestaciones Económicas"
     },
     {
      "id": "c",
-     "text": "Seguro Especial de Prestaciones Económicas"
+     "text": "Sociedad Española de Pensiones y Empleo"
     }
    ]
   },
@@ -4532,15 +4532,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El paro"
+     "text": "El IVA"
     },
     {
      "id": "b",
-     "text": "La nómina"
+     "text": "El paro"
     },
     {
      "id": "c",
-     "text": "El IVA"
+     "text": "La nómina"
     }
    ]
   },
@@ -4568,7 +4568,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El contrato de trabajo"
+     "text": "El pasaporte"
     },
     {
      "id": "b",
@@ -4576,7 +4576,7 @@
     },
     {
      "id": "c",
-     "text": "El pasaporte"
+     "text": "El contrato de trabajo"
     }
    ]
   },
@@ -4586,15 +4586,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La jubilación"
-    },
-    {
-     "id": "b",
      "text": "El empadronamiento"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La escolarización"
+    },
+    {
+     "id": "c",
+     "text": "La jubilación"
     }
    ]
   },
@@ -4604,7 +4604,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Los ingresos o rentas de las personas físicas"
+     "text": "El número de hijos de una familia"
     },
     {
      "id": "b",
@@ -4612,7 +4612,7 @@
     },
     {
      "id": "c",
-     "text": "El número de hijos de una familia"
+     "text": "Los ingresos o rentas de las personas físicas"
     }
    ]
   },
@@ -4622,7 +4622,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Impuesto sobre el Valor Añadido"
+     "text": "Índice de Vida Anual"
     },
     {
      "id": "b",
@@ -4630,7 +4630,7 @@
     },
     {
      "id": "c",
-     "text": "Índice de Vida Anual"
+     "text": "Impuesto sobre el Valor Añadido"
     }
    ]
   },
@@ -4644,11 +4644,11 @@
     },
     {
      "id": "b",
-     "text": "Correos"
+     "text": "El SEPE"
     },
     {
      "id": "c",
-     "text": "El SEPE"
+     "text": "Correos"
     }
    ]
   },
@@ -4658,15 +4658,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Con el IRPF"
+     "text": "Con la tarjeta sanitaria"
     },
     {
      "id": "b",
-     "text": "Con el padrón municipal"
+     "text": "Con el IRPF"
     },
     {
      "id": "c",
-     "text": "Con la tarjeta sanitaria"
+     "text": "Con el padrón municipal"
     }
    ]
   },
@@ -4676,15 +4676,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Para identificarse y hacer trámites por internet con la Administración"
+     "text": "Para pedir cita en el médico solo por teléfono"
     },
     {
      "id": "b",
-     "text": "Para viajar fuera de la Unión Europea"
+     "text": "Para identificarse y hacer trámites por internet con la Administración"
     },
     {
      "id": "c",
-     "text": "Para pedir cita en el médico solo por teléfono"
+     "text": "Para viajar fuera de la Unión Europea"
     }
    ]
   },
@@ -4698,11 +4698,11 @@
     },
     {
      "id": "b",
-     "text": "Hacienda"
+     "text": "La Seguridad Social"
     },
     {
      "id": "c",
-     "text": "La Seguridad Social"
+     "text": "Hacienda"
     }
    ]
   },
@@ -4712,15 +4712,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Una cuenta bancaria"
-    },
-    {
-     "id": "b",
      "text": "Un pasaporte en vigor"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Un certificado de empadronamiento"
+    },
+    {
+     "id": "c",
+     "text": "Una cuenta bancaria"
     }
    ]
   },
@@ -4730,15 +4730,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Hacer trámites con la Administración a través de internet"
-    },
-    {
-     "id": "b",
      "text": "Recibir asistencia médica urgente en casa"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Viajar sin pasaporte fuera de Europa"
+    },
+    {
+     "id": "c",
+     "text": "Hacer trámites con la Administración a través de internet"
     }
    ]
   },
@@ -4761,12 +4761,12 @@
    "stem": "El empadronamiento en el ayuntamiento es un impuesto que se paga cada año a Hacienda.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -4826,11 +4826,11 @@
     },
     {
      "id": "b",
-     "text": "Azul"
+     "text": "Verde"
     },
     {
      "id": "c",
-     "text": "Verde"
+     "text": "Azul"
     }
    ]
   },
@@ -4840,15 +4840,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En el contenedor amarillo"
+     "text": "En el contenedor verde"
     },
     {
      "id": "b",
-     "text": "En el contenedor gris"
+     "text": "En el contenedor amarillo"
     },
     {
      "id": "c",
-     "text": "En el contenedor verde"
+     "text": "En el contenedor gris"
     }
    ]
   },
@@ -4858,15 +4858,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Marrón"
-    },
-    {
-     "id": "b",
      "text": "Amarillo"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Azul"
+    },
+    {
+     "id": "c",
+     "text": "Marrón"
     }
    ]
   },
@@ -4876,11 +4876,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El 12 de octubre"
+     "text": "El 2 de mayo"
     },
     {
      "id": "b",
-     "text": "El 2 de mayo"
+     "text": "El 12 de octubre"
     },
     {
      "id": "c",
@@ -4916,11 +4916,11 @@
     },
     {
      "id": "b",
-     "text": "El Día de Navidad"
+     "text": "El Día de Reyes"
     },
     {
      "id": "c",
-     "text": "El Día de Reyes"
+     "text": "El Día de Navidad"
     }
    ]
   },
@@ -4930,11 +4930,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El 6 de enero"
+     "text": "El 1 de enero"
     },
     {
      "id": "b",
-     "text": "El 1 de enero"
+     "text": "El 6 de enero"
     },
     {
      "id": "c",
@@ -4948,7 +4948,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Se pierden puntos y se puede perder el permiso"
+     "text": "No pasa nada, los puntos son ilimitados"
     },
     {
      "id": "b",
@@ -4956,7 +4956,7 @@
     },
     {
      "id": "c",
-     "text": "No pasa nada, los puntos son ilimitados"
+     "text": "Se pierden puntos y se puede perder el permiso"
     }
    ]
   },
@@ -4984,15 +4984,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Sí, es obligatorio para todos los ocupantes"
+     "text": "No, es voluntario"
     },
     {
      "id": "b",
-     "text": "Solo para el conductor"
+     "text": "Sí, es obligatorio para todos los ocupantes"
     },
     {
      "id": "c",
-     "text": "No, es voluntario"
+     "text": "Solo para el conductor"
     }
    ]
   },
@@ -5002,7 +5002,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El casco"
+     "text": "Un chaleco naranja"
     },
     {
      "id": "b",
@@ -5010,7 +5010,7 @@
     },
     {
      "id": "c",
-     "text": "Un chaleco naranja"
+     "text": "El casco"
     }
    ]
   },
@@ -5038,11 +5038,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Para comprobar que el vehículo está en buen estado para circular"
+     "text": "Para pagar el seguro del coche"
     },
     {
      "id": "b",
-     "text": "Para pagar el seguro del coche"
+     "text": "Para comprobar que el vehículo está en buen estado para circular"
     },
     {
      "id": "c",
@@ -5060,11 +5060,11 @@
     },
     {
      "id": "b",
-     "text": "Aviones nacionales de bajo coste"
+     "text": "Autobuses internacionales"
     },
     {
      "id": "c",
-     "text": "Autobuses internacionales"
+     "text": "Aviones nacionales de bajo coste"
     }
    ]
   },
@@ -5074,15 +5074,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Una tarjeta que permite usar el transporte público durante un periodo, normalmente un mes"
-    },
-    {
-     "id": "b",
      "text": "Un descuento en las gasolineras"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Un impuesto sobre el coche"
+    },
+    {
+     "id": "c",
+     "text": "Una tarjeta que permite usar el transporte público durante un periodo, normalmente un mes"
     }
    ]
   },
@@ -5092,11 +5092,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Entre las 14:00 y las 15:00"
+     "text": "A las 11:00 de la mañana"
     },
     {
      "id": "b",
-     "text": "A las 11:00 de la mañana"
+     "text": "Entre las 14:00 y las 15:00"
     },
     {
      "id": "c",
@@ -5110,15 +5110,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A las 17:00"
+     "text": "A las 12:00 del mediodía"
     },
     {
      "id": "b",
-     "text": "Entre las 21:00 y las 22:00"
+     "text": "A las 17:00"
     },
     {
      "id": "c",
-     "text": "A las 12:00 del mediodía"
+     "text": "Entre las 21:00 y las 22:00"
     }
    ]
   },
@@ -5128,11 +5128,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Una cantidad de dinero que se deja como garantía y se devuelve al final si no hay daños"
+     "text": "Un impuesto municipal sobre la vivienda"
     },
     {
      "id": "b",
-     "text": "Un impuesto municipal sobre la vivienda"
+     "text": "Una cantidad de dinero que se deja como garantía y se devuelve al final si no hay daños"
     },
     {
      "id": "c",
@@ -5146,15 +5146,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El conjunto de propietarios que gestiona los gastos y las zonas comunes del edificio"
-    },
-    {
-     "id": "b",
      "text": "Una asociación deportiva del barrio"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Una empresa de limpieza pública"
+    },
+    {
+     "id": "c",
+     "text": "El conjunto de propietarios que gestiona los gastos y las zonas comunes del edificio"
     }
    ]
   },
@@ -5164,15 +5164,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Para que el cliente presente una queja oficial sobre un producto o servicio"
+     "text": "Para apuntarse a ofertas"
     },
     {
      "id": "b",
-     "text": "Para pedir un descuento"
+     "text": "Para que el cliente presente una queja oficial sobre un producto o servicio"
     },
     {
      "id": "c",
-     "text": "Para apuntarse a ofertas"
+     "text": "Para pedir un descuento"
     }
    ]
   },
@@ -5200,11 +5200,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Un vaso pequeño de cerveza"
+     "text": "Un tipo de pan"
     },
     {
      "id": "b",
-     "text": "Un tipo de pan"
+     "text": "Un vaso pequeño de cerveza"
     },
     {
      "id": "c",
@@ -5236,15 +5236,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Es voluntaria; se deja si el cliente quiere y no es obligatoria"
-    },
-    {
-     "id": "b",
      "text": "Es obligatoria y siempre del 20%"
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Está prohibida por ley"
+    },
+    {
+     "id": "c",
+     "text": "Es voluntaria; se deja si el cliente quiere y no es obligatoria"
     }
    ]
   },
@@ -5254,7 +5254,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Recoger los excrementos y tirarlos a la basura"
+     "text": "Avisar a la policía"
     },
     {
      "id": "b",
@@ -5262,7 +5262,7 @@
     },
     {
      "id": "c",
-     "text": "Avisar a la policía"
+     "text": "Recoger los excrementos y tirarlos a la basura"
     }
    ]
   },
@@ -5272,7 +5272,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Para poder repararlo o cambiarlo gratis si tiene un defecto de fábrica durante un tiempo determinado"
+     "text": "Para conseguir puntos en la tienda"
     },
     {
      "id": "b",
@@ -5280,7 +5280,7 @@
     },
     {
      "id": "c",
-     "text": "Para conseguir puntos en la tienda"
+     "text": "Para poder repararlo o cambiarlo gratis si tiene un defecto de fábrica durante un tiempo determinado"
     }
    ]
   },
@@ -5290,11 +5290,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Madrid y Barcelona"
+     "text": "Solo en pueblos pequeños"
     },
     {
      "id": "b",
-     "text": "Solo en pueblos pequeños"
+     "text": "Madrid y Barcelona"
     },
     {
      "id": "c",
@@ -5307,12 +5307,12 @@
    "stem": "La siesta es una costumbre tradicional en España, pero no es obligatoria ni la hace todo el mundo.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -5335,12 +5335,12 @@
    "stem": "Es recomendable firmar un contrato de alquiler por escrito que recoja las condiciones entre el inquilino y el propietario.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -5349,12 +5349,12 @@
    "stem": "Las pilas usadas se deben tirar al contenedor amarillo de envases.",
    "options": [
     {
-     "id": "true",
-     "text": "Verdadero"
-    },
-    {
      "id": "false",
      "text": "Falso"
+    },
+    {
+     "id": "true",
+     "text": "Verdadero"
     }
    ]
   },
@@ -5364,15 +5364,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Por un acuerdo entre las comunidades autónomas."
+     "text": "Por un referéndum de los ciudadanos."
     },
     {
      "id": "b",
-     "text": "Por una decisión del Rey."
+     "text": "Por un acuerdo entre las comunidades autónomas."
     },
     {
      "id": "c",
-     "text": "Por un referéndum de los ciudadanos."
+     "text": "Por una decisión del Rey."
     }
    ]
   },
@@ -5400,15 +5400,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Monarquía parlamentaria."
+     "text": "Monarquía absoluta."
     },
     {
      "id": "b",
-     "text": "República federal."
+     "text": "Monarquía parlamentaria."
     },
     {
      "id": "c",
-     "text": "Monarquía absoluta."
+     "text": "República federal."
     }
    ]
   },
@@ -5422,11 +5422,11 @@
     },
     {
      "id": "b",
-     "text": "En el Gobierno."
+     "text": "En el Tribunal Supremo."
     },
     {
      "id": "c",
-     "text": "En el Tribunal Supremo."
+     "text": "En el Gobierno."
     }
    ]
   },
@@ -5436,11 +5436,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Senado y el Tribunal Constitucional."
+     "text": "El Congreso de los Diputados y el Senado."
     },
     {
      "id": "b",
-     "text": "El Congreso de los Diputados y el Senado."
+     "text": "El Senado y el Tribunal Constitucional."
     },
     {
      "id": "c",
@@ -5472,15 +5472,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Consejo de Ministros."
+     "text": "Los parlamentos autonómicos."
     },
     {
      "id": "b",
-     "text": "El Congreso de los Diputados."
+     "text": "El Consejo de Ministros."
     },
     {
      "id": "c",
-     "text": "Los parlamentos autonómicos."
+     "text": "El Congreso de los Diputados."
     }
    ]
   },
@@ -5490,7 +5490,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Doce."
+     "text": "Cincuenta."
     },
     {
      "id": "b",
@@ -5498,7 +5498,7 @@
     },
     {
      "id": "c",
-     "text": "Cincuenta."
+     "text": "Doce."
     }
    ]
   },
@@ -5508,7 +5508,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Defensor del Pueblo."
+     "text": "La Agencia Tributaria."
     },
     {
      "id": "b",
@@ -5516,7 +5516,7 @@
     },
     {
      "id": "c",
-     "text": "La Agencia Tributaria."
+     "text": "El Defensor del Pueblo."
     }
    ]
   },
@@ -5544,11 +5544,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -5558,11 +5558,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -5586,15 +5586,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Cincuenta."
-    },
-    {
-     "id": "b",
      "text": "Doce."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Diecisiete."
+    },
+    {
+     "id": "c",
+     "text": "Cincuenta."
     }
    ]
   },
@@ -5604,7 +5604,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Toledo."
+     "text": "Barcelona."
     },
     {
      "id": "b",
@@ -5612,7 +5612,7 @@
     },
     {
      "id": "c",
-     "text": "Barcelona."
+     "text": "Toledo."
     }
    ]
   },
@@ -5622,11 +5622,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Federico García Lorca."
+     "text": "Miguel de Cervantes."
     },
     {
      "id": "b",
-     "text": "Miguel de Cervantes."
+     "text": "Federico García Lorca."
     },
     {
      "id": "c",
@@ -5644,11 +5644,11 @@
     },
     {
      "id": "b",
-     "text": "En Valencia."
+     "text": "En Bilbao."
     },
     {
      "id": "c",
-     "text": "En Bilbao."
+     "text": "En Valencia."
     }
    ]
   },
@@ -5658,15 +5658,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Día del Trabajo."
+     "text": "La Fiesta Nacional."
     },
     {
      "id": "b",
-     "text": "El Día de la Constitución."
+     "text": "El Día del Trabajo."
     },
     {
      "id": "c",
-     "text": "La Fiesta Nacional."
+     "text": "El Día de la Constitución."
     }
    ]
   },
@@ -5694,15 +5694,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En el consulado del país de origen."
+     "text": "En el ayuntamiento del municipio donde se vive."
     },
     {
      "id": "b",
-     "text": "En la comisaría de policía."
+     "text": "En el consulado del país de origen."
     },
     {
      "id": "c",
-     "text": "En el ayuntamiento del municipio donde se vive."
+     "text": "En la comisaría de policía."
     }
    ]
   },
@@ -5712,7 +5712,7 @@
    "options": [
     {
      "id": "a",
-     "text": "La Agencia Tributaria."
+     "text": "La Seguridad Social."
     },
     {
      "id": "b",
@@ -5720,7 +5720,7 @@
     },
     {
      "id": "c",
-     "text": "La Seguridad Social."
+     "text": "La Agencia Tributaria."
     }
    ]
   },
@@ -5730,15 +5730,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El DNI."
-    },
-    {
-     "id": "b",
      "text": "El NIE."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El TIE."
+    },
+    {
+     "id": "c",
+     "text": "El DNI."
     }
    ]
   },
@@ -5748,7 +5748,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El 25 de diciembre."
+     "text": "El 1 de noviembre."
     },
     {
      "id": "b",
@@ -5756,7 +5756,7 @@
     },
     {
      "id": "c",
-     "text": "El 1 de noviembre."
+     "text": "El 25 de diciembre."
     }
    ]
   },
@@ -5784,15 +5784,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La peseta."
-    },
-    {
-     "id": "b",
      "text": "El euro."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El dólar."
+    },
+    {
+     "id": "c",
+     "text": "La peseta."
     }
    ]
   },
@@ -5806,11 +5806,11 @@
     },
     {
      "id": "b",
-     "text": "El 12 de octubre de cada año."
+     "text": "El 6 de diciembre."
     },
     {
      "id": "c",
-     "text": "El 6 de diciembre."
+     "text": "El 12 de octubre de cada año."
     }
    ]
   },
@@ -5820,7 +5820,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Los presidentes de las diecisiete comunidades autónomas."
+     "text": "Los diputados y senadores elegidos."
     },
     {
      "id": "b",
@@ -5828,7 +5828,7 @@
     },
     {
      "id": "c",
-     "text": "Los diputados y senadores elegidos."
+     "text": "Los presidentes de las diecisiete comunidades autónomas."
     }
    ]
   },
@@ -5838,15 +5838,15 @@
    "options": [
     {
      "id": "a",
-     "text": "las Cortes Generales."
-    },
-    {
-     "id": "b",
      "text": "el Defensor del Pueblo."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "el Banco de España."
+    },
+    {
+     "id": "c",
+     "text": "las Cortes Generales."
     }
    ]
   },
@@ -5856,11 +5856,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Por dos años."
+     "text": "Por seis años seguidos."
     },
     {
      "id": "b",
-     "text": "Por seis años seguidos."
+     "text": "Por dos años."
     },
     {
      "id": "c",
@@ -5874,7 +5874,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El presidente del Senado."
+     "text": "El Tribunal Supremo."
     },
     {
      "id": "b",
@@ -5882,7 +5882,7 @@
     },
     {
      "id": "c",
-     "text": "El Tribunal Supremo."
+     "text": "El presidente del Senado."
     }
    ]
   },
@@ -5910,7 +5910,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Tribunal Supremo."
+     "text": "El Tribunal de Cuentas."
     },
     {
      "id": "b",
@@ -5918,7 +5918,7 @@
     },
     {
      "id": "c",
-     "text": "El Tribunal de Cuentas."
+     "text": "El Tribunal Supremo."
     }
    ]
   },
@@ -5946,15 +5946,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Tres franjas: amarilla, roja y amarilla."
+     "text": "Dos franjas: roja y amarilla."
     },
     {
      "id": "b",
-     "text": "Tres franjas: roja, amarilla y roja."
+     "text": "Tres franjas: amarilla, roja y amarilla."
     },
     {
      "id": "c",
-     "text": "Dos franjas: roja y amarilla."
+     "text": "Tres franjas: roja, amarilla y roja."
     }
    ]
   },
@@ -5968,11 +5968,11 @@
     },
     {
      "id": "b",
-     "text": "Cualquier turista que esté de visita en España ese día."
+     "text": "Solo los extranjeros con más de 40 años."
     },
     {
      "id": "c",
-     "text": "Solo los extranjeros con más de 40 años."
+     "text": "Cualquier turista que esté de visita en España ese día."
     }
    ]
   },
@@ -5996,11 +5996,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -6010,11 +6010,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -6096,7 +6096,7 @@
    "options": [
     {
      "id": "a",
-     "text": "En Sevilla."
+     "text": "En Valencia."
     },
     {
      "id": "b",
@@ -6104,7 +6104,7 @@
     },
     {
      "id": "c",
-     "text": "En Valencia."
+     "text": "En Sevilla."
     }
    ]
   },
@@ -6114,15 +6114,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Hasta los 18 años."
-    },
-    {
-     "id": "b",
      "text": "Hasta los 14 años."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Hasta los 16 años."
+    },
+    {
+     "id": "c",
+     "text": "Hasta los 18 años."
     }
    ]
   },
@@ -6132,7 +6132,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Por la derecha."
+     "text": "Depende de la región."
     },
     {
      "id": "b",
@@ -6140,7 +6140,7 @@
     },
     {
      "id": "c",
-     "text": "Depende de la región."
+     "text": "Por la derecha."
     }
    ]
   },
@@ -6168,15 +6168,15 @@
    "options": [
     {
      "id": "a",
-     "text": "NIF de empresa."
+     "text": "NIE."
     },
     {
      "id": "b",
-     "text": "DNI."
+     "text": "NIF de empresa."
     },
     {
      "id": "c",
-     "text": "NIE."
+     "text": "DNI."
     }
    ]
   },
@@ -6186,11 +6186,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Desde 2005."
+     "text": "Desde 1978."
     },
     {
      "id": "b",
-     "text": "Desde 1978."
+     "text": "Desde 2005."
     },
     {
      "id": "c",
@@ -6222,7 +6222,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Banco de España y sus oficinas."
+     "text": "La Seguridad Social."
     },
     {
      "id": "b",
@@ -6230,7 +6230,7 @@
     },
     {
      "id": "c",
-     "text": "La Seguridad Social."
+     "text": "El Banco de España y sus oficinas."
     }
    ]
   },
@@ -6240,15 +6240,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Constitución."
-    },
-    {
-     "id": "b",
      "text": "El Código Civil."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Estatuto de los Trabajadores."
+    },
+    {
+     "id": "c",
+     "text": "La Constitución."
     }
    ]
   },
@@ -6258,15 +6258,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El representante del Rey en la provincia."
+     "text": "La persona que preside el ayuntamiento."
     },
     {
      "id": "b",
-     "text": "El juez de paz del municipio."
+     "text": "El representante del Rey en la provincia."
     },
     {
      "id": "c",
-     "text": "La persona que preside el ayuntamiento."
+     "text": "El juez de paz del municipio."
     }
    ]
   },
@@ -6276,15 +6276,15 @@
    "options": [
     {
      "id": "a",
-     "text": "A la presidencia del Senado."
+     "text": "Al Rey."
     },
     {
      "id": "b",
-     "text": "Al ministro del Interior."
+     "text": "A la presidencia del Senado."
     },
     {
      "id": "c",
-     "text": "Al Rey."
+     "text": "Al ministro del Interior."
     }
    ]
   },
@@ -6294,7 +6294,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El poder ejecutivo."
+     "text": "El poder judicial."
     },
     {
      "id": "b",
@@ -6302,7 +6302,7 @@
     },
     {
      "id": "c",
-     "text": "El poder judicial."
+     "text": "El poder ejecutivo."
     }
    ]
   },
@@ -6312,7 +6312,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Consejo de Estado."
+     "text": "El Defensor del Pueblo."
     },
     {
      "id": "b",
@@ -6320,7 +6320,7 @@
     },
     {
      "id": "c",
-     "text": "El Defensor del Pueblo."
+     "text": "El Consejo de Estado."
     }
    ]
   },
@@ -6330,15 +6330,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Consejo General del Poder Judicial."
-    },
-    {
-     "id": "b",
      "text": "El Senado."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Gobierno."
+    },
+    {
+     "id": "c",
+     "text": "El Consejo General del Poder Judicial."
     }
    ]
   },
@@ -6348,7 +6348,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Cada cuatro años."
+     "text": "Cada dos años."
     },
     {
      "id": "b",
@@ -6356,7 +6356,7 @@
     },
     {
      "id": "c",
-     "text": "Cada dos años."
+     "text": "Cada cuatro años."
     }
    ]
   },
@@ -6370,11 +6370,11 @@
     },
     {
      "id": "b",
-     "text": "El Senado."
+     "text": "Las dos por igual."
     },
     {
      "id": "c",
-     "text": "Las dos por igual."
+     "text": "El Senado."
     }
    ]
   },
@@ -6384,15 +6384,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El presidente del Senado."
+     "text": "El delegado del Gobierno."
     },
     {
      "id": "b",
-     "text": "El alcalde de la capital."
+     "text": "El presidente del Senado."
     },
     {
      "id": "c",
-     "text": "El delegado del Gobierno."
+     "text": "El alcalde de la capital."
     }
    ]
   },
@@ -6434,11 +6434,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -6448,11 +6448,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -6462,11 +6462,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Teide."
+     "text": "El Mulhacén."
     },
     {
      "id": "b",
-     "text": "El Mulhacén."
+     "text": "El Teide."
     },
     {
      "id": "c",
@@ -6484,11 +6484,11 @@
     },
     {
      "id": "b",
-     "text": "Con Portugal, Italia y Francia."
+     "text": "Solo con Francia y Portugal."
     },
     {
      "id": "c",
-     "text": "Solo con Francia y Portugal."
+     "text": "Con Portugal, Italia y Francia."
     }
    ]
   },
@@ -6502,11 +6502,11 @@
     },
     {
      "id": "b",
-     "text": "Antoni Gaudí."
+     "text": "Rafael Moneo."
     },
     {
      "id": "c",
-     "text": "Rafael Moneo."
+     "text": "Antoni Gaudí."
     }
    ]
   },
@@ -6516,11 +6516,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Museo Sorolla."
+     "text": "El Museo Arqueológico Nacional."
     },
     {
      "id": "b",
-     "text": "El Museo Arqueológico Nacional."
+     "text": "El Museo Sorolla."
     },
     {
      "id": "c",
@@ -6534,11 +6534,11 @@
    "options": [
     {
      "id": "a",
-     "text": "En 1512."
+     "text": "En 1492."
     },
     {
      "id": "b",
-     "text": "En 1492."
+     "text": "En 1512."
     },
     {
      "id": "c",
@@ -6552,15 +6552,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Solo el pasaporte."
-    },
-    {
-     "id": "b",
      "text": "Un permiso de conducir válido."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Un certificado de empadronamiento."
+    },
+    {
+     "id": "c",
+     "text": "Solo el pasaporte."
     }
    ]
   },
@@ -6570,15 +6570,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Una fiesta de Pamplona con encierros, en julio."
-    },
-    {
-     "id": "b",
      "text": "Una fiesta de Valencia con fuego, en marzo."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Una fiesta de Sevilla con procesiones, en abril."
+    },
+    {
+     "id": "c",
+     "text": "Una fiesta de Pamplona con encierros, en julio."
     }
    ]
   },
@@ -6588,15 +6588,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El 15 de agosto."
-    },
-    {
-     "id": "b",
      "text": "El 1 de mayo."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El 8 de diciembre."
+    },
+    {
+     "id": "c",
+     "text": "El 15 de agosto."
     }
    ]
   },
@@ -6624,15 +6624,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Depositarlo en el contenedor verde."
-    },
-    {
-     "id": "b",
      "text": "Depositarlo en el contenedor azul."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Depositarlo en el contenedor amarillo."
+    },
+    {
+     "id": "c",
+     "text": "Depositarlo en el contenedor verde."
     }
    ]
   },
@@ -6646,11 +6646,11 @@
     },
     {
      "id": "b",
-     "text": "El roscón de Reyes."
+     "text": "La mona de Pascua."
     },
     {
      "id": "c",
-     "text": "La mona de Pascua."
+     "text": "El roscón de Reyes."
     }
    ]
   },
@@ -6660,7 +6660,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Aena."
+     "text": "Correos."
     },
     {
      "id": "b",
@@ -6668,7 +6668,7 @@
     },
     {
      "id": "c",
-     "text": "Correos."
+     "text": "Aena."
     }
    ]
   },
@@ -6678,15 +6678,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Veinte años."
+     "text": "Diez años."
     },
     {
      "id": "b",
-     "text": "Tres años."
+     "text": "Veinte años."
     },
     {
      "id": "c",
-     "text": "Diez años."
+     "text": "Tres años."
     }
    ]
   },
@@ -6696,11 +6696,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El ayuntamiento."
+     "text": "La oficina de Correos."
     },
     {
      "id": "b",
-     "text": "La oficina de Correos."
+     "text": "El ayuntamiento."
     },
     {
      "id": "c",
@@ -6714,11 +6714,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Diez años."
+     "text": "Cinco años."
     },
     {
      "id": "b",
-     "text": "Cinco años."
+     "text": "Diez años."
     },
     {
      "id": "c",
@@ -6732,15 +6732,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Un año."
-    },
-    {
-     "id": "b",
      "text": "Tres años."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Cinco años."
+    },
+    {
+     "id": "c",
+     "text": "Un año."
     }
    ]
   },
@@ -6750,7 +6750,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Tribunal Supremo."
+     "text": "El Rey."
     },
     {
      "id": "b",
@@ -6758,7 +6758,7 @@
     },
     {
      "id": "c",
-     "text": "El Rey."
+     "text": "El Tribunal Supremo."
     }
    ]
   },
@@ -6772,11 +6772,11 @@
     },
     {
      "id": "b",
-     "text": "En el Boletín Oficial del Estado (BOE)."
+     "text": "En los periódicos de mayor tirada."
     },
     {
      "id": "c",
-     "text": "En los periódicos de mayor tirada."
+     "text": "En el Boletín Oficial del Estado (BOE)."
     }
    ]
   },
@@ -6786,7 +6786,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Presidente del Gobierno."
+     "text": "Jefe del Estado."
     },
     {
      "id": "b",
@@ -6794,7 +6794,7 @@
     },
     {
      "id": "c",
-     "text": "Jefe del Estado."
+     "text": "Presidente del Gobierno."
     }
    ]
   },
@@ -6804,15 +6804,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Cualquiera inscrito que respete la Constitución y la ley."
-    },
-    {
-     "id": "b",
      "text": "Solo los partidos que ya tienen diputados en el Congreso."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Solo los dos partidos más votados en las últimas elecciones."
+    },
+    {
+     "id": "c",
+     "text": "Cualquiera inscrito que respete la Constitución y la ley."
     }
    ]
   },
@@ -6822,7 +6822,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Solo quien tenga contrato indefinido."
+     "text": "Todo trabajador, libremente."
     },
     {
      "id": "b",
@@ -6830,7 +6830,7 @@
     },
     {
      "id": "c",
-     "text": "Todo trabajador, libremente."
+     "text": "Solo quien tenga contrato indefinido."
     }
    ]
   },
@@ -6886,11 +6886,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -6900,7 +6900,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Diecisiete."
+     "text": "Cuarenta y dos."
     },
     {
      "id": "b",
@@ -6908,7 +6908,7 @@
     },
     {
      "id": "c",
-     "text": "Cuarenta y dos."
+     "text": "Diecisiete."
     }
    ]
   },
@@ -6918,15 +6918,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Tánger y Tetuán."
+     "text": "Ceuta y Melilla."
     },
     {
      "id": "b",
-     "text": "Cádiz y Almería."
+     "text": "Tánger y Tetuán."
     },
     {
      "id": "c",
-     "text": "Ceuta y Melilla."
+     "text": "Cádiz y Almería."
     }
    ]
   },
@@ -6936,15 +6936,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Transición."
+     "text": "La Ilustración."
     },
     {
      "id": "b",
-     "text": "La Reconquista."
+     "text": "La Transición."
     },
     {
      "id": "c",
-     "text": "La Ilustración."
+     "text": "La Reconquista."
     }
    ]
   },
@@ -6954,15 +6954,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Miguel Hernández."
-    },
-    {
-     "id": "b",
      "text": "Federico García Lorca."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Gustavo Adolfo Bécquer."
+    },
+    {
+     "id": "c",
+     "text": "Miguel Hernández."
     }
    ]
   },
@@ -6994,11 +6994,11 @@
     },
     {
      "id": "b",
-     "text": "Al 112."
+     "text": "Al 060."
     },
     {
      "id": "c",
-     "text": "Al 060."
+     "text": "Al 112."
     }
    ]
   },
@@ -7008,11 +7008,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Un registro individual electrónico."
+     "text": "Una tarjeta del padrón municipal."
     },
     {
      "id": "b",
-     "text": "Una tarjeta del padrón municipal."
+     "text": "Un registro individual electrónico."
     },
     {
      "id": "c",
@@ -7026,15 +7026,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En el Registro Civil."
-    },
-    {
-     "id": "b",
      "text": "En la Seguridad Social."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "En la Agencia Tributaria."
+    },
+    {
+     "id": "c",
+     "text": "En el Registro Civil."
     }
    ]
   },
@@ -7048,11 +7048,11 @@
     },
     {
      "id": "b",
-     "text": "La Semana Santa."
+     "text": "La Tomatina."
     },
     {
      "id": "c",
-     "text": "La Tomatina."
+     "text": "La Semana Santa."
     }
    ]
   },
@@ -7062,15 +7062,15 @@
    "options": [
     {
      "id": "a",
-     "text": "30 años."
-    },
-    {
-     "id": "b",
      "text": "17 años."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "18 años."
+    },
+    {
+     "id": "c",
+     "text": "30 años."
     }
    ]
   },
@@ -7080,15 +7080,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El ayuntamiento."
+     "text": "La Agencia Tributaria."
     },
     {
      "id": "b",
-     "text": "La Policía Nacional."
+     "text": "El ayuntamiento."
     },
     {
      "id": "c",
-     "text": "La Agencia Tributaria."
+     "text": "La Policía Nacional."
     }
    ]
   },
@@ -7098,15 +7098,15 @@
    "options": [
     {
      "id": "a",
-     "text": "En verano."
+     "text": "En invierno."
     },
     {
      "id": "b",
-     "text": "En otoño."
+     "text": "En verano."
     },
     {
      "id": "c",
-     "text": "En invierno."
+     "text": "En otoño."
     }
    ]
   },
@@ -7116,15 +7116,15 @@
    "options": [
     {
      "id": "a",
-     "text": "La Unión Europea (entonces CEE)."
-    },
-    {
-     "id": "b",
      "text": "La Organización de Estados Americanos."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "La Unión Africana."
+    },
+    {
+     "id": "c",
+     "text": "La Unión Europea (entonces CEE)."
     }
    ]
   },
@@ -7134,15 +7134,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Solo el inglés y el francés."
+     "text": "Ninguna: en toda España solo hay una lengua oficial."
     },
     {
      "id": "b",
-     "text": "Las demás lenguas españolas, según sus Estatutos."
+     "text": "Solo el inglés y el francés."
     },
     {
      "id": "c",
-     "text": "Ninguna: en toda España solo hay una lengua oficial."
+     "text": "Las demás lenguas españolas, según sus Estatutos."
     }
    ]
   },
@@ -7152,15 +7152,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes."
-    },
-    {
-     "id": "b",
      "text": "Presentar un examen médico completo y un certificado de buena salud firmado."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Pagar una tasa anual al ayuntamiento."
+    },
+    {
+     "id": "c",
+     "text": "Jurar o prometer fidelidad al Rey y obediencia a la Constitución y a las leyes."
     }
    ]
   },
@@ -7174,11 +7174,11 @@
     },
     {
      "id": "b",
-     "text": "La asamblea o parlamento autonómico."
+     "text": "El ayuntamiento de la capital."
     },
     {
      "id": "c",
-     "text": "El ayuntamiento de la capital."
+     "text": "La asamblea o parlamento autonómico."
     }
    ]
   },
@@ -7188,7 +7188,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Su Estatuto de Autonomía."
+     "text": "El reglamento municipal."
     },
     {
      "id": "b",
@@ -7196,7 +7196,7 @@
     },
     {
      "id": "c",
-     "text": "El reglamento municipal."
+     "text": "Su Estatuto de Autonomía."
     }
    ]
   },
@@ -7206,11 +7206,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Senado."
+     "text": "El Congreso de los Diputados."
     },
     {
      "id": "b",
-     "text": "El Congreso de los Diputados."
+     "text": "El Senado."
     },
     {
      "id": "c",
@@ -7224,11 +7224,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Una votación de los ciudadanos sobre una cuestión concreta."
+     "text": "Una reunión extraordinaria del Consejo de Ministros."
     },
     {
      "id": "b",
-     "text": "Una reunión extraordinaria del Consejo de Ministros."
+     "text": "Una votación de los ciudadanos sobre una cuestión concreta."
     },
     {
      "id": "c",
@@ -7246,11 +7246,11 @@
     },
     {
      "id": "b",
-     "text": "El presidente del Congreso."
+     "text": "El Consejo de Estado."
     },
     {
      "id": "c",
-     "text": "El Consejo de Estado."
+     "text": "El presidente del Congreso."
     }
    ]
   },
@@ -7260,11 +7260,11 @@
    "options": [
     {
      "id": "a",
-     "text": "El Senado."
+     "text": "El Tribunal de Cuentas."
     },
     {
      "id": "b",
-     "text": "El Tribunal de Cuentas."
+     "text": "El Senado."
     },
     {
      "id": "c",
@@ -7278,15 +7278,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Tribunal Constitucional."
-    },
-    {
-     "id": "b",
      "text": "El Tribunal de Cuentas."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "El Defensor del Pueblo."
+    },
+    {
+     "id": "c",
+     "text": "El Tribunal Constitucional."
     }
    ]
   },
@@ -7310,11 +7310,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Verdadero"
+     "text": "Falso"
     },
     {
      "id": "b",
-     "text": "Falso"
+     "text": "Verdadero"
     }
    ]
   },
@@ -7342,11 +7342,11 @@
     },
     {
      "id": "b",
-     "text": "En el mar Mediterráneo."
+     "text": "En el océano Atlántico."
     },
     {
      "id": "c",
-     "text": "En el océano Atlántico."
+     "text": "En el mar Mediterráneo."
     }
    ]
   },
@@ -7356,15 +7356,15 @@
    "options": [
     {
      "id": "a",
-     "text": "El Segura."
+     "text": "El Guadalquivir."
     },
     {
      "id": "b",
-     "text": "El Guadiana, que pasa por Mérida."
+     "text": "El Segura."
     },
     {
      "id": "c",
-     "text": "El Guadalquivir."
+     "text": "El Guadiana, que pasa por Mérida."
     }
    ]
   },
@@ -7374,11 +7374,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Isabel de Castilla y Fernando de Aragón."
+     "text": "Felipe II de España e Isabel de Valois."
     },
     {
      "id": "b",
-     "text": "Felipe II de España e Isabel de Valois."
+     "text": "Isabel de Castilla y Fernando de Aragón."
     },
     {
      "id": "c",
@@ -7392,11 +7392,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Pedro Almodóvar."
+     "text": "Luis Buñuel."
     },
     {
      "id": "b",
-     "text": "Luis Buñuel."
+     "text": "Pedro Almodóvar."
     },
     {
      "id": "c",
@@ -7410,7 +7410,7 @@
    "options": [
     {
      "id": "a",
-     "text": "El Día de la Hispanidad."
+     "text": "Todos los Santos."
     },
     {
      "id": "b",
@@ -7418,7 +7418,7 @@
     },
     {
      "id": "c",
-     "text": "Todos los Santos."
+     "text": "El Día de la Hispanidad."
     }
    ]
   },
@@ -7428,15 +7428,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Una reducción del sueldo por llegar tarde al trabajo varios días."
+     "text": "El último día de trabajo antes de las vacaciones."
     },
     {
      "id": "b",
-     "text": "Un permiso médico cuando no se puede trabajar por enfermedad."
+     "text": "Una reducción del sueldo por llegar tarde al trabajo varios días."
     },
     {
      "id": "c",
-     "text": "El último día de trabajo antes de las vacaciones."
+     "text": "Un permiso médico cuando no se puede trabajar por enfermedad."
     }
    ]
   },
@@ -7464,15 +7464,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Al Registro Civil del municipio donde se está empadronado."
-    },
-    {
-     "id": "b",
      "text": "Al servicio público de empleo (SEPE y oficinas autonómicas)."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "A la oficina de Correos más cercana."
+    },
+    {
+     "id": "c",
+     "text": "Al Registro Civil del municipio donde se está empadronado."
     }
    ]
   },
@@ -7482,7 +7482,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Una factura de la luz."
+     "text": "Un documento oficial de identidad, como el DNI."
     },
     {
      "id": "b",
@@ -7490,7 +7490,7 @@
     },
     {
      "id": "c",
-     "text": "Un documento oficial de identidad, como el DNI."
+     "text": "Una factura de la luz."
     }
    ]
   },
@@ -7500,15 +7500,15 @@
    "options": [
     {
      "id": "a",
-     "text": "Nada, si el viaje es corto."
-    },
-    {
-     "id": "b",
      "text": "Solo el cinturón del adulto que va a su lado."
     },
     {
-     "id": "c",
+     "id": "b",
      "text": "Un sistema de retención infantil adecuado."
+    },
+    {
+     "id": "c",
+     "text": "Nada, si el viaje es corto."
     }
    ]
   },
@@ -7518,11 +7518,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Los postres típicos que se comen en Navidad en familia."
+     "text": "Pequeñas raciones de comida que se toman con una bebida."
     },
     {
      "id": "b",
-     "text": "Pequeñas raciones de comida que se toman con una bebida."
+     "text": "Los postres típicos que se comen en Navidad en familia."
     },
     {
      "id": "c",

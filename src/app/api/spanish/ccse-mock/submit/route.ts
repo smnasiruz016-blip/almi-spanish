@@ -10,6 +10,7 @@ import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { scoreCcse } from "@/lib/spanish/engines/ccse";
 import { TEST_TOPIC } from "@/lib/rr425/format";
+import { servedItem } from "@/lib/spanish/degame";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -28,9 +29,10 @@ export async function POST(req: Request): Promise<NextResponse> {
     return NextResponse.json({ error: "No answers submitted" }, { status: 400 });
   }
 
-  const items = await prisma.spanishItem.findMany({
+  // RR-495b: marked in the SERVED option order, the order the learner answered in
+  const items = (await prisma.spanishItem.findMany({
     where: { id: { in: ids }, examFamily: "CCSE", active: true, skill: "COMPRENSION_LECTORA", topicTag: { not: TEST_TOPIC } },
-  });
+  })).map((r) => servedItem(r));
   if (items.length === 0) {
     return NextResponse.json({ error: "No CCSE items found for this mock" }, { status: 404 });
   }

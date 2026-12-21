@@ -7,7 +7,7 @@
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
     "gate:offer": "node scripts/gates/offer-48h.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/gates/offer-48h.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && tsx scripts/gates/rr450-spanish-gate.mts && tsx scripts/gates/rr456-word-rule.mts && tsx scripts/gates/rr481-spanish-gate.mts && tsx scripts/gates/rr481b-ccse-corrections.mts && tsx scripts/rr496/rr496.test.mts && prisma generate && next build",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/gates/offer-48h.mjs && node scripts/fork-hygiene-gate.mjs && node scripts/uniqueness-gate.mjs && npm run gate:rr425 && tsx scripts/gates/rr450-spanish-gate.mts && tsx scripts/gates/rr456-word-rule.mts && tsx scripts/gates/rr481-spanish-gate.mts && tsx scripts/gates/rr481b-ccse-corrections.mts && tsx scripts/rr496/rr496.test.mts && tsx scripts/rr495b/degame.test.mts && prisma generate && next build",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx --env-file-if-exists=.env scripts/seed/a1.ts",

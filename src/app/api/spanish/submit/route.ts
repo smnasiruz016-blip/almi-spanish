@@ -11,6 +11,7 @@ import { findExam } from "@/lib/spanish/exams";
 import { isObjective } from "@/lib/spanish/types";
 import { markObjective, estimateSkill, toCefrSkill, type ObjectiveResponse } from "@/lib/spanish/scoring";
 import { answerKey } from "@/lib/spanish/session";
+import { servedItem } from "@/lib/spanish/degame";
 import { gradeProductive } from "@/lib/spanish/grader";
 import { isEsTest } from "@/lib/rr425/format";
 import { isMockTask } from "@/lib/rr481/topics";
@@ -35,7 +36,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   // RR-425 G6(d): AlmiSpanish offers no SIELE practice in v1 (the official SIELE task guide is not verified)
   if (!exam.practice) return NextResponse.json({ error: "Practice is not offered for this exam" }, { status: 400 });
 
-  const item = await prisma.spanishItem.findUnique({ where: { id: body.itemId } });
+  // RR-495b: marked in the SERVED option order, the order the learner answered in
+  const item = servedItem(await prisma.spanishItem.findUnique({ where: { id: body.itemId } }));
   if (!item || !item.active) return NextResponse.json({ error: "Item not found" }, { status: 404 });
   // RR-425: a whole test is scored only by /api/spanish/test/submit (all its tareas at once)
   if (isEsTest(item.payload)) return NextResponse.json({ error: "A whole test is submitted on its own page" }, { status: 400 });

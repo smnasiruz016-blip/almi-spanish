@@ -11,6 +11,7 @@ import { isMockTask } from "@/lib/rr481/topics";
 import { sanitizeMockTask } from "@/lib/rr481/task-view";
 import { allRowIds, mockBySlug, paperId, prepMinutes, taskIds } from "@/lib/rr481/mocks";
 import { MockRunner } from "@/components/spanish/MockRunner";
+import { servedItem } from "@/lib/spanish/degame";
 
 export const metadata = { title: "Full mock exam" };
 export const dynamic = "force-dynamic";
@@ -20,7 +21,8 @@ export default async function MockPage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const m = mockBySlug(slug);
   if (!m) notFound();
-  const rows = await prisma.spanishItem.findMany({ where: { id: { in: allRowIds(m) }, active: true } });
+  // RR-495b: the papers are shown in the SERVED option order (the test submit marks in the same order)
+  const rows = (await prisma.spanishItem.findMany({ where: { id: { in: allRowIds(m) }, active: true } })).map((r) => servedItem(r));
   const byId = new Map(rows.map((r) => [r.id, r]));
   if (!allRowIds(m).every((id) => byId.has(id))) notFound();
   const paper = (module: "ce" | "co", minutes: number) => {
