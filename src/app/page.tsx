@@ -191,7 +191,7 @@ export default async function HomePage() {
               <HeroAuth />
             </div>
             <p className="mt-5 text-xs text-almi-text-muted">
-              <TrialText>{"Try free for 48 hours, no card. Then $12/month · cancel anytime · Listening & Reading free · Original material, never copied"}</TrialText>
+              <TrialText>{"Try free for 48 hours, no card. Then $15/month · cancel anytime · Listening & Reading free · Original material, never copied"}</TrialText>
             </p>
             {counts && (
               <p className="mt-2 text-xs text-almi-text-muted" data-testid="live-counts">
@@ -316,7 +316,7 @@ export default async function HomePage() {
         <div className="mx-auto max-w-xl text-center">
           <h2 className="font-display text-3xl font-semibold text-almi-ink">One flat rate. No hidden billing games.</h2>
           <p className="mt-3 text-base text-almi-text">
-            <SignedOutOnly>Try free for 48 hours, no card. Then </SignedOutOnly><span className="font-semibold text-almi-ink">$12/month</span>. Cancel anytime.
+            <SignedOutOnly>Try free for 48 hours, no card. Then </SignedOutOnly><span className="font-semibold text-almi-ink">$15/month</span>. Cancel anytime.
           </p>
           <ul className="mx-auto mt-6 max-w-md space-y-2 text-left text-sm text-almi-text">
             {[
@@ -324,7 +324,7 @@ export default async function HomePage() {
               "Unlimited auto-marked Comprensión auditiva & Comprensión de lectura, free",
               "Full practice for DELE and CCSE",
               "100% original material across all six CEFR levels; audio in Spain and Mexico voices (a few older tasks use other varieties)",
-              "$12/month, one-click cancel from your dashboard",
+              "$15/month, one-click cancel from your dashboard",
             ].map((f) => (
               <li key={f} className="flex items-start gap-2">
                 <span aria-hidden className="mt-1 inline-block h-1.5 w-1.5 flex-shrink-0 rounded-full bg-almi-teal" />
@@ -361,7 +361,7 @@ export default async function HomePage() {
             {[
               {
                 q: "How much does it cost?",
-                a: "Try free for 48 hours, no card. Then $12/month. Comprensión auditiva and de lectura practice is free; AI feedback on Expresión escrita and oral is part of Pro.",
+                a: "Try free for 48 hours, no card. Then $15/month. Comprensión auditiva and de lectura practice is free; AI feedback on Expresión escrita and oral is part of Pro.",
               },
               {
                 q: "Which Spanish exams do you cover?",
@@ -379,7 +379,7 @@ export default async function HomePage() {
               },
               {
                 q: "Can I cancel?",
-                a: "Yes, anytime, from your account. The free 48 hours need no card, so you pay nothing unless you unlock for $12/month.",
+                a: "Yes, anytime, from your account. The free 48 hours need no card, so you pay nothing unless you unlock for $15/month.",
                 aIn: "Yes, anytime, from your account.",
               },
             ].map((item: { q: string; a: string; aIn?: string }) => (
