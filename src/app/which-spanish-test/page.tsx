@@ -9,13 +9,14 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/which-spanish-test` },
 };
 
-type Row = { goal: string; exam: string; fact: string };
+type Row = { goal: string; exam: string; fact: string; source?: { label: string; url: string; checked: string } };
 
 const ROWS: Row[] = [
   {
     goal: "Spanish nationality",
     exam: "DELE A2 + CCSE",
-    fact: "For applicants who are not from a Spanish-speaking country, the standard route is DELE A2 (language, lifetime valid) plus CCSE (civics, 15/25). Nationals of Ibero-American countries, Andorra, the Philippines, Equatorial Guinea, Portugal and people of Sephardic origin are generally DELE-exempt, but CCSE applies to virtually everyone.",
+    fact: "For applicants who are not from a Spanish-speaking country, the standard route is DELE A2 (language, lifetime valid) plus CCSE (civics, 15/25). Nationals of these countries and territories do not have to take DELE: Argentina, Bolivia, Chile, Colombia, Costa Rica, Cuba, the Dominican Republic, Ecuador, El Salvador, Equatorial Guinea, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Uruguay and Venezuela. Andorra, Brazil, the Philippines and Portugal are not on this list. This exemption is for DELE only, not for CCSE.",
+    source: { label: "Orden JUS/1625/2016, article 10 (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2016-9314", checked: "25 December 2026" },
   },
   {
     goal: "A lifetime credential",
@@ -81,6 +82,13 @@ export default function WhichSpanishTestPage() {
                 <span className="text-sm font-semibold text-almi-coral-text">{r.exam}</span>
               </div>
               <p className="mt-2 text-sm text-almi-text">{r.fact}</p>
+              {r.source ? (
+                <p className="mt-2 text-xs text-almi-text-muted">
+                  Source:{" "}
+                  <a href={r.source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">{r.source.label}</a>
+                  . Checked on {r.source.checked}.
+                </p>
+              ) : null}
               <p className="mt-2 text-xs text-almi-text-muted">{CONFIRM}</p>
             </div>
           ))}
