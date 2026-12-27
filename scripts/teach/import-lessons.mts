@@ -67,14 +67,25 @@ function readPolicy(p: RawPolicy): PlacementPolicy {
 const lessons = raw.map(toLesson), placement = own(j<RawItem[]>(join(PACK, man.placement))).map(toItem), policy = readPolicy(j(join(PACK, man.placementPolicy ?? "placement-policy.json")));
 
 // ── a clip for every spoken text ──
-type Line = { voice: string; text: string; rate?: string };
+type Line = { voice: string; text: string; rate?: string; say?: string };
+/** Read with full pauses: with a comma the voice ran the two words together ("el hijo o la hija"). The words must be the same; only the marks differ. */
+const SAY: Record<string, string> = {
+  c0002: "La be.", c0040: "Eñe. ¡O! Pe. Cu. Erre. Ese. Te.", c0216: "El informático. La informática.", c0274: "El hijo. La hija.", c0592: "Caro. Cara.", c0601: "Este. Esta.", c0602: "Ese. Esa.",
+  c0862: "Sé «nadar».", // without it: "senadar"
+  c0567: "El pollo con arroz. ¿El pollo es «halal»?", // without it "es halal" is heard as "salal"
+};
+/** Read by the second model voice: Elvira alone stresses porque like por qué. */
+const READER: Record<string, string> = { c0858: "M1" };
+const PACE: Record<string, string> = { c0862: "-10%" };
+const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
   const c = list.get(where), voice = TEACH_VOICES[role];
   if (!c) { wrongClips.push(`${where}: no clip in the list`); return; }
   if (c.text !== t.text || c.voice !== role || !voice) wrongClips.push(`${where} (${c.id}): the list has ${c.voice} "${c.text}", the lesson ${role} "${t.text}"`);
   if (jobs.has(c.id)) wrongClips.push(`${c.id} stands in the list twice`);
-  t.audio = c.id; jobs.set(c.id, { id: c.id, lines: [{ voice, text: t.text, ...(word ? { rate: WORD_RATE } : {}) }] });
+  const say = SAY[c.id]; if (say && onlyWords(say) !== onlyWords(t.text)) wrongClips.push(`${c.id}: is read as "${say}", but the lesson shows "${t.text}"`);
+  t.audio = c.id; jobs.set(c.id, { id: c.id, lines: [{ voice: TEACH_VOICES[READER[c.id] ?? role], text: t.text, ...(say ? { say } : {}), ...(word ? { rate: WORD_RATE } : PACE[c.id] ? { rate: PACE[c.id] } : {}) }] });
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));

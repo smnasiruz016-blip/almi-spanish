@@ -1,5 +1,5 @@
 {
- "packVersion": "2026-12-25.d1-full",
+ "packVersion": "2026-12-26.d2-full",
  "jobs": [
   {
    "id": "c0001",
@@ -17,6 +17,7 @@
     {
      "voice": "es-ES-ElviraNeural",
      "text": "la be",
+     "say": "La be.",
      "rate": "-20%"
     }
    ]
@@ -390,7 +391,8 @@
    "lines": [
     {
      "voice": "es-ES-ElviraNeural",
-     "text": "Eñe, o, pe, cu, erre, ese, te."
+     "text": "Eñe, o, pe, cu, erre, ese, te.",
+     "say": "Eñe. ¡O! Pe. Cu. Erre. Ese. Te."
     }
    ]
   },
@@ -2099,6 +2101,7 @@
     {
      "voice": "es-ES-ElviraNeural",
      "text": "el informático, la informática",
+     "say": "El informático. La informática.",
      "rate": "-20%"
     }
    ]
@@ -2639,6 +2642,7 @@
     {
      "voice": "es-ES-ElviraNeural",
      "text": "el hijo, la hija",
+     "say": "El hijo. La hija.",
      "rate": "-20%"
     }
    ]
@@ -5426,7 +5430,8 @@
    "lines": [
     {
      "voice": "es-US-AlonsoNeural",
-     "text": "El pollo con arroz. ¿El pollo es halal?"
+     "text": "El pollo con arroz. ¿El pollo es halal?",
+     "say": "El pollo con arroz. ¿El pollo es «halal»?"
     }
    ]
   },
@@ -5665,6 +5670,7 @@
     {
      "voice": "es-ES-ElviraNeural",
      "text": "caro, cara",
+     "say": "Caro. Cara.",
      "rate": "-20%"
     }
    ]
@@ -5755,6 +5761,7 @@
     {
      "voice": "es-ES-ElviraNeural",
      "text": "este, esta",
+     "say": "Este. Esta.",
      "rate": "-20%"
     }
    ]
@@ -5765,6 +5772,7 @@
     {
      "voice": "es-ES-ElviraNeural",
      "text": "ese, esa",
+     "say": "Ese. Esa.",
      "rate": "-20%"
     }
    ]
@@ -8163,7 +8171,7 @@
    "id": "c0858",
    "lines": [
     {
-     "voice": "es-ES-ElviraNeural",
+     "voice": "es-ES-AlvaroNeural",
      "text": "porque",
      "rate": "-20%"
     }
@@ -8204,7 +8212,9 @@
    "lines": [
     {
      "voice": "es-ES-ElviraNeural",
-     "text": "Sé nadar."
+     "text": "Sé nadar.",
+     "say": "Sé «nadar».",
+     "rate": "-10%"
     }
    ]
   },

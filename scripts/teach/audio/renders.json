@@ -394,7 +394,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 2.69,
+  "seconds": 8.47,
   "pieces": [
    ".audio-pieces/c0040/00.wav"
   ]
@@ -2174,7 +2174,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 2.34,
+  "seconds": 3.61,
   "pieces": [
    ".audio-pieces/c0216/00.wav"
   ]
@@ -2774,7 +2774,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 1.33,
+  "seconds": 2.67,
   "pieces": [
    ".audio-pieces/c0274/00.wav"
   ]
@@ -5704,7 +5704,7 @@
   "voices": [
    "es-US-AlonsoNeural"
   ],
-  "seconds": 3.36,
+  "seconds": 3.81,
   "pieces": [
    ".audio-pieces/c0567/00.wav"
   ]
@@ -5974,7 +5974,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 1.15,
+  "seconds": 2.25,
   "pieces": [
    ".audio-pieces/c0592/00.wav"
   ]
@@ -6064,7 +6064,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 1.29,
+  "seconds": 2.52,
   "pieces": [
    ".audio-pieces/c0601/00.wav"
   ]
@@ -6074,7 +6074,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 1.12,
+  "seconds": 2.37,
   "pieces": [
    ".audio-pieces/c0602/00.wav"
   ]
@@ -8632,9 +8632,9 @@
  "c0858": {
   "file": "c0858.mp3",
   "voices": [
-   "es-ES-ElviraNeural"
+   "es-ES-AlvaroNeural"
   ],
-  "seconds": 0.72,
+  "seconds": 0.53,
   "pieces": [
    ".audio-pieces/c0858/00.wav"
   ]
@@ -8664,7 +8664,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 0.73,
+  "seconds": 0.88,
   "pieces": [
    ".audio-pieces/c0862/00.wav"
   ]

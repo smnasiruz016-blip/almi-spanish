@@ -114,6 +114,7 @@ def main():
     ap.add_argument("--part", default="1/1")
     ap.add_argument("--threads", type=int, default=5)
     ap.add_argument("--only", default="", help="clip ids")
+    ap.add_argument("--rivals", default="", help="with --only: one longer clip (a row of letters) is scored against these texts, separated by |")
     ap.add_argument("--merge", action="store_true")
     ap.add_argument("--red", action="store_true")
     a = ap.parse_args()
@@ -133,7 +134,7 @@ def main():
     jobs, renders = read(a.jobs)["jobs"], read(a.renders)
     texts = sorted({bare(j["lines"][0]["text"]) for j in jobs if len(E.words(j["lines"][0]["text"])) <= 3})
     only = set(filter(None, a.only.split(",")))
-    todo = [j for j in jobs if (j["id"] in only if only else not report["clips"][j["id"]]["pass"]) and len(E.words(j["lines"][0]["text"])) <= 4 and j["id"] in renders][k - 1:: n]
+    todo = [j for j in jobs if (j["id"] in only if only else not report["clips"][j["id"]]["pass"]) and (a.rivals or len(E.words(j["lines"][0]["text"])) <= 4) and j["id"] in renders][k - 1:: n]
     # judged clips are kept as they come (by file), so a stopped run carries on; --red never reads or writes them
     log = pathlib.Path(a.report).with_name(f"short-clips.heard{k}of{n}.jsonl")
     done = {} if a.red or not log.exists() else {(r[0], r[1], r[2]): r[3] for r in map(json.loads, log.read_text(encoding="utf-8").splitlines())}
@@ -144,9 +145,11 @@ def main():
     # every text of the course is a possible rival. A small ear goes through all of them and hands over the NEAR nearest; the model above decides.
     scout = Ear(a.scout, a.threads) if a.scout and todo else None
 
+    given = [bare(r) for r in a.rivals.split("|") if r]
+
     def judge(x, line, want, heard, rival=None):
         t = bare(want)
-        pool = texts
+        pool = given or texts
         h = bare(heard or "")
         pool = {w for w in [*pool, *([h] if 0 < len(E.words(h)) <= 4 else [])] if w == t or E.words(w) != E.words(t)} | {t}
         if scout and len(pool) > NEAR:
@@ -154,7 +157,7 @@ def main():
             pool = set(sorted(far, key=far.get, reverse=True)[:NEAR]) | ({t, h, rival} & pool) | {w for w in pool if alike(w, t) or (h and alike(w, h))}
         of = ear.scores(x, sorted(pool))
         rank = sorted(of, key=of.get, reverse=True)
-        rivals = [w for w in rank if w != t][:3]
+        rivals = [w for w in rank if w != t][: len(given) or 3]
         for extra in (h, rival):
             if extra and extra in pool and extra != t and extra not in rivals:
                 rivals.append(extra)

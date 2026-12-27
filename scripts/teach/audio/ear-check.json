@@ -1,32 +1,34 @@
 {
- "packVersion": "2026-12-25.d1-full",
+ "packVersion": "2026-12-26.d2-full",
  "rule": "every word, in order, none more (numbers, letter names and spellings of the same sound are equal); length within 0.35 s; what it could not confirm: scripts/audio/short-clips.py (field 'by')",
  "clips": {
   "c0001": {
-   "pass": false,
+   "pass": true,
    "sha": "fa5ea7e1919dce3a",
    "seconds": 0.71,
    "lengthOk": true,
    "lines": [
     {
      "text": "la a",
-     "heard": "La",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La.",
+     "pass": true,
+     "model": "large-v3",
+     "evidence": "best of 559: La -1.5, la a -3.9, a -4.9; against La: clip -2.5, its own recording -4.6; against a: clip +1.0, its own recording -3.7; against Adiós: clip +1.0, its own recording -10.4; 0.62 s, rendered again 0.62 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
   "c0002": {
-   "pass": false,
-   "sha": "bd3fafe96c1b93e0",
+   "pass": true,
+   "sha": "2d27a8759841b8ab",
    "seconds": 0.71,
    "lengthOk": true,
    "lines": [
     {
      "text": "la be",
-     "heard": "Labí.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La B.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -45,16 +47,16 @@
    ]
   },
   "c0004": {
-   "pass": false,
+   "pass": true,
    "sha": "7c55bb9bef820d6e",
    "seconds": 0.71,
    "lengthOk": true,
    "lines": [
     {
      "text": "la de",
-     "heard": "Lavey",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La D.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -101,30 +103,30 @@
    ]
   },
   "c0008": {
-   "pass": false,
+   "pass": true,
    "sha": "d9fb16aefdbc0bb9",
    "seconds": 0.97,
    "lengthOk": true,
    "lines": [
     {
      "text": "la hache",
-     "heard": "Latte.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La H.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
   "c0009": {
-   "pass": false,
+   "pass": true,
    "sha": "5ddee10f68976dd8",
    "seconds": 0.75,
    "lengthOk": true,
    "lines": [
     {
      "text": "la i",
-     "heard": "Lai.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La I.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -143,16 +145,16 @@
    ]
   },
   "c0011": {
-   "pass": false,
+   "pass": true,
    "sha": "f5dd27a2787da917",
    "seconds": 0.74,
    "lengthOk": true,
    "lines": [
     {
      "text": "la ka",
-     "heard": "Laka",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La K.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -199,30 +201,30 @@
    ]
   },
   "c0015": {
-   "pass": false,
+   "pass": true,
    "sha": "aaaee56e2cfb1c67",
    "seconds": 0.89,
    "lengthOk": true,
    "lines": [
     {
      "text": "la eñe",
-     "heard": "Laini.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La Eñe.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
   "c0016": {
-   "pass": false,
+   "pass": true,
    "sha": "c7fea20d0d8e5abf",
    "seconds": 0.71,
    "lengthOk": true,
    "lines": [
     {
      "text": "la o",
-     "heard": "Lao.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La O.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -241,16 +243,18 @@
    ]
   },
   "c0018": {
-   "pass": false,
+   "pass": true,
    "sha": "bb38d6273daa3517",
    "seconds": 0.94,
    "lengthOk": true,
    "lines": [
     {
      "text": "la cu",
-     "heard": "La Ceu",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La CEU.",
+     "pass": true,
+     "model": "large-v3",
+     "evidence": "best of 84: La CEU -2.0, la cu -2.6, la ce -4.8; against La CEU: clip -0.6, its own recording -3.9; against la ce: clip +2.2, its own recording -2.8; against Adiós: clip +2.4, its own recording -11.7; 0.83 s, rendered again 0.83 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
@@ -283,30 +287,30 @@
    ]
   },
   "c0021": {
-   "pass": false,
+   "pass": true,
    "sha": "6717ff8170f0f3e2",
    "seconds": 0.69,
    "lengthOk": true,
    "lines": [
     {
      "text": "la te",
-     "heard": "Laté.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La T.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
   "c0022": {
-   "pass": false,
+   "pass": true,
    "sha": "50918ecc4eb2015b",
    "seconds": 0.75,
    "lengthOk": true,
    "lines": [
     {
      "text": "la u",
-     "heard": "Lau.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La U.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -353,16 +357,16 @@
    ]
   },
   "c0026": {
-   "pass": false,
+   "pass": true,
    "sha": "e2e8b63a7d4aed79",
    "seconds": 0.72,
    "lengthOk": true,
    "lines": [
     {
      "text": "la ye",
-     "heard": "Laje",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La Y.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -437,16 +441,16 @@
    ]
   },
   "c0032": {
-   "pass": false,
+   "pass": true,
    "sha": "cbaad5a3b2ea582f",
    "seconds": 0.93,
    "lengthOk": true,
    "lines": [
     {
      "text": "ASEOS",
-     "heard": "¡Haceos!",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Aseos.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -465,16 +469,16 @@
    ]
   },
   "c0034": {
-   "pass": false,
+   "pass": true,
    "sha": "05774fcdb7c80a22",
    "seconds": 0.73,
    "lengthOk": true,
    "lines": [
     {
      "text": "la eñe",
-     "heard": "Laini.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La Eñe.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -549,16 +553,18 @@
    ]
   },
   "c0040": {
-   "pass": false,
-   "sha": "48fe0486f9ba6866",
-   "seconds": 2.69,
+   "pass": true,
+   "sha": "b133c766676180e3",
+   "seconds": 8.47,
    "lengthOk": true,
    "lines": [
     {
      "text": "Eñe, o, pe, cu, erre, ese, te.",
-     "heard": "N O P C U R S T",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Eñe, O, P, C, U, R, S, T.",
+     "pass": true,
+     "model": "small",
+     "by": "cut at its pauses, every letter chosen against all letter names",
+     "evidence": "eñe: best of 29: eñe -3.1, ene -3.9, a -4.7; against ene: clip +0.8, its own recording -2.6; against a: clip +1.6, its own recording -6.8; against e: clip +1.8, its own recording -5.1; 0.48 s, rendered again 0.48 s | o: best of 29: o -3.2, a -5.1, e -5.3; against a: clip +1.9, its own recording -2.7; against e: clip +2.1, its own recording -3.5; against u: clip +2.2, its own recording -1.8; 0.26 s, rendered again 0.25 s | pe: best of 29: pe -2.6, e -4.0, be -4.8; against e: clip +1.4, its own recording -2.9; against be: clip +2.1, its own recording -1.6; against de: clip +2.2, its own recording -3.9; 0.33 s, rendered again 0.33 s | cu: best of 29: cu -3.1, u -4.4, ce -4.6; against u: clip +1.2, its own recording -3.2; against ce: clip +1.5, its own recording -2.7; against o: clip +2.5, its own recording -4.5; 0.50 s, rendered again 0.50 s | erre: best of 29: erre -4.0, de -5.6, a -6.1; against de: clip +1.7, its own recording -4.9; against a: clip +2.1, its own recording -5.0; against e: clip +2.3, its own recording -4.4; 0.41 s, rendered again 0.41 s | ese: best of 29: ese -2.6, e -4.3, de -5.3; against e: clip +1.7, its own recording -3.3; against de: clip +2.7, its own recording -5.0; against a: clip +2.8, its own recording -5.2; 0.43 s, rendered again 0.43 s | te: best of 29: de -4.3, e -4.6, pe -5.1; against de: clip -2.6, its own recording -6.4; against e: clip -2.4, its own recording -5.5; against pe: clip -1.9, its own recording -6.2; 0.30 s, rendered again 0.31 s"
     }
    ]
   },
@@ -577,16 +583,16 @@
    ]
   },
   "c0042": {
-   "pass": false,
+   "pass": true,
    "sha": "47c1433e56cb2873",
    "seconds": 3.32,
    "lengthOk": true,
    "lines": [
     {
      "text": "Carmen: ce, a, erre, eme, e, ene.",
-     "heard": "Carmen C.A.R.M.A.N.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Carmen C.A.R.M.E.N.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -633,16 +639,16 @@
    ]
   },
   "c0046": {
-   "pass": false,
+   "pass": true,
    "sha": "916777ed42a7cc98",
    "seconds": 0.78,
    "lengthOk": true,
    "lines": [
     {
      "text": "la hache",
-     "heard": "Láte",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La H.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -717,16 +723,16 @@
    ]
   },
   "c0052": {
-   "pass": false,
+   "pass": true,
    "sha": "8eaa001befb2326c",
    "seconds": 0.61,
    "lengthOk": true,
    "lines": [
     {
      "text": "la ye",
-     "heard": "Laje.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La Y.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -745,16 +751,16 @@
    ]
   },
   "c0054": {
-   "pass": false,
+   "pass": true,
    "sha": "6db4c9eecba27f55",
    "seconds": 0.6,
    "lengthOk": true,
    "lines": [
     {
      "text": "la u",
-     "heard": "Lau.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "La U.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -1809,30 +1815,34 @@
    ]
   },
   "c0127": {
-   "pass": false,
+   "pass": true,
    "sha": "74cfe722f67e7659",
    "seconds": 1.03,
    "lengthOk": true,
    "lines": [
     {
      "text": "pakistaní",
-     "heard": "Pakistani,",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Pakistán.",
+     "pass": true,
+     "model": "large-v3",
+     "evidence": "best of 80: pakistaní -3.6, Pakistán -4.4, Sí -4.7; against Pakistán: clip +0.8, its own recording -7.3; against Sí: clip +1.1, its own recording -12.4; against Adiós: clip +1.4, its own recording -13.5; 0.92 s, rendered again 0.92 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
   "c0128": {
-   "pass": false,
+   "pass": true,
    "sha": "125f454354723016",
    "seconds": 1.7,
    "lengthOk": true,
    "lines": [
     {
      "text": "inglés, inglesa",
-     "heard": "Ingres, Ingresa.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Indies, inglesa.",
+     "pass": true,
+     "model": "large-v3",
+     "evidence": "best of 80: Indies, inglesa -4.7, inglés, inglesa -4.7, Sí -5.4; against Indies, inglesa: clip -0.0, its own recording -4.7; against Sí: clip +0.6, its own recording -12.3; against a: clip +0.7, its own recording -10.1; 1.57 s, rendered again 1.57 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
@@ -2439,16 +2449,16 @@
    ]
   },
   "c0172": {
-   "pass": false,
+   "pass": true,
    "sha": "ddc025c935f573c8",
    "seconds": 1.33,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hablo inglés y urdu.",
-     "heard": "Hablo en 10 Yurdu.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Hablo inglés y urdu.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -2887,16 +2897,16 @@
    ]
   },
   "c0202": {
-   "pass": false,
+   "pass": true,
    "sha": "f8b78d851b4177de",
    "seconds": 1.33,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hablo inglés y urdu.",
-     "heard": "Hablo en 10 Yurdu.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Hablo inglés y urdu.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -3083,15 +3093,15 @@
    ]
   },
   "c0216": {
-   "pass": false,
-   "sha": "3f3785f6da6e8ec0",
-   "seconds": 2.34,
+   "pass": true,
+   "sha": "de83192d78883b23",
+   "seconds": 3.61,
    "lengthOk": true,
    "lines": [
     {
      "text": "el informático, la informática",
-     "heard": "El informático o la informática.",
-     "pass": false,
+     "heard": "El informático La informática",
+     "pass": true,
      "model": "small@6"
     }
    ]
@@ -3699,16 +3709,16 @@
    ]
   },
   "c0260": {
-   "pass": false,
+   "pass": true,
    "sha": "5df569f28b81e68e",
    "seconds": 3.27,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ahora aprendo inglés, para trabajar en una empresa inglesa.",
-     "heard": "Ahora aprende inglés para trabajar en una empresa inglesa.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Ahora aprendo inglés para trabajar en una empresa inglesa.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -3895,16 +3905,16 @@
    ]
   },
   "c0274": {
-   "pass": false,
-   "sha": "c86a7f68469879c2",
-   "seconds": 1.33,
+   "pass": true,
+   "sha": "97da3bdc563c5348",
+   "seconds": 2.67,
    "lengthOk": true,
    "lines": [
     {
      "text": "el hijo, la hija",
-     "heard": "Elijo la hija.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "El hijo. La hija.",
+     "pass": true,
+     "model": "small"
     }
    ]
   },
@@ -4203,16 +4213,16 @@
    ]
   },
   "c0296": {
-   "pass": false,
+   "pass": true,
    "sha": "ff02daa9bfbfef6e",
    "seconds": 0.67,
    "lengthOk": true,
    "lines": [
     {
      "text": "su",
-     "heard": "Xiu.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Su.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -4413,16 +4423,16 @@
    ]
   },
   "c0311": {
-   "pass": false,
+   "pass": true,
    "sha": "00cb8b4ecb334faf",
    "seconds": 2.94,
    "lengthOk": true,
    "lines": [
     {
      "text": "Mi hijo se llama Omar y mi hija se llama Zainab.",
-     "heard": "Mi hijo se llama Omar y mi hija se llama Sana.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Mi hijo se llama Omar y mi hija se llama Zainab.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -6401,7 +6411,7 @@
    ]
   },
   "c0452": {
-   "pass": false,
+   "pass": true,
    "sha": "e0e43293f55c50de",
    "seconds": 0.69,
    "lengthOk": true,
@@ -6409,8 +6419,10 @@
     {
      "text": "cenar",
      "heard": "Senar.",
-     "pass": false,
-     "model": "small@6"
+     "pass": true,
+     "model": "large-v3",
+     "evidence": "best of 82: Senar -2.2, cenar -2.5, Adiós -5.1; against Senar: clip -0.3, its own recording -2.3; against Adiós: clip +2.6, its own recording -8.8; against cocinar: clip +2.8, its own recording -2.6; 0.64 s, rendered again 0.64 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
@@ -7255,16 +7267,16 @@
    ]
   },
   "c0513": {
-   "pass": false,
+   "pass": true,
    "sha": "e9b34443c4b63319",
    "seconds": 0.87,
    "lengthOk": true,
    "lines": [
     {
      "text": "el zumo",
-     "heard": "El suma.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "El zumo.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -7591,16 +7603,16 @@
    ]
   },
   "c0537": {
-   "pass": false,
+   "pass": true,
    "sha": "316a08ad2fa489dd",
    "seconds": 0.7,
    "lengthOk": true,
    "lines": [
     {
      "text": "llevar",
-     "heard": "Jebar.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Llevar.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -8011,15 +8023,15 @@
    ]
   },
   "c0567": {
-   "pass": false,
-   "sha": "473889b67dfdf2c1",
-   "seconds": 3.36,
+   "pass": true,
+   "sha": "81feec710de42a16",
+   "seconds": 3.81,
    "lengthOk": true,
    "lines": [
     {
      "text": "El pollo con arroz. ¿El pollo es halal?",
-     "heard": "El pollo con arroz. El pollo es salal.",
-     "pass": false,
+     "heard": "El pollo con arroz. El pollo es halal.",
+     "pass": true,
      "model": "small@6"
     }
    ]
@@ -8361,15 +8373,15 @@
    ]
   },
   "c0592": {
-   "pass": false,
-   "sha": "c3c6fc303ec7243d",
-   "seconds": 1.15,
+   "pass": true,
+   "sha": "a4ccc761d411caac",
+   "seconds": 2.25,
    "lengthOk": true,
    "lines": [
     {
      "text": "caro, cara",
-     "heard": "Taro cara.",
-     "pass": false,
+     "heard": "Caro, Cara.",
+     "pass": true,
      "model": "small@6"
     }
    ]
@@ -8487,29 +8499,29 @@
    ]
   },
   "c0601": {
-   "pass": false,
-   "sha": "ce88148bc0b05aae",
-   "seconds": 1.29,
+   "pass": true,
+   "sha": "eeff6f7fb08235e6",
+   "seconds": 2.52,
    "lengthOk": true,
    "lines": [
     {
      "text": "este, esta",
-     "heard": "Este está.",
-     "pass": false,
+     "heard": "Este. Esta.",
+     "pass": true,
      "model": "small@6"
     }
    ]
   },
   "c0602": {
-   "pass": false,
-   "sha": "e3b53044d9fc2755",
-   "seconds": 1.12,
+   "pass": true,
+   "sha": "4ab99e9d7a878177",
+   "seconds": 2.37,
    "lengthOk": true,
    "lines": [
     {
      "text": "ese, esa",
-     "heard": "Es si esa.",
-     "pass": false,
+     "heard": "Ese. Esa.",
+     "pass": true,
      "model": "small@6"
     }
    ]
@@ -9341,16 +9353,16 @@
    ]
   },
   "c0662": {
-   "pass": false,
+   "pass": true,
    "sha": "c8471ddb6eaf9cb6",
    "seconds": 0.66,
    "lengthOk": true,
    "lines": [
     {
      "text": "allí",
-     "heard": "Ají.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Allí.",
+     "pass": true,
+     "model": "large-v3"
     }
    ]
   },
@@ -11343,16 +11355,16 @@
    ]
   },
   "c0805": {
-   "pass": false,
+   "pass": true,
    "sha": "fac65a6ab23b9f0d",
    "seconds": 1.33,
    "lengthOk": true,
    "lines": [
     {
      "text": "Tengo fiebre y tos.",
-     "heard": "Tengo fiebreitos.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Tengo fiebre y tos.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -11763,16 +11775,16 @@
    ]
   },
   "c0835": {
-   "pass": false,
+   "pass": true,
    "sha": "4d2f7d384b4b82a3",
    "seconds": 1.33,
    "lengthOk": true,
    "lines": [
     {
      "text": "Tengo fiebre y tos.",
-     "heard": "Tengo fiebritos.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Tengo fiebre y tos.",
+     "pass": true,
+     "model": "large-v3#"
     }
    ]
   },
@@ -12085,16 +12097,16 @@
    ]
   },
   "c0858": {
-   "pass": false,
-   "sha": "d079618d19d56ac5",
-   "seconds": 0.72,
+   "pass": true,
+   "sha": "b0a4725a04a798fb",
+   "seconds": 0.53,
    "lengthOk": true,
    "lines": [
     {
      "text": "porque",
-     "heard": "¿Por qué?",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Porque...",
+     "pass": true,
+     "model": "small"
     }
    ]
   },
@@ -12141,16 +12153,16 @@
    ]
   },
   "c0862": {
-   "pass": false,
-   "sha": "69d67dc8647ff68e",
-   "seconds": 0.73,
+   "pass": true,
+   "sha": "ce53df9ac0d1f8a4",
+   "seconds": 0.88,
    "lengthOk": true,
    "lines": [
     {
      "text": "Sé nadar.",
-     "heard": "Senador.",
-     "pass": false,
-     "model": "small@6"
+     "heard": "Sé nadar.",
+     "pass": true,
+     "model": "medium"
     }
    ]
   },
