@@ -21,3 +21,10 @@ dist/
 # RR-425: render / transcription scratch (jobs, partial transcripts, logs)
 scripts/rr425/_work/
 scripts/rr481/_work/
+
+# Per-sentence audio pieces for the ear check (scripts/audio/render-edge.py). Regenerable; the clips in public/teach/audio are committed
+.audio-pieces/
+__pycache__/
+# working notes of a running ear check
+scripts/teach/audio/*.heard*.jsonl
+scripts/teach/audio/*.part*
