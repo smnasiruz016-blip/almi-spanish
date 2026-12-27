@@ -42,3 +42,16 @@ body {
   color: var(--color-almi-text);
   font-family: var(--font-sans);
 }
+
+/* ── The taught language (src/lib/teach/product.ts, TARGET_STYLE) ── a Spanish word or sentence */
+.es {
+  overflow-wrap: anywhere;
+}
+/* the course pages: coral and teal are fills on this site; as text they use the readable tones */
+.teach .text-almi-coral,
+.teach .text-almi-coral-deep {
+  color: var(--color-almi-coral-text);
+}
+.teach .text-almi-teal {
+  color: var(--color-almi-teal-text);
+}

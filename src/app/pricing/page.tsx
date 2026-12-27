@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 // Family GlobalHeader + GlobalFooter come from the root layout.
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
@@ -18,6 +19,7 @@ const FEATURES = [
   "Honest estimates on each exam's real scale — DELE APTO/NO APTO, CCSE 15/25 — never a fabricated overall",
   "DELE and CCSE — choose the exam your goal needs",
   "Original, pan-Hispanic material — never copied from the test-makers",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",
 ];
 
@@ -69,7 +71,7 @@ export default async function PricingPage({
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
           {!user && "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
-          Comprensión de lectura and auditiva stay free.
+          Comprensión de lectura and auditiva stay free.{COURSE_IN && ` ${ONLY_A1}`}
         </p>
       </main>
     </div>

@@ -43,9 +43,15 @@ for (const t of ["almi-coral-text", "almi-teal-text"]) {
   }
 }
 const banned = /(^|[^:a-z-])text-almi-(coral-deep|coral|teal)(?![-a-z0-9/])/;
+// The shared teaching engine (src/teach) is a copy that is not changed here. Its text colours are mapped to the readable tones on the course
+// pages (.teach in globals.css, src/app/(app)/learn/layout.tsx); its files pass only while both halves of that mapping are there.
+const learn = "src/app/(app)/learn/layout.tsx";
+const mapped = /\.teach \.text-almi-coral,\s*\.teach \.text-almi-coral-deep \{\s*color: var\(--color-almi-coral-text\);/.test(css) && /\.teach \.text-almi-teal \{\s*color: var\(--color-almi-teal-text\);/.test(css)
+  && existsSync(join(root, learn)) && /<div className="teach">\{children\}<\/div>/.test(readFileSync(join(root, learn), "utf8"));
 const walk = (d) => {
   for (const n of readdirSync(d)) {
     const p = join(d, n);
+    if (mapped && p === join(root, "src", "teach")) continue;
     if (statSync(p).isDirectory()) walk(p);
     else if (/\.(tsx|ts)$/.test(n)) {
       readFileSync(p, "utf8").split("\n").forEach((line, i) => {
