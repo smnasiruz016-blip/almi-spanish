@@ -6090,13 +6090,13 @@
   },
   "c0430": {
    "pass": true,
-   "sha": "e7599050edcd923c",
-   "seconds": 2.25,
+   "sha": "397ab2eecfef04d1",
+   "seconds": 2.35,
    "lengthOk": true,
    "lines": [
     {
-     "text": "Hoy es lunes, veintiocho de mayo.",
-     "heard": "Hoy es lunes, 28 de mayo.",
+     "text": "Hoy es viernes, veintiocho de mayo.",
+     "heard": "Hoy es viernes, 28 de mayo.",
      "pass": true,
      "model": "small@6"
     }
@@ -6132,13 +6132,13 @@
   },
   "c0433": {
    "pass": true,
-   "sha": "fa4e7ab7018a1331",
-   "seconds": 5.77,
+   "sha": "51126cad8966cdb4",
+   "seconds": 5.83,
    "lengthOk": true,
    "lines": [
     {
-     "text": "No, los martes no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
-     "heard": "No, los martes no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
+     "text": "No, los sábados no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
+     "heard": "No, los sábados no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
      "pass": true,
      "model": "small"
     }
@@ -15570,13 +15570,13 @@
   },
   "c1106": {
    "pass": true,
-   "sha": "4c85d38f48046ac2",
-   "seconds": 2.12,
+   "sha": "a9906336e87413cc",
+   "seconds": 2.03,
    "lengthOk": true,
    "lines": [
     {
-     "text": "Hoy es viernes, veintidós de abril.",
-     "heard": "Hoy es viernes 22 de abril.",
+     "text": "Hoy es jueves, veintidós de abril.",
+     "heard": "Hoy es jueves 22 de abril.",
      "pass": true,
      "model": "small@6"
     }
