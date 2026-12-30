@@ -4136,7 +4136,7 @@
    "lines": [
     {
      "voice": "es-US-AlonsoNeural",
-     "text": "Hoy es lunes, veintiocho de mayo."
+     "text": "Hoy es viernes, veintiocho de mayo."
     }
    ]
   },
@@ -4163,7 +4163,7 @@
    "lines": [
     {
      "voice": "es-ES-XimenaNeural",
-     "text": "No, los martes no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?"
+     "text": "No, los sábados no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?"
     }
    ]
   },
@@ -10477,7 +10477,7 @@
    "lines": [
     {
      "voice": "es-ES-ElviraNeural",
-     "text": "Hoy es viernes, veintidós de abril."
+     "text": "Hoy es jueves, veintidós de abril."
     }
    ]
   },

@@ -4334,7 +4334,7 @@
   "voices": [
    "es-US-AlonsoNeural"
   ],
-  "seconds": 2.25,
+  "seconds": 2.35,
   "pieces": [
    ".audio-pieces/c0430/00.wav"
   ]
@@ -4384,7 +4384,7 @@
   "voices": [
    "es-ES-XimenaNeural"
   ],
-  "seconds": 5.77,
+  "seconds": 5.83,
   "pieces": [
    ".audio-pieces/c0433/00.wav"
   ]
@@ -11114,7 +11114,7 @@
   "voices": [
    "es-ES-ElviraNeural"
   ],
-  "seconds": 2.12,
+  "seconds": 2.03,
   "pieces": [
    ".audio-pieces/c1106/00.wav"
   ]

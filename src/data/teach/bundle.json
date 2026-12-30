@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-26.d2-full",
- "importedAt": "2026-12-28",
+ "importedAt": "2026-12-31",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -10647,11 +10647,11 @@
        "audio": "c0429"
       },
       {
-       "text": "Hoy es lunes, veintiocho de mayo.",
+       "text": "Hoy es viernes, veintiocho de mayo.",
        "gloss": {
-        "en": "Today is Monday, the twenty-eighth of May.",
-        "ur-Latn": "Aaj Peer hai, atthaees May.",
-        "ar": "اليوم الاثنين، الثامن والعشرون من مايو."
+        "en": "Today is Friday, the twenty-eighth of May.",
+        "ur-Latn": "Aaj Jumma hai, atthaees May.",
+        "ar": "اليوم الجمعة، الثامن والعشرون من مايو."
        },
        "speaker": "Ali",
        "voice": "M2",
@@ -10680,11 +10680,11 @@
        "audio": "c0432"
       },
       {
-       "text": "No, los martes no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
+       "text": "No, los sábados no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
        "gloss": {
-        "en": "No, we don't have class on Tuesdays. And your birthday? When is it?",
-        "ur-Latn": "Nahin, Mangal ko hamari class nahin hoti. Aur aap ki saalgirah? Kab hai?",
-        "ar": "لا، ليس عندنا حصّة أيام الثلاثاء. وعيد ميلادك؟ متى هو؟"
+        "en": "No, we don't have class on Saturdays. And your birthday? When is it?",
+        "ur-Latn": "Nahin, Hafte ko hamari class nahin hoti. Aur aap ki saalgirah? Kab hai?",
+        "ar": "لا، ليس عندنا حصّة أيام السبت. وعيد ميلادك؟ متى هو؟"
        },
        "speaker": "Amina",
        "voice": "F2",
@@ -12891,7 +12891,8 @@
      "tests": [
       "w-ir",
       "w-mezquita",
-      "g6-ir"
+      "g6-ir",
+      "w-viernes"
      ],
      "prompt": {
       "en": "Listen. Where does he go on Fridays?",
@@ -31116,7 +31117,7 @@
      "id": "a1-16-repaso-ex16",
      "tests": [
       "w-hoy",
-      "w-viernes",
+      "w-jueves",
       "n-22",
       "w-abril"
      ],
@@ -31126,17 +31127,17 @@
       "ar": "مراجعة (الوحدة 5). استماع: ما تاريخ اليوم؟"
      },
      "why": {
-      "en": "viernes = Friday; veintidós de abril = 22 April.",
-      "ur-Latn": "viernes = Jumma; veintidós de abril = 22 April.",
-      "ar": "كلمة viernes = الجمعة، وveintidós de abril = 22 أبريل."
+      "en": "jueves = Thursday; veintidós de abril = 22 April.",
+      "ur-Latn": "jueves = Jumeraat; veintidós de abril = 22 April.",
+      "ar": "كلمة jueves = الخميس، وveintidós de abril = 22 أبريل."
      },
      "hear": [
       {
-       "text": "Hoy es viernes, veintidós de abril.",
+       "text": "Hoy es jueves, veintidós de abril.",
        "gloss": {
-        "en": "Today is Friday, the twenty-second of April.",
-        "ur-Latn": "Aaj Jumma hai, baais April.",
-        "ar": "اليوم الجمعة، الثاني والعشرون من أبريل."
+        "en": "Today is Thursday, the twenty-second of April.",
+        "ur-Latn": "Aaj Jumeraat hai, baais April.",
+        "ar": "اليوم الخميس، الثاني والعشرون من أبريل."
        },
        "voice": "F1",
        "audio": "c1106"
@@ -31146,13 +31147,6 @@
      "options": [
       {
        "say": {
-        "en": "Friday, 22 April",
-        "ur-Latn": "Jumma, 22 April",
-        "ar": "الجمعة، 22 أبريل"
-       }
-      },
-      {
-       "say": {
         "en": "Thursday, 22 April",
         "ur-Latn": "Jumeraat, 22 April",
         "ar": "الخميس، 22 أبريل"
@@ -31160,16 +31154,23 @@
       },
       {
        "say": {
-        "en": "Friday, 12 April",
-        "ur-Latn": "Jumma, 12 April",
-        "ar": "الجمعة، 12 أبريل"
+        "en": "Friday, 22 April",
+        "ur-Latn": "Jumma, 22 April",
+        "ar": "الجمعة، 22 أبريل"
        }
       },
       {
        "say": {
-        "en": "Friday, 22 August",
-        "ur-Latn": "Jumma, 22 August",
-        "ar": "الجمعة، 22 أغسطس"
+        "en": "Thursday, 12 April",
+        "ur-Latn": "Jumeraat, 12 April",
+        "ar": "الخميس، 12 أبريل"
+       }
+      },
+      {
+       "say": {
+        "en": "Thursday, 22 August",
+        "ur-Latn": "Jumeraat, 22 August",
+        "ar": "الخميس، 22 أغسطس"
        }
       }
      ],
@@ -35577,8 +35578,8 @@
   },
   "c0430": {
    "file": "c0430.mp3",
-   "text": "Hoy es lunes, veintiocho de mayo.",
-   "seconds": 2.25,
+   "text": "Hoy es viernes, veintiocho de mayo.",
+   "seconds": 2.35,
    "earCheck": "PASS"
   },
   "c0431": {
@@ -35595,8 +35596,8 @@
   },
   "c0433": {
    "file": "c0433.mp3",
-   "text": "No, los martes no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
-   "seconds": 5.77,
+   "text": "No, los sábados no tenemos clase. ¿Y tu cumpleaños? ¿Cuándo es?",
+   "seconds": 5.83,
    "earCheck": "PASS"
   },
   "c0434": {
@@ -39639,8 +39640,8 @@
   },
   "c1106": {
    "file": "c1106.mp3",
-   "text": "Hoy es viernes, veintidós de abril.",
-   "seconds": 2.12,
+   "text": "Hoy es jueves, veintidós de abril.",
+   "seconds": 2.03,
    "earCheck": "PASS"
   },
   "c1107": {
