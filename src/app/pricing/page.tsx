@@ -7,6 +7,7 @@ import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pricing" },
   // RR-495: the title and description are static (shown signed in too): they never name the free trial
   title: "Pricing — $15/month, cancel anytime",
   description:

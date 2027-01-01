@@ -6,6 +6,7 @@ import { requireUser } from "@/lib/auth";
 import { isTasteActive } from "@/lib/billing/taste";
 import { PRACTICE_FAMILIES, examsByFamily, practiceExam } from "@/lib/spanish/exams";
 import { LEVELS, LEVEL_LABEL, SKILL_ORDER, SKILL_LABEL, SKILL_SLUG, isObjective } from "@/lib/spanish/types";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata = { title: "Practice" };
 
@@ -29,6 +30,9 @@ export default async function PracticePage({
         Estimates only — confirm with the
         official body.
       </p>
+      <div className="mt-5">
+        <CourseLink />
+      </div>
 
       {/* RR-425: whole practice tests in the official shape and time */}
       <section className="mt-8 rounded-2xl border border-almi-coral/40 bg-almi-coral/5 p-5">
