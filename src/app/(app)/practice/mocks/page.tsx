@@ -7,6 +7,7 @@ import { prisma } from "@/lib/prisma";
 import { allRowIds, MOCKS, prepMinutes } from "@/lib/rr481/mocks";
 import { VERDICT_LABEL } from "@/lib/rr481/verdict";
 import { TRADEMARKS } from "@/lib/rr425/labels";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata = { title: "Full mock exams" };
 export const dynamic = "force-dynamic";
@@ -25,6 +26,9 @@ export default async function MocksPage() {
           interacción escritas, Expresión e interacción orales (with its preparation time). Each prueba is scored out of 25; the verdict
           applies the DELE rule: at least 30 of 50 points in Grupo 1 (lectura + escritas) and in Grupo 2 (auditiva + orales).
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <p className="mt-2 text-xs text-almi-text-muted">{VERDICT_LABEL}</p>
       </header>
       {ready.length === 0 ? (

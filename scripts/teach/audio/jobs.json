@@ -892,7 +892,8 @@
    "lines": [
     {
      "voice": "es-ES-ElviraNeural",
-     "text": "Raza es el apellido."
+     "text": "Raza es el apellido.",
+     "say": "Rasa es el apellido."
     }
    ]
   },
@@ -982,7 +983,8 @@
    "lines": [
     {
      "voice": "es-ES-XimenaNeural",
-     "text": "¿Raza es el apellido?"
+     "text": "¿Raza es el apellido?",
+     "say": "¿Rasa es el apellido?"
     }
    ]
   },
@@ -1135,7 +1137,8 @@
    "lines": [
     {
      "voice": "es-ES-ElviraNeural",
-     "text": "Hola, me llamo Ali Raza."
+     "text": "Hola, me llamo Ali Raza.",
+     "say": "Hola, me llamo Ali Rasa."
     }
    ]
   },

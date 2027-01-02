@@ -7,6 +7,7 @@ import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pricing" },
   // RR-495: the title and description are static (shown signed in too): they never name the free trial
   title: "Pricing — $15/month, cancel anytime",
   description:
@@ -106,11 +107,6 @@ function PlanCard({
         (featured ? "border-almi-coral/40 ring-2 ring-almi-coral/20" : "border-almi-bg-peach")
       }
     >
-      {featured && (
-        <p className="mb-3 inline-block rounded-md bg-almi-coral px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-almi-ink">
-          Best value
-        </p>
-      )}
       <h2 className="text-xl font-semibold text-almi-ink">{name}</h2>
       <p className="mt-2">
         <span className="text-4xl font-bold text-almi-ink">{price}</span>

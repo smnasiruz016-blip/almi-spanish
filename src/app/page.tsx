@@ -6,6 +6,7 @@ import { SignupLink } from "@/components/SignupLink";
 import { SignedOutOnly, TrialText } from "@/components/TrialText";
 import { liveCounts } from "@/lib/rr481/counts";
 import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   // Homepage self-brands; absolute opts out of the layout's "%s · AlmiSpanish" template.
@@ -166,6 +167,9 @@ export default async function HomePage() {
   const counts = await liveCounts();
   return (
     <main>
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="px-6 pt-16 pb-12">
         <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">

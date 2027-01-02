@@ -8,6 +8,7 @@ import { TEST_TOPIC } from "@/lib/rr425/format";
 import { EXAMS, MODULE_NAME, testId } from "@/lib/rr425/content";
 import { examSlug, packUnits } from "@/lib/rr425/packs";
 import { NOT_APTO, ORIGINAL, SCORE_LABEL, TRADEMARKS } from "@/lib/rr425/labels";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata = { title: "Practice tests" };
 export const dynamic = "force-dynamic";
@@ -30,6 +31,9 @@ export default async function TestsPage() {
           you submit you see every right answer and why. Listening audio is computer-generated speech (European Spanish, with other varieties of Spanish for
           some speakers).
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <p className="mt-2 text-xs text-almi-text-muted">{SCORE_LABEL}. {NOT_APTO}</p>
       </header>
       {EXAMS.map((exam) => (

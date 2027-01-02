@@ -5,7 +5,7 @@
  * rr481 L1–L3). Pure.
  */
 export const LINKS_CHECKED_ON = "2026-12-20";
-export const CALENDAR_CHECKED_ON = "2026-12-18";
+export const CALENDAR_CHECKED_ON = "2027-01-02";
 
 export const OFFICIAL_LINKS = {
   dele: "https://cervantes.org/es/examenes/dele",
@@ -30,19 +30,22 @@ export const DELE_2027: DeleSession[] = [
 ];
 
 /**
- * CCSE 2027: the last Thursday of each month, 10 sessions January–November, none in August or December (centre-sourced: Universidad
- * de Sevilla exam centre; NOT confirmed on an Instituto Cervantes page, so the site says so). Registration opened 23 Nov 2026 (same
- * source). The 2027 manual applies from the January 2027 session.
+ * CCSE 2027: 10 sessions, none in August or December, with the day registration closes. Source: Instituto Cervantes, the table
+ * "Convocatorias CCSE 2027" on cervantes.org/es/examenes/ccse, read on 2 January 2027. (March is the 18th: an exam centre list
+ * that we used before had the last Thursday, the 25th.) Registration opened on 23 Nov 2026.
  */
-export const CCSE_2027_UNCONFIRMED = true;
-export const CCSE_2027: string[] = ["2027-01-28", "2027-02-25", "2027-03-25", "2027-04-29", "2027-05-27", "2027-06-24", "2027-07-29", "2027-09-30", "2027-10-28", "2027-11-25"];
-
-/** the last Thursday of a month (for the CCSE rule above) */
-export function lastThursday(year: number, month0: number): string {
-  const d = new Date(Date.UTC(year, month0 + 1, 0));
-  while (d.getUTCDay() !== 4) d.setUTCDate(d.getUTCDate() - 1);
-  return d.toISOString().slice(0, 10);
-}
+export const CCSE_2027: { date: string; closes: string }[] = [
+  { date: "2027-01-28", closes: "2027-01-07" },
+  { date: "2027-02-25", closes: "2027-02-04" },
+  { date: "2027-03-18", closes: "2027-02-25" },
+  { date: "2027-04-29", closes: "2027-04-08" },
+  { date: "2027-05-27", closes: "2027-05-06" },
+  { date: "2027-06-24", closes: "2027-06-03" },
+  { date: "2027-07-29", closes: "2027-07-08" },
+  { date: "2027-09-30", closes: "2027-09-09" },
+  { date: "2027-10-28", closes: "2027-10-07" },
+  { date: "2027-11-25", closes: "2027-11-04" },
+];
 
 /** whole days from `today` (YYYY-MM-DD) to `date`; negative = past */
 export function daysUntil(date: string, today: string): number {
